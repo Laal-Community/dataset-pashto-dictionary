@@ -1,0 +1,402 @@
+[
+  {
+    "id": "psd-0276",
+    "word": "بنده",
+    "roman": "bandá",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "servant; slave"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D9%86%D8%AF%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0277",
+    "word": "بندول",
+    "roman": "bandawə́l",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "close"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D9%86%D8%AF%D9%88%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0278",
+    "word": "بندي",
+    "roman": "bəndí",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "prisoner"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D9%86%D8%AF%D9%8A#Pashto"
+  },
+  {
+    "id": "psd-0279",
+    "word": "بنګ",
+    "roman": "bang",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "cannabis"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D9%86%DA%AB#Pashto"
+  },
+  {
+    "id": "psd-0280",
+    "word": "بنګله دېش",
+    "roman": "bangla-déš",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "",
+    "meaning": {
+      "en": "Bangladesh (a country in South Asia)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D9%86%DA%AB%D9%84%D9%87%20%D8%AF%DB%90%D8%B4#Pashto"
+  },
+  {
+    "id": "psd-0281",
+    "word": "بنګېدل",
+    "roman": "bəngedə́l",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to buzz"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D9%86%DA%AB%DB%90%D8%AF%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0282",
+    "word": "به",
+    "roman": "ba",
+    "pos": "particle",
+    "posFa": "ادات",
+    "gender": "",
+    "meaning": {
+      "en": "will (indicating future action)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0283",
+    "word": "بهېدل",
+    "roman": "bəhedə́l",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to flow"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D9%87%DB%90%D8%AF%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0284",
+    "word": "بوخت",
+    "roman": "boxt",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "masculine",
+    "meaning": {
+      "en": "busy"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D9%88%D8%AE%D8%AA#Pashto"
+  },
+  {
+    "id": "psd-0285",
+    "word": "بودا",
+    "roman": "budā",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "Buddha"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D9%88%D8%AF%D8%A7#Pashto"
+  },
+  {
+    "id": "psd-0286",
+    "word": "بوره",
+    "roman": "burá",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "sawdust"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D9%88%D8%B1%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0287",
+    "word": "بوزېدل",
+    "roman": "buzedə́l",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to buzz"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D9%88%D8%B2%DB%90%D8%AF%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0288",
+    "word": "بونا",
+    "roman": "bonā́",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "dwarf, midget"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D9%88%D9%86%D8%A7#Pashto"
+  },
+  {
+    "id": "psd-0289",
+    "word": "بوى",
+    "roman": "buy",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "smell"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D9%88%D9%89#Pashto"
+  },
+  {
+    "id": "psd-0290",
+    "word": "بوټان",
+    "roman": "buṭā́n",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "masculine",
+    "meaning": {
+      "en": "Bhutan (a country in South Asia, in the Himalayas)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D9%88%D9%BC%D8%A7%D9%86#Pashto"
+  },
+  {
+    "id": "psd-0291",
+    "word": "بوټپوهنه",
+    "roman": "buṭpohə́na",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "botany"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D9%88%D9%BC%D9%BE%D9%88%D9%87%D9%86%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0292",
+    "word": "بوڼېدل",
+    "roman": "buṇedə́l",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to buzz"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D9%88%DA%BC%DB%90%D8%AF%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0293",
+    "word": "بيا",
+    "roman": "byā",
+    "pos": "adv",
+    "posFa": "قید",
+    "gender": "",
+    "meaning": {
+      "en": "again"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D9%8A%D8%A7#Pashto"
+  },
+  {
+    "id": "psd-0294",
+    "word": "بيابان",
+    "roman": "byābān",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "desert, wasteland"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D9%8A%D8%A7%D8%A8%D8%A7%D9%86#Pashto"
+  },
+  {
+    "id": "psd-0295",
+    "word": "بيزو",
+    "roman": "bizó",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "monkey"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D9%8A%D8%B2%D9%88#Pashto"
+  },
+  {
+    "id": "psd-0296",
+    "word": "بيول",
+    "roman": "biwə́l",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to take"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D9%8A%D9%88%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0297",
+    "word": "بييی",
+    "roman": "biyay",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "zebra"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D9%8A%D9%8A%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0298",
+    "word": "بيژکۍ",
+    "roman": "bižakə́i",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "bison"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D9%8A%DA%98%DA%A9%DB%8D#Pashto"
+  },
+  {
+    "id": "psd-0299",
+    "word": "بڅرکی",
+    "roman": "bəśə́rkay",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "spark of fire"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%DA%85%D8%B1%DA%A9%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0300",
+    "word": "بچ",
+    "roman": "bač",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "border, edging, edge, rim; rescue, defense, protection"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%DA%86#Pashto"
+  }
+]

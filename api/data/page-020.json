@@ -1,0 +1,402 @@
+[
+  {
+    "id": "psd-0476",
+    "word": "دره",
+    "roman": "dará",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "valley; gorge, ravine, mountain pass, canyon"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AF%D8%B1%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0477",
+    "word": "دروازه",
+    "roman": "darwāzə",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "doorway"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AF%D8%B1%D9%88%D8%A7%D8%B2%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0478",
+    "word": "دروزه",
+    "roman": "druza",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "stubble, stumps of wheat, etc., left by the sickle; haulm"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AF%D8%B1%D9%88%D8%B2%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0479",
+    "word": "دروستل",
+    "roman": "dërwëstël",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to bring to you (to transport toward the second person)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AF%D8%B1%D9%88%D8%B3%D8%AA%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0480",
+    "word": "دروغ",
+    "roman": "droğ",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "lie; falsehood"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AF%D8%B1%D9%88%D8%BA#Pashto"
+  },
+  {
+    "id": "psd-0481",
+    "word": "درول",
+    "roman": "dërëwël",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to stop"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AF%D8%B1%D9%88%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0482",
+    "word": "دروند",
+    "roman": "drund",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "masculine",
+    "meaning": {
+      "en": "heavy; honorable; haunted"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AF%D8%B1%D9%88%D9%86%D8%AF#Pashto"
+  },
+  {
+    "id": "psd-0483",
+    "word": "دري",
+    "roman": "",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "Dari"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AF%D8%B1%D9%8A#Pashto"
+  },
+  {
+    "id": "psd-0484",
+    "word": "درکول",
+    "roman": "darkawël",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to give to you (to transfer one's possession toward the second person)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AF%D8%B1%DA%A9%D9%88%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0485",
+    "word": "درې",
+    "roman": "dre",
+    "pos": "num",
+    "posFa": "عدد",
+    "gender": "",
+    "meaning": {
+      "en": "three"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AF%D8%B1%DB%90#Pashto"
+  },
+  {
+    "id": "psd-0486",
+    "word": "درېدل",
+    "roman": "dredël",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to stand, to stop"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AF%D8%B1%DB%90%D8%AF%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0487",
+    "word": "دعوه",
+    "roman": "dâwa",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "claim"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AF%D8%B9%D9%88%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0488",
+    "word": "دغه",
+    "roman": "daǧə́",
+    "pos": "pron",
+    "posFa": "ضمیر",
+    "gender": "",
+    "meaning": {
+      "en": "this; these"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AF%D8%BA%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0489",
+    "word": "دفاع",
+    "roman": "",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "defense, protection"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AF%D9%81%D8%A7%D8%B9#Pashto"
+  },
+  {
+    "id": "psd-0490",
+    "word": "دقيقه",
+    "roman": "daqiqá",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "minute (unit of time)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AF%D9%82%D9%8A%D9%82%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0491",
+    "word": "دلته",
+    "roman": "dëlta",
+    "pos": "adv",
+    "posFa": "قید",
+    "gender": "",
+    "meaning": {
+      "en": "here"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AF%D9%84%D8%AA%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0492",
+    "word": "دلې",
+    "roman": "dale",
+    "pos": "adv",
+    "posFa": "قید",
+    "gender": "",
+    "meaning": {
+      "en": "here"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AF%D9%84%DB%90#Pashto"
+  },
+  {
+    "id": "psd-0493",
+    "word": "دواړه",
+    "roman": "dwā́ṛa",
+    "pos": "pron",
+    "posFa": "ضمیر",
+    "gender": "",
+    "meaning": {
+      "en": "both"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AF%D9%88%D8%A7%DA%93%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0494",
+    "word": "دوبی",
+    "roman": "dobay",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "summer"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AF%D9%88%D8%A8%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0495",
+    "word": "دود",
+    "roman": "dod",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "tradition, custom"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AF%D9%88%D8%AF#Pashto"
+  },
+  {
+    "id": "psd-0496",
+    "word": "دوست",
+    "roman": "dost",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "friend"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AF%D9%88%D8%B3%D8%AA#Pashto"
+  },
+  {
+    "id": "psd-0497",
+    "word": "دومره",
+    "roman": "dûmra",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "so much, this much"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AF%D9%88%D9%85%D8%B1%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0498",
+    "word": "دوه",
+    "roman": "dwa",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "two"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AF%D9%88%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0499",
+    "word": "دوه ژبی",
+    "roman": "dwa žə́bay",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "bilingual; insincere"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AF%D9%88%D9%87%20%DA%98%D8%A8%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0500",
+    "word": "دوولس",
+    "roman": "dwolas",
+    "pos": "num",
+    "posFa": "عدد",
+    "gender": "",
+    "meaning": {
+      "en": "twelve"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AF%D9%88%D9%88%D9%84%D8%B3#Pashto"
+  }
+]

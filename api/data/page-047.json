@@ -1,0 +1,402 @@
+[
+  {
+    "id": "psd-1151",
+    "word": "وګړپوهنه",
+    "roman": "wëgëṛpohëna",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "anthropology"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%DA%AB%DA%93%D9%BE%D9%88%D9%87%D9%86%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1152",
+    "word": "وګړی",
+    "roman": "wəgəṛáy",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "human; man; person"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%DA%AB%DA%93%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-1153",
+    "word": "وڼی",
+    "roman": "wëṇáy",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "hunter"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%DA%BC%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-1154",
+    "word": "ویاند",
+    "roman": "wayā́nd",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "spokesman"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%DB%8C%D8%A7%D9%86%D8%AF#Pashto"
+  },
+  {
+    "id": "psd-1155",
+    "word": "ویتنام",
+    "roman": "wiyatnām",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "",
+    "meaning": {
+      "en": "Vietnam (a country in Southeast Asia)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%DB%8C%D8%AA%D9%86%D8%A7%D9%85#Pashto"
+  },
+  {
+    "id": "psd-1156",
+    "word": "وینه",
+    "roman": "wina",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "blood"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%DB%8C%D9%86%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1157",
+    "word": "وېره",
+    "roman": "wéra",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "fear"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%DB%90%D8%B1%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1158",
+    "word": "وېرول",
+    "roman": "werawël",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to frighten, to scare, to terrify"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%DB%90%D8%B1%D9%88%D9%84#Pashto"
+  },
+  {
+    "id": "psd-1159",
+    "word": "وېرېدل",
+    "roman": "weredël",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to be afraid, to be scared"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%DB%90%D8%B1%DB%90%D8%AF%D9%84#Pashto"
+  },
+  {
+    "id": "psd-1160",
+    "word": "وېښتان",
+    "roman": "wex̌tân",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "hair"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%DB%90%DA%9A%D8%AA%D8%A7%D9%86#Pashto"
+  },
+  {
+    "id": "psd-1161",
+    "word": "وېښته",
+    "roman": "wex̌të",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "hair"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%DB%90%DA%9A%D8%AA%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1162",
+    "word": "ي",
+    "roman": "klaka ye",
+    "pos": "character",
+    "posFa": "حرف",
+    "gender": "",
+    "meaning": {
+      "en": "The forty-first letter of the Pashto alphabet, written in the Arabic script; preceded by ۀ and followed by ې."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%8A#Pashto"
+  },
+  {
+    "id": "psd-1163",
+    "word": "ي",
+    "roman": "",
+    "pos": "suffix",
+    "posFa": "پسوند",
+    "gender": "",
+    "meaning": {
+      "en": "indicates the third person plural present form of verbs; at the end of nouns and adjectives, indicates that the word is masculine in the singular oblique case or plural direct case; used in the non-declining adjective class"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%8A#Pashto"
+  },
+  {
+    "id": "psd-1164",
+    "word": "ياد",
+    "roman": "yād",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "memory"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%8A%D8%A7%D8%AF#Pashto"
+  },
+  {
+    "id": "psd-1165",
+    "word": "يم",
+    "roman": "yëm",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "am."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%8A%D9%85#Pashto"
+  },
+  {
+    "id": "psd-1166",
+    "word": "يما پاچا",
+    "roman": "",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "A Pashtun king, perhaps Jamshid (who was called Yima)."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%8A%D9%85%D8%A7%20%D9%BE%D8%A7%DA%86%D8%A7#Pashto"
+  },
+  {
+    "id": "psd-1167",
+    "word": "يهک",
+    "roman": "yhak",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "yak"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%8A%D9%87%DA%A9#Pashto"
+  },
+  {
+    "id": "psd-1168",
+    "word": "يو",
+    "roman": "yaw",
+    "pos": "num",
+    "posFa": "عدد",
+    "gender": "",
+    "meaning": {
+      "en": "one"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%8A%D9%88#Pashto"
+  },
+  {
+    "id": "psd-1169",
+    "word": "يوم",
+    "roman": "yûm",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "spade"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%8A%D9%88%D9%85#Pashto"
+  },
+  {
+    "id": "psd-1170",
+    "word": "يونی",
+    "roman": "yúnay",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "traveller"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%8A%D9%88%D9%86%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-1171",
+    "word": "يوولس",
+    "roman": "yawolas",
+    "pos": "num",
+    "posFa": "عدد",
+    "gender": "",
+    "meaning": {
+      "en": "eleven"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%8A%D9%88%D9%88%D9%84%D8%B3#Pashto"
+  },
+  {
+    "id": "psd-1172",
+    "word": "يږ",
+    "roman": "yəǵ",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "bear"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%8A%DA%96#Pashto"
+  },
+  {
+    "id": "psd-1173",
+    "word": "يګانه",
+    "roman": "yagāna",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "single, sole; unanimous, agreed"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%8A%DA%AB%D8%A7%D9%86%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1174",
+    "word": "يې",
+    "roman": "yé",
+    "pos": "pron",
+    "posFa": "ضمیر",
+    "gender": "",
+    "meaning": {
+      "en": "his (affixed form); her (affixed form); its (affixed form); their (affixed form)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%8A%DB%90#Pashto"
+  },
+  {
+    "id": "psd-1175",
+    "word": "ٙ",
+    "roman": "",
+    "pos": "character",
+    "posFa": "حرف",
+    "gender": "",
+    "meaning": {
+      "en": "A vowel diacritic used in Pashto to represent the sound"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%99#Pashto"
+  }
+]

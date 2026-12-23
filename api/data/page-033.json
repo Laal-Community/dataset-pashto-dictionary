@@ -1,0 +1,402 @@
+[
+  {
+    "id": "psd-0801",
+    "word": "قطب",
+    "roman": "qutb",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "pole"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%82%D8%B7%D8%A8#Pashto"
+  },
+  {
+    "id": "psd-0802",
+    "word": "قطر",
+    "roman": "qatër",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "masculine",
+    "meaning": {
+      "en": "Qatar (a country in West Asia in the Middle East)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%82%D8%B7%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-0803",
+    "word": "قهوه",
+    "roman": "qahwa",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "coffee"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%82%D9%87%D9%88%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0804",
+    "word": "قونسل",
+    "roman": "qonsúl",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "consul"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%82%D9%88%D9%86%D8%B3%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0805",
+    "word": "قيماغ",
+    "roman": "qaymãǧ",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "cream"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%82%D9%8A%D9%85%D8%A7%D8%BA#Pashto"
+  },
+  {
+    "id": "psd-0806",
+    "word": "كاچوغه",
+    "roman": "kâčoğa",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "spoon"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%83%D8%A7%DA%86%D9%88%D8%BA%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0807",
+    "word": "كره",
+    "roman": "kara",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "standard; accurate"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%83%D8%B1%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0808",
+    "word": "كوتره",
+    "roman": "kawtëra",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "pigeon"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%83%D9%88%D8%AA%D8%B1%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0809",
+    "word": "كوكنار",
+    "roman": "koknā́r",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "opium poppy (the head)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%83%D9%88%D9%83%D9%86%D8%A7%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-0810",
+    "word": "ل",
+    "roman": "lâm",
+    "pos": "character",
+    "posFa": "حرف",
+    "gender": "",
+    "meaning": {
+      "en": "The thirty-fourth letter of the Pashto alphabet, written in the Arabic script; preceded by ګ and followed by م."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0811",
+    "word": "لاجورد",
+    "roman": "",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "lapis lazuli"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%D8%A7%D8%AC%D9%88%D8%B1%D8%AF#Pashto"
+  },
+  {
+    "id": "psd-0812",
+    "word": "لار",
+    "roman": "lâr",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "way"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%D8%A7%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-0813",
+    "word": "لاريون",
+    "roman": "lâryun",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "demonstration, protest"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%D8%A7%D8%B1%D9%8A%D9%88%D9%86#Pashto"
+  },
+  {
+    "id": "psd-0814",
+    "word": "لاس",
+    "roman": "lâs",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "hand"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%D8%A7%D8%B3#Pashto"
+  },
+  {
+    "id": "psd-0815",
+    "word": "لاس ګاډی",
+    "roman": "lâs gâḍay",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "wheelbarrow"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%D8%A7%D8%B3%20%DA%AB%D8%A7%DA%89%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0816",
+    "word": "لاسليک",
+    "roman": "lāslik",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "signature"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%D8%A7%D8%B3%D9%84%D9%8A%DA%A9#Pashto"
+  },
+  {
+    "id": "psd-0817",
+    "word": "لامبل",
+    "roman": "lâmbël",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to swim; to bathe"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%D8%A7%D9%85%D8%A8%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0818",
+    "word": "لامبو",
+    "roman": "lâmbo",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "swimming"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%D8%A7%D9%85%D8%A8%D9%88#Pashto"
+  },
+  {
+    "id": "psd-0819",
+    "word": "لامپه",
+    "roman": "lāmpá",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "lamp"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%D8%A7%D9%85%D9%BE%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0820",
+    "word": "لبنان",
+    "roman": "lubnān",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "",
+    "meaning": {
+      "en": "Lebanon (a country in West Asia in the Middle East)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%D8%A8%D9%86%D8%A7%D9%86#Pashto"
+  },
+  {
+    "id": "psd-0821",
+    "word": "لرغونپوهنه",
+    "roman": "lërǧunpohëna",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "archaeology"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%D8%B1%D8%BA%D9%88%D9%86%D9%BE%D9%88%D9%87%D9%86%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0822",
+    "word": "لرل",
+    "roman": "",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to have"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%D8%B1%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0823",
+    "word": "لرګی",
+    "roman": "largay",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "wood; timber; stick"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%D8%B1%DA%AB%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0824",
+    "word": "لرې",
+    "roman": "lëre",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "far"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%D8%B1%DB%90#Pashto"
+  },
+  {
+    "id": "psd-0825",
+    "word": "لس",
+    "roman": "las",
+    "pos": "num",
+    "posFa": "عدد",
+    "gender": "",
+    "meaning": {
+      "en": "ten"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%D8%B3#Pashto"
+  }
+]

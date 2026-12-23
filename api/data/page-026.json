@@ -1,0 +1,402 @@
+[
+  {
+    "id": "psd-0626",
+    "word": "سوریه",
+    "roman": "sūrya",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "",
+    "meaning": {
+      "en": "Syria (a country in West Asia in the Middle East)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D9%88%D8%B1%DB%8C%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0627",
+    "word": "سوماليا",
+    "roman": "somālyā",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "",
+    "meaning": {
+      "en": "Somalia (a country in East Africa, in the Horn of Africa)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D9%88%D9%85%D8%A7%D9%84%D9%8A%D8%A7#Pashto"
+  },
+  {
+    "id": "psd-0628",
+    "word": "سومر",
+    "roman": "sumer",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "masculine",
+    "meaning": {
+      "en": "Sumer"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D9%88%D9%85%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-0629",
+    "word": "سوټک",
+    "roman": "soṭak",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "hammer"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D9%88%D9%BC%DA%A9#Pashto"
+  },
+  {
+    "id": "psd-0630",
+    "word": "سوډان",
+    "roman": "sūḍān",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "",
+    "meaning": {
+      "en": "Sudan (a country in North Africa and East Africa)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D9%88%DA%89%D8%A7%D9%86#Pashto"
+  },
+  {
+    "id": "psd-0631",
+    "word": "سوړ",
+    "roman": "soṛ",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "masculine",
+    "meaning": {
+      "en": "cold"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D9%88%DA%93#Pashto"
+  },
+  {
+    "id": "psd-0632",
+    "word": "سوی",
+    "roman": "soy",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "rabbit"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D9%88%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0633",
+    "word": "سوۍ",
+    "roman": "saway",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "rabbit"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D9%88%DB%8D#Pashto"
+  },
+  {
+    "id": "psd-0634",
+    "word": "سوېل",
+    "roman": "swel",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "south"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D9%88%DB%90%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0635",
+    "word": "سوېلی کوریا",
+    "roman": "sweli koryā",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "",
+    "meaning": {
+      "en": "South Korea (a country in East Asia, comprising the southern part of the Korean Peninsula)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D9%88%DB%90%D9%84%DB%8C%20%DA%A9%D9%88%D8%B1%DB%8C%D8%A7#Pashto"
+  },
+  {
+    "id": "psd-0636",
+    "word": "سياست",
+    "roman": "",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "politics"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D9%8A%D8%A7%D8%B3%D8%AA#Pashto"
+  },
+  {
+    "id": "psd-0637",
+    "word": "سياسي",
+    "roman": "siyāsí",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "political"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D9%8A%D8%A7%D8%B3%D9%8A#Pashto"
+  },
+  {
+    "id": "psd-0638",
+    "word": "سيلۍ",
+    "roman": "silai",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "flurry, gust, squall"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D9%8A%D9%84%DB%8D#Pashto"
+  },
+  {
+    "id": "psd-0639",
+    "word": "سيمه",
+    "roman": "sima",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "region"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D9%8A%D9%85%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0640",
+    "word": "سيند",
+    "roman": "sínd",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "river; Indus"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D9%8A%D9%86%D8%AF#Pashto"
+  },
+  {
+    "id": "psd-0641",
+    "word": "سينګار",
+    "roman": "singār",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "ornament; cosmetics, makeup"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D9%8A%D9%86%DA%AB%D8%A7%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-0642",
+    "word": "سټک",
+    "roman": "saṭak",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "sledgehammer"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D9%BC%DA%A9#Pashto"
+  },
+  {
+    "id": "psd-0643",
+    "word": "سپانده",
+    "roman": "spānda",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "harmal; Peganum harmala"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D9%BE%D8%A7%D9%86%D8%AF%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0644",
+    "word": "سپرلی",
+    "roman": "sparlay",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "spring"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D9%BE%D8%B1%D9%84%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0645",
+    "word": "سپره",
+    "roman": "spëra",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "feminine",
+    "meaning": {
+      "en": "Safar"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D9%BE%D8%B1%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0646",
+    "word": "سپلمۍ",
+    "roman": "spëlmëy",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "Calotropis; Calotropis procera"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D9%BE%D9%84%D9%85%DB%8D#Pashto"
+  },
+  {
+    "id": "psd-0647",
+    "word": "سپنج",
+    "roman": "spanj",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "sponge"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D9%BE%D9%86%D8%AC#Pashto"
+  },
+  {
+    "id": "psd-0648",
+    "word": "سپوږمۍ",
+    "roman": "spoǵməy",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "moon; moonlight"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D9%BE%D9%88%DA%96%D9%85%DB%8D#Pashto"
+  },
+  {
+    "id": "psd-0649",
+    "word": "سپين",
+    "roman": "spin",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "masculine",
+    "meaning": {
+      "en": "white"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D9%BE%D9%8A%D9%86#Pashto"
+  },
+  {
+    "id": "psd-0650",
+    "word": "سپين ږيری",
+    "roman": "spin ǵiray",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "elder; white bearded man"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D9%BE%D9%8A%D9%86%20%DA%96%D9%8A%D8%B1%DB%8C#Pashto"
+  }
+]

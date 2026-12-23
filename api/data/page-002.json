@@ -1,34 +1,402 @@
 [
   {
-    "id": "PRJ-005",
-    "name": "راهنمای مهارت‌های دیجیتال",
-    "category": "آموزش",
-    "description": "مسیرهای یادگیری مهارت‌های پایه دیجیتال",
-    "status": "فعال",
-    "updatedAt": "2026-11-10"
+    "id": "psd-0026",
+    "word": "ابادول",
+    "roman": "abādawə́l",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to populate; to build"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D8%A8%D8%A7%D8%AF%D9%88%D9%84#Pashto"
   },
   {
-    "id": "PRJ-006",
-    "name": "فهرست ابزارهای آزاد",
-    "category": "فناوری",
-    "description": "ابزارهای متن‌باز و رایگان برای توسعه‌دهندگان",
-    "status": "فعال",
-    "updatedAt": "2026-11-08"
+    "id": "psd-0027",
+    "word": "اباسین",
+    "roman": "abasín",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "masculine",
+    "meaning": {
+      "en": "Indus; a male given name, Abasin"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D8%A8%D8%A7%D8%B3%DB%8C%D9%86#Pashto"
   },
   {
-    "id": "PRJ-007",
-    "name": "اطلاعات نمونه شهرها",
-    "category": "داده‌های عمومی",
-    "description": "چند رکورد ساختگی برای آزمایش قالب داده",
-    "status": "در حال توسعه",
-    "updatedAt": "2026-11-05"
+    "id": "psd-0028",
+    "word": "ابدی",
+    "roman": "abadí",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "eternal, endless"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D8%A8%D8%AF%DB%8C#Pashto"
   },
   {
-    "id": "PRJ-008",
-    "name": "فرهنگ اصطلاحات محلی",
-    "category": "فرهنگ",
-    "description": "نمونه‌ای از اصطلاحات و توضیحات چندزبانه",
-    "status": "پیش‌نویس",
-    "updatedAt": "2026-11-02"
+    "id": "psd-0029",
+    "word": "اتبار",
+    "roman": "itbār",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "Sunday"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D8%AA%D8%A8%D8%A7%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-0030",
+    "word": "اتل",
+    "roman": "atəl",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "brave, bold, heroic"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D8%AA%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0031",
+    "word": "اتل",
+    "roman": "atəl",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "hero, champion, victor"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D8%AA%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0032",
+    "word": "اتلس",
+    "roman": "atəlas",
+    "pos": "num",
+    "posFa": "عدد",
+    "gender": "",
+    "meaning": {
+      "en": "eighteen"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D8%AA%D9%84%D8%B3#Pashto"
+  },
+  {
+    "id": "psd-0033",
+    "word": "اتله",
+    "roman": "atəl",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "feminine",
+    "meaning": {
+      "en": "brave, bold, heroic"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D8%AA%D9%84%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0034",
+    "word": "اتله",
+    "roman": "atə́la",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "female hero, heroine, champion, victor"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D8%AA%D9%84%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0035",
+    "word": "اته",
+    "roman": "atə́",
+    "pos": "num",
+    "posFa": "عدد",
+    "gender": "",
+    "meaning": {
+      "en": "eight"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D8%AA%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0036",
+    "word": "اتيا",
+    "roman": "atyā",
+    "pos": "num",
+    "posFa": "عدد",
+    "gender": "",
+    "meaning": {
+      "en": "eighty"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D8%AA%D9%8A%D8%A7#Pashto"
+  },
+  {
+    "id": "psd-0037",
+    "word": "اتڼ",
+    "roman": "ataṇ",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "attan dance"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D8%AA%DA%BC#Pashto"
+  },
+  {
+    "id": "psd-0038",
+    "word": "اجازه",
+    "roman": "ijāza",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "permission"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D8%AC%D8%A7%D8%B2%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0039",
+    "word": "احتلام",
+    "roman": "ehtelā́m",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "nocturnal emission"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%85#Pashto"
+  },
+  {
+    "id": "psd-0040",
+    "word": "احساس",
+    "roman": "ihsās",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "feeling; emotion"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D8%AD%D8%B3%D8%A7%D8%B3#Pashto"
+  },
+  {
+    "id": "psd-0041",
+    "word": "اخ",
+    "roman": "ax",
+    "pos": "intj",
+    "posFa": "صوت",
+    "gender": "",
+    "meaning": {
+      "en": "ouch"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D8%AE#Pashto"
+  },
+  {
+    "id": "psd-0042",
+    "word": "اخته",
+    "roman": "axta",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "busy, occupied; entangled"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D8%AE%D8%AA%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0043",
+    "word": "اخلئ پخلئ",
+    "roman": "axləi paxləi",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "cooking pot"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D8%AE%D9%84%D8%A6%20%D9%BE%D8%AE%D9%84%D8%A6#Pashto"
+  },
+  {
+    "id": "psd-0044",
+    "word": "اخيستل",
+    "roman": "axistəl",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to take; to buy, purchase"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D8%AE%D9%8A%D8%B3%D8%AA%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0045",
+    "word": "اخښل",
+    "roman": "axx̌ə́l",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to knead"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D8%AE%DA%9A%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0046",
+    "word": "اخښی",
+    "roman": "áxx̌ay",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "brother-in-law (wife's brother)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D8%AE%DA%9A%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0047",
+    "word": "ادعا",
+    "roman": "",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "claim, pretension, assertion"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D8%AF%D8%B9%D8%A7#Pashto"
+  },
+  {
+    "id": "psd-0048",
+    "word": "اذان",
+    "roman": "azān",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "adhan, call to prayer"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D8%B0%D8%A7%D9%86#Pashto"
+  },
+  {
+    "id": "psd-0049",
+    "word": "اردن",
+    "roman": "urdun",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "",
+    "meaning": {
+      "en": "Jordan (a country in West Asia in the Middle East); Jordan (a river in West Asia in the Middle East, that empties into the Dead Sea, flowing through Israel, the Golan Heights, the West Bank and Jordan)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D8%B1%D8%AF%D9%86#Pashto"
+  },
+  {
+    "id": "psd-0050",
+    "word": "ارزان",
+    "roman": "arzān",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "cheap"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D8%B1%D8%B2%D8%A7%D9%86#Pashto"
   }
 ]

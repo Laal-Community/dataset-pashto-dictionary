@@ -1,0 +1,402 @@
+[
+  {
+    "id": "psd-0301",
+    "word": "بچه",
+    "roman": "bačá",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "lad, fellow, boy"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%DA%86%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0302",
+    "word": "بډال",
+    "roman": "baḍál",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "wine"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%DA%89%D8%A7%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0303",
+    "word": "بډایه",
+    "roman": "buḍā́ya",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "affluent (person)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%DA%89%D8%A7%DB%8C%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0304",
+    "word": "بړستن",
+    "roman": "bṛǝstǝ́n",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "blanket"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%DA%93%D8%B3%D8%AA%D9%86#Pashto"
+  },
+  {
+    "id": "psd-0305",
+    "word": "بکاڼه",
+    "roman": "bakā́ṇa",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "chinaberry (melia azedarach)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%DA%A9%D8%A7%DA%BC%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0306",
+    "word": "بګړۍ",
+    "roman": "bagṛə́j",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "turban"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%DA%AB%DA%93%DB%8D#Pashto"
+  },
+  {
+    "id": "psd-0307",
+    "word": "بڼ",
+    "roman": "baṇ",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "garden; orchard"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%DA%BC#Pashto"
+  },
+  {
+    "id": "psd-0308",
+    "word": "بڼهار",
+    "roman": "bəṇəhā́r",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "buzzing"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%DA%BC%D9%87%D8%A7%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-0309",
+    "word": "بڼوال",
+    "roman": "bəṇwā́l",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "gardener"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%DA%BC%D9%88%D8%A7%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0310",
+    "word": "بڼکه",
+    "roman": "baṇə́ka",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "feather"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%DA%BC%DA%A9%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0311",
+    "word": "بڼکی",
+    "roman": "bəṇkáy",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "buzzer"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%DA%BC%DA%A9%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0312",
+    "word": "بې سا",
+    "roman": "be sā",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "inanimate; breathless"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%DB%90%20%D8%B3%D8%A7#Pashto"
+  },
+  {
+    "id": "psd-0313",
+    "word": "بې شرمه",
+    "roman": "be šarma",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "shameless"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%DB%90%20%D8%B4%D8%B1%D9%85%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0314",
+    "word": "بې له",
+    "roman": "",
+    "pos": "prep",
+    "posFa": "حرف اضافه",
+    "gender": "",
+    "meaning": {
+      "en": "without"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%DB%90%20%D9%84%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0315",
+    "word": "بې نياوه",
+    "roman": "be nyāwa",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "just, unfair"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%DB%90%20%D9%86%D9%8A%D8%A7%D9%88%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0316",
+    "word": "بې ځانه",
+    "roman": "be źāna",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "lifeless"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%DB%90%20%DA%81%D8%A7%D9%86%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0317",
+    "word": "بې کاره",
+    "roman": "be kāra",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "worthless, useless"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%DB%90%20%DA%A9%D8%A7%D8%B1%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0318",
+    "word": "بېخي",
+    "roman": "bexi",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "completely, very"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%DB%90%D8%AE%D9%8A#Pashto"
+  },
+  {
+    "id": "psd-0319",
+    "word": "بېخي",
+    "roman": "bexi",
+    "pos": "adv",
+    "posFa": "قید",
+    "gender": "",
+    "meaning": {
+      "en": "very, to a great extent"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%DB%90%D8%AE%D9%8A#Pashto"
+  },
+  {
+    "id": "psd-0320",
+    "word": "بېرته",
+    "roman": "berta",
+    "pos": "adv",
+    "posFa": "قید",
+    "gender": "",
+    "meaning": {
+      "en": "back, again"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%DB%90%D8%B1%D8%AA%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0321",
+    "word": "بېـ",
+    "roman": "be-",
+    "pos": "prefix",
+    "posFa": "پیشوند",
+    "gender": "",
+    "meaning": {
+      "en": "without; dis-, -less"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%DB%90%D9%80#Pashto"
+  },
+  {
+    "id": "psd-0322",
+    "word": "بېل",
+    "roman": "bel",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "separate; distinct"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%DB%90%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0323",
+    "word": "بېل بېل",
+    "roman": "bel-bél",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "separate, various, different"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%DB%90%D9%84%20%D8%A8%DB%90%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0324",
+    "word": "بېلتون",
+    "roman": "beltún",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "separation"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%DB%90%D9%84%D8%AA%D9%88%D9%86#Pashto"
+  },
+  {
+    "id": "psd-0325",
+    "word": "بېله",
+    "roman": "belá",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "trough, gutter; branch (of a river); small island, sand bar, shallows"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%DB%90%D9%84%D9%87#Pashto"
+  }
+]

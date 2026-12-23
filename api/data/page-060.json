@@ -1,0 +1,402 @@
+[
+  {
+    "id": "psd-1476",
+    "word": "کوربه",
+    "roman": "korba",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "host"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%D9%88%D8%B1%D8%A8%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1477",
+    "word": "کورنۍ",
+    "roman": "koranə́y",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "family; household"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%D9%88%D8%B1%D9%86%DB%8D#Pashto"
+  },
+  {
+    "id": "psd-1478",
+    "word": "کوس",
+    "roman": "kwës",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "vagina; vulva"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%D9%88%D8%B3#Pashto"
+  },
+  {
+    "id": "psd-1479",
+    "word": "کول",
+    "roman": "kaw",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to do, make"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%D9%88%D9%84#Pashto"
+  },
+  {
+    "id": "psd-1480",
+    "word": "کومی",
+    "roman": "kumay",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "pharynx"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%D9%88%D9%85%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-1481",
+    "word": "کونه",
+    "roman": "kwëna",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "ass, butt, backside"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%D9%88%D9%86%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1482",
+    "word": "کونړ",
+    "roman": "Kunaṛ",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "",
+    "meaning": {
+      "en": "Kunar (a province of Afghanistan)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%D9%88%D9%86%DA%93#Pashto"
+  },
+  {
+    "id": "psd-1483",
+    "word": "کونګرى",
+    "roman": "kúngray",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "puppy, pup, whelp, cub"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%D9%88%D9%86%DA%AB%D8%B1%D9%89#Pashto"
+  },
+  {
+    "id": "psd-1484",
+    "word": "کوهاټ",
+    "roman": "kohāṭ",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "",
+    "meaning": {
+      "en": "Kohat (a city in Kohat district, Khyber Pakhtunkhwa, Pakistan)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%D9%88%D9%87%D8%A7%D9%BC#Pashto"
+  },
+  {
+    "id": "psd-1485",
+    "word": "کوټ",
+    "roman": "koṭ",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "fort; stronghold; citadel, fortress; house, room"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%D9%88%D9%BC#Pashto"
+  },
+  {
+    "id": "psd-1486",
+    "word": "کوټه",
+    "roman": "koṭa",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "room, cell"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%D9%88%D9%BC%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1487",
+    "word": "کوڅه",
+    "roman": "",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "alley"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%D9%88%DA%85%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1488",
+    "word": "کوچنی",
+    "roman": "kučnay",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "small"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%D9%88%DA%86%D9%86%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-1489",
+    "word": "کوکو",
+    "roman": "koko",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "masculine",
+    "meaning": {
+      "en": "sweet, cute, adorable"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%D9%88%DA%A9%D9%88#Pashto"
+  },
+  {
+    "id": "psd-1490",
+    "word": "کوڼ",
+    "roman": "kuṇ",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "masculine",
+    "meaning": {
+      "en": "deaf"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%D9%88%DA%BC#Pashto"
+  },
+  {
+    "id": "psd-1491",
+    "word": "کټی",
+    "roman": "kaṭay",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "calf (of a cow or buffalo), young buffalo"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%D9%BC%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-1492",
+    "word": "کډبه",
+    "roman": "kaḍbá",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "nomad"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%DA%89%D8%A8%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1493",
+    "word": "کډغالی",
+    "roman": "kaḍghā́laj",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "cabin, hut, shack (made of cane or grass); henhouse (made of cane or grass)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%DA%89%D8%BA%D8%A7%D9%84%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-1494",
+    "word": "کډه",
+    "roman": "káḍa",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "family (among nomads); a nomad's wife; a nomad's camp; furniture, household goods and utensils"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%DA%89%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1495",
+    "word": "کډو",
+    "roman": "kaḍú",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "pumpkin"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%DA%89%D9%88#Pashto"
+  },
+  {
+    "id": "psd-1496",
+    "word": "کډوال",
+    "roman": "kaḍwā́l",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "family, having a family; nomad, man who has a family"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%DA%89%D9%88%D8%A7%D9%84#Pashto"
+  },
+  {
+    "id": "psd-1497",
+    "word": "کړ",
+    "roman": "këṛ",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "a verb"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%DA%93#Pashto"
+  },
+  {
+    "id": "psd-1498",
+    "word": "کړه",
+    "roman": "kṛë",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "character, behaviour, mannerisms"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%DA%93%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1499",
+    "word": "کښت",
+    "roman": "kəx̌t",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "seeding, planting, sowing"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%DA%9A%D8%AA#Pashto"
+  },
+  {
+    "id": "psd-1500",
+    "word": "کښې",
+    "roman": "kx̌e",
+    "pos": "postp",
+    "posFa": "حرف اضافهٔ پسین",
+    "gender": "",
+    "meaning": {
+      "en": "in"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%DA%9A%DB%90#Pashto"
+  }
+]

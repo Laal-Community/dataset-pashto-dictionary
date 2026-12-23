@@ -1,0 +1,402 @@
+[
+  {
+    "id": "psd-1001",
+    "word": "نارنجي",
+    "roman": "nârënji",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "orange"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%86%D8%A7%D8%B1%D9%86%D8%AC%D9%8A#Pashto"
+  },
+  {
+    "id": "psd-1002",
+    "word": "نارينه",
+    "roman": "nâriná",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "masculine, manly"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%86%D8%A7%D8%B1%D9%8A%D9%86%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1003",
+    "word": "ناسم",
+    "roman": "nâsëm",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "wrong"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%86%D8%A7%D8%B3%D9%85#Pashto"
+  },
+  {
+    "id": "psd-1004",
+    "word": "ناـ",
+    "roman": "nâ-",
+    "pos": "prefix",
+    "posFa": "پیشوند",
+    "gender": "",
+    "meaning": {
+      "en": "non-; dis-; in-; un-"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%86%D8%A7%D9%80#Pashto"
+  },
+  {
+    "id": "psd-1005",
+    "word": "ناڅاپی",
+    "roman": "nāśāpī",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "sudden, abrupt"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%86%D8%A7%DA%85%D8%A7%D9%BE%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-1006",
+    "word": "ناڅاپی",
+    "roman": "nāśāpī",
+    "pos": "adv",
+    "posFa": "قید",
+    "gender": "",
+    "meaning": {
+      "en": "suddenly; accidentally"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%86%D8%A7%DA%85%D8%A7%D9%BE%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-1007",
+    "word": "ناړولی",
+    "roman": "nāṛawëlai",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "masculine",
+    "meaning": {
+      "en": "upside down"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%86%D8%A7%DA%93%D9%88%D9%84%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-1008",
+    "word": "نبي",
+    "roman": "nabi",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "prophet"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%86%D8%A8%D9%8A#Pashto"
+  },
+  {
+    "id": "psd-1009",
+    "word": "نتيجه",
+    "roman": "natijá",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "result"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%86%D8%AA%D9%8A%D8%AC%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1010",
+    "word": "نثر",
+    "roman": "nasr",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "prose"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%86%D8%AB%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-1011",
+    "word": "نجلۍ",
+    "roman": "njëlëy",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "girl"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%86%D8%AC%D9%84%DB%8D#Pashto"
+  },
+  {
+    "id": "psd-1012",
+    "word": "نرکاشه",
+    "roman": "nërkâša",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "impala"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%86%D8%B1%DA%A9%D8%A7%D8%B4%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1013",
+    "word": "نرګس",
+    "roman": "nargis",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "the narcissus"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%86%D8%B1%DA%AB%D8%B3#Pashto"
+  },
+  {
+    "id": "psd-1014",
+    "word": "نس",
+    "roman": "nas",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "stomach, belly"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%86%D8%B3#Pashto"
+  },
+  {
+    "id": "psd-1015",
+    "word": "نسخه",
+    "roman": "nusxá",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "copy"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%86%D8%B3%D8%AE%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1016",
+    "word": "نسل",
+    "roman": "nasl",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "generation"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%86%D8%B3%D9%84#Pashto"
+  },
+  {
+    "id": "psd-1017",
+    "word": "نسواري",
+    "roman": "naswâri",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "brown"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%86%D8%B3%D9%88%D8%A7%D8%B1%D9%8A#Pashto"
+  },
+  {
+    "id": "psd-1018",
+    "word": "نشت",
+    "roman": "nëšt",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "nought; naught; zero"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%86%D8%B4%D8%AA#Pashto"
+  },
+  {
+    "id": "psd-1019",
+    "word": "نشت",
+    "roman": "nëšt",
+    "pos": "num",
+    "posFa": "عدد",
+    "gender": "",
+    "meaning": {
+      "en": "zero"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%86%D8%B4%D8%AA#Pashto"
+  },
+  {
+    "id": "psd-1020",
+    "word": "نطفه",
+    "roman": "notfa",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "sperm"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%86%D8%B7%D9%81%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1021",
+    "word": "نغد",
+    "roman": "nağad",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "cash"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%86%D8%BA%D8%AF#Pashto"
+  },
+  {
+    "id": "psd-1022",
+    "word": "نقطه",
+    "roman": "noqtá",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "point; full stop"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%86%D9%82%D8%B7%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1023",
+    "word": "نمازديګر",
+    "roman": "nəmâzdigar",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "asr prayer; afternoon"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%86%D9%85%D8%A7%D8%B2%D8%AF%D9%8A%DA%AB%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-1024",
+    "word": "نماسخوتن",
+    "roman": "nəmâsxotan",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "isha; evening"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%86%D9%85%D8%A7%D8%B3%D8%AE%D9%88%D8%AA%D9%86#Pashto"
+  },
+  {
+    "id": "psd-1025",
+    "word": "نماسپېښين",
+    "roman": "nəmâzpex̌in",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "dhuhr prayer; noon"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%86%D9%85%D8%A7%D8%B3%D9%BE%DB%90%DA%9A%D9%8A%D9%86#Pashto"
+  }
+]

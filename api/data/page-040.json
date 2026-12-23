@@ -1,0 +1,402 @@
+[
+  {
+    "id": "psd-0976",
+    "word": "مړۍ",
+    "roman": "maṛəi",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "bread"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%DA%93%DB%8D#Pashto"
+  },
+  {
+    "id": "psd-0977",
+    "word": "مړې",
+    "roman": "mëṛe",
+    "pos": "intj",
+    "posFa": "صوت",
+    "gender": "",
+    "meaning": {
+      "en": "a (feminine) dude, dudess; A term of address for woman"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%DA%93%DB%90#Pashto"
+  },
+  {
+    "id": "psd-0978",
+    "word": "مږه",
+    "roman": "məɡa",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "rat, large field mouse; calf (of the leg)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%DA%96%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0979",
+    "word": "مګر",
+    "roman": "magar",
+    "pos": "conj",
+    "posFa": "حرف ربط",
+    "gender": "",
+    "meaning": {
+      "en": "but, yet, however"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%DA%AB%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-0980",
+    "word": "مڼه",
+    "roman": "maṇa",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "apple"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%DA%BC%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0981",
+    "word": "میاشت",
+    "roman": "miâšt",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "month"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%DB%8C%D8%A7%D8%B4%D8%AA#Pashto"
+  },
+  {
+    "id": "psd-0982",
+    "word": "میرزا",
+    "roman": "mírzâ",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "clerk"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%DB%8C%D8%B1%D8%B2%D8%A7#Pashto"
+  },
+  {
+    "id": "psd-0983",
+    "word": "مې",
+    "roman": "mé",
+    "pos": "pron",
+    "posFa": "ضمیر",
+    "gender": "",
+    "meaning": {
+      "en": "my (affixed form)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%DB%90#Pashto"
+  },
+  {
+    "id": "psd-0984",
+    "word": "مېترو",
+    "roman": "metro",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "metro, subway"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%DB%90%D8%AA%D8%B1%D9%88#Pashto"
+  },
+  {
+    "id": "psd-0985",
+    "word": "مېتود",
+    "roman": "metód",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "method"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%DB%90%D8%AA%D9%88%D8%AF#Pashto"
+  },
+  {
+    "id": "psd-0986",
+    "word": "مېخ",
+    "roman": "mex",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "nail"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%DB%90%D8%AE#Pashto"
+  },
+  {
+    "id": "psd-0987",
+    "word": "مېز",
+    "roman": "mez",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "table"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%DB%90%D8%B2#Pashto"
+  },
+  {
+    "id": "psd-0988",
+    "word": "مېشت",
+    "roman": "mešt",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "masculine",
+    "meaning": {
+      "en": "settled"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%DB%90%D8%B4%D8%AA#Pashto"
+  },
+  {
+    "id": "psd-0989",
+    "word": "مېشتول",
+    "roman": "meštawë́l",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to settle; to cause to take up residence"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%DB%90%D8%B4%D8%AA%D9%88%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0990",
+    "word": "مېشيکو",
+    "roman": "Mešiko",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "feminine",
+    "meaning": {
+      "en": "Mexico (a country in North America)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%DB%90%D8%B4%D9%8A%DA%A9%D9%88#Pashto"
+  },
+  {
+    "id": "psd-0991",
+    "word": "مېشکوړ",
+    "roman": "meškoṛ",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "a large jujube"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%DB%90%D8%B4%DA%A9%D9%88%DA%93#Pashto"
+  },
+  {
+    "id": "psd-0992",
+    "word": "مېلمه",
+    "roman": "melma",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "guest"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%DB%90%D9%84%D9%85%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0993",
+    "word": "مېله",
+    "roman": "melá",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "a fair"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%DB%90%D9%84%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0994",
+    "word": "مېلوه",
+    "roman": "melawa",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "vine; grape"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%DB%90%D9%84%D9%88%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0995",
+    "word": "مېنه",
+    "roman": "",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "country, home(land), dwelling place"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%DB%90%D9%86%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0996",
+    "word": "مېچن",
+    "roman": "mečën",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "handmill; quern"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%DB%90%DA%86%D9%86#Pashto"
+  },
+  {
+    "id": "psd-0997",
+    "word": "مېړګی",
+    "roman": "meṛgay",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "pony"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%DB%90%DA%93%DA%AB%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0998",
+    "word": "مېړۀ",
+    "roman": "meṛë",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "husband"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%DB%90%DA%93%DB%80#Pashto"
+  },
+  {
+    "id": "psd-0999",
+    "word": "مېښه",
+    "roman": "mex̌a",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "buffalo"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%DB%90%DA%9A%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1000",
+    "word": "ن",
+    "roman": "nun",
+    "pos": "character",
+    "posFa": "حرف",
+    "gender": "",
+    "meaning": {
+      "en": "The thirty-sixth letter of the Pashto alphabet, written in the Arabic script; preceded by م and followed by ڼ."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%86#Pashto"
+  }
+]

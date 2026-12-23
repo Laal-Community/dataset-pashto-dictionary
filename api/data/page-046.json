@@ -1,0 +1,402 @@
+[
+  {
+    "id": "psd-1126",
+    "word": "ونه",
+    "roman": "wəna",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "tree; Turpentine tree (Pistacia atlantica or Pistacia khinjuk)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%D9%86%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1127",
+    "word": "وو",
+    "roman": "wo",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "wind"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%D9%88#Pashto"
+  },
+  {
+    "id": "psd-1128",
+    "word": "وولونګ چای",
+    "roman": "wûlong čây",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "oolong tea"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%D9%88%D9%84%D9%88%D9%86%DA%AB%20%DA%86%D8%A7%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-1129",
+    "word": "ووړکی",
+    "roman": "woṛkai",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "boy"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%D9%88%DA%93%DA%A9%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-1130",
+    "word": "ووړکۍ",
+    "roman": "woṛkëy",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "girl"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%D9%88%DA%93%DA%A9%DB%8D#Pashto"
+  },
+  {
+    "id": "psd-1131",
+    "word": "ووړی",
+    "roman": "woṛay",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "summer"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%D9%88%DA%93%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-1132",
+    "word": "ويده",
+    "roman": "widë",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "asleep"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%D9%8A%D8%AF%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1133",
+    "word": "ويشتل",
+    "roman": "wištël",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to shoot"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%D9%8A%D8%B4%D8%AA%D9%84#Pashto"
+  },
+  {
+    "id": "psd-1134",
+    "word": "وينم",
+    "roman": "winəm",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "I see."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%D9%8A%D9%86%D9%85#Pashto"
+  },
+  {
+    "id": "psd-1135",
+    "word": "وينه",
+    "roman": "waynë́",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "termite; white ant"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%D9%8A%D9%86%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1136",
+    "word": "وينګ",
+    "roman": "wayang",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "pronunciation"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%D9%8A%D9%86%DA%AB#Pashto"
+  },
+  {
+    "id": "psd-1137",
+    "word": "ويه",
+    "roman": "waya",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "egg"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%D9%8A%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1138",
+    "word": "وييونه",
+    "roman": "wiyuna",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "words"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%D9%8A%D9%8A%D9%88%D9%86%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1139",
+    "word": "وييپانګه",
+    "roman": "wëyipānga",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "dictionary"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%D9%8A%D9%8A%D9%BE%D8%A7%D9%86%DA%AB%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1140",
+    "word": "ويی",
+    "roman": "wëyay",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "a word"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%D9%8A%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-1141",
+    "word": "وټه",
+    "roman": "wëṭa",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "economy; The system of production and distribution and consumption. The overall measure of a currency system; as the national economy."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%D9%BC%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1142",
+    "word": "وټه ييز",
+    "roman": "wëṭa yiz",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "economic"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%D9%BC%D9%87%20%D9%8A%D9%8A%D8%B2#Pashto"
+  },
+  {
+    "id": "psd-1143",
+    "word": "وړ",
+    "roman": "wëṛ",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "masculine",
+    "meaning": {
+      "en": "suitable, appropriate"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%DA%93#Pashto"
+  },
+  {
+    "id": "psd-1144",
+    "word": "وړوکی",
+    "roman": "waṛukay",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "small"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%DA%93%D9%88%DA%A9%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-1145",
+    "word": "وړيا",
+    "roman": "wëṛyâ",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "free"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%DA%93%D9%8A%D8%A7#Pashto"
+  },
+  {
+    "id": "psd-1146",
+    "word": "وړۍ",
+    "roman": "",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "wool"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%DA%93%DB%8D#Pashto"
+  },
+  {
+    "id": "psd-1147",
+    "word": "وږی",
+    "roman": "wëǵay",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "masculine",
+    "meaning": {
+      "en": "hungry"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%DA%96%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-1148",
+    "word": "وژل",
+    "roman": "wažəl",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "killing, murder; putting out, extinguishing (of fire); (plural) suppression, stifling (of feeling etc.)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%DA%98%D9%84#Pashto"
+  },
+  {
+    "id": "psd-1149",
+    "word": "وژل",
+    "roman": "wažəl",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to kill; to put out; extinguish (fire); to kill; strangle, suffocate"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%DA%98%D9%84#Pashto"
+  },
+  {
+    "id": "psd-1150",
+    "word": "وګړواکي",
+    "roman": "wëgëṛwâki",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "democracy"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%DA%AB%DA%93%D9%88%D8%A7%DA%A9%D9%8A#Pashto"
+  }
+]

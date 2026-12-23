@@ -1,0 +1,402 @@
+[
+  {
+    "id": "psd-1101",
+    "word": "ور",
+    "roman": "",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "door"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-1102",
+    "word": "ور",
+    "roman": "",
+    "pos": "pron",
+    "posFa": "ضمیر",
+    "gender": "",
+    "meaning": {
+      "en": "toward them, him or her (pronominal prefix of the third person)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-1103",
+    "word": "ورشو",
+    "roman": "waršo",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "meadow; a field for grazing"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%D8%B1%D8%B4%D9%88#Pashto"
+  },
+  {
+    "id": "psd-1104",
+    "word": "ورو",
+    "roman": "wro",
+    "pos": "adv",
+    "posFa": "قید",
+    "gender": "",
+    "meaning": {
+      "en": "slowly"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%D8%B1%D9%88#Pashto"
+  },
+  {
+    "id": "psd-1105",
+    "word": "ورور",
+    "roman": "wror",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "brother"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%D8%B1%D9%88%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-1106",
+    "word": "وروست",
+    "roman": "wrōst",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "masculine",
+    "meaning": {
+      "en": "rotten"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%D8%B1%D9%88%D8%B3%D8%AA#Pashto"
+  },
+  {
+    "id": "psd-1107",
+    "word": "وروستل",
+    "roman": "warwastël",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to bring to them, him or her (to transport toward the third person)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%D8%B1%D9%88%D8%B3%D8%AA%D9%84#Pashto"
+  },
+  {
+    "id": "psd-1108",
+    "word": "وروغ",
+    "roman": "wroǧ",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "crow, raven"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%D8%B1%D9%88%D8%BA#Pashto"
+  },
+  {
+    "id": "psd-1109",
+    "word": "وروځه",
+    "roman": "wrúźa",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "eyebrow"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%D8%B1%D9%88%DA%81%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1110",
+    "word": "وريجې",
+    "roman": "wrije",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "rice"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%D8%B1%D9%8A%D8%AC%DB%90#Pashto"
+  },
+  {
+    "id": "psd-1111",
+    "word": "وريژې",
+    "roman": "wriže",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "rice"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%D8%B1%D9%8A%DA%98%DB%90#Pashto"
+  },
+  {
+    "id": "psd-1112",
+    "word": "ورځ",
+    "roman": "wraź",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "day"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%D8%B1%DA%81#Pashto"
+  },
+  {
+    "id": "psd-1113",
+    "word": "ورځ په ورځ",
+    "roman": "wrëź pë wrëź",
+    "pos": "adv",
+    "posFa": "قید",
+    "gender": "",
+    "meaning": {
+      "en": "day by day, daily"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%D8%B1%DA%81%20%D9%BE%D9%87%20%D9%88%D8%B1%DA%81#Pashto"
+  },
+  {
+    "id": "psd-1114",
+    "word": "ورکول",
+    "roman": "warkawël",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to give to them, him or her (to transfer one's possession toward the third person)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%D8%B1%DA%A9%D9%88%D9%84#Pashto"
+  },
+  {
+    "id": "psd-1115",
+    "word": "ورېغ",
+    "roman": "wreǧ",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "ink, dye"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%D8%B1%DB%90%D8%BA#Pashto"
+  },
+  {
+    "id": "psd-1116",
+    "word": "ورېښم",
+    "roman": "wrex̌əm",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "silk"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%D8%B1%DB%90%DA%9A%D9%85#Pashto"
+  },
+  {
+    "id": "psd-1117",
+    "word": "وزر",
+    "roman": "wazár",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "wing; fin, flipper; feather; arm"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%D8%B2%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-1118",
+    "word": "وزير",
+    "roman": "Wëzír",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "masculine",
+    "meaning": {
+      "en": "Wazir, a Pashtun tribe; a male given name, Wazir, from Arabic"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%D8%B2%D9%8A%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-1119",
+    "word": "وزیرستان",
+    "roman": "Waziristan",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "",
+    "meaning": {
+      "en": "Waziristan (a mountainous region in northwestern Pakistan)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%D8%B2%DB%8C%D8%B1%D8%B3%D8%AA%D8%A7%D9%86#Pashto"
+  },
+  {
+    "id": "psd-1120",
+    "word": "وسپنه",
+    "roman": "wë́spëna",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "iron"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%D8%B3%D9%BE%D9%86%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1121",
+    "word": "ولسوالي",
+    "roman": "wëlëswâli",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "district"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%D9%84%D8%B3%D9%88%D8%A7%D9%84%D9%8A#Pashto"
+  },
+  {
+    "id": "psd-1122",
+    "word": "ولسوالۍ",
+    "roman": "wëlëswâlai",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "districts; plural of ولسوالي"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%D9%84%D8%B3%D9%88%D8%A7%D9%84%DB%8D#Pashto"
+  },
+  {
+    "id": "psd-1123",
+    "word": "ولسي جرګه",
+    "roman": "ulësi jarga",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "Parliament; the lower house"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%D9%84%D8%B3%D9%8A%20%D8%AC%D8%B1%DA%AB%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1124",
+    "word": "وله",
+    "roman": "wala",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "willow"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%D9%84%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1125",
+    "word": "ولور",
+    "roman": "walwar",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "bride price"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%D9%84%D9%88%D8%B1#Pashto"
+  }
+]

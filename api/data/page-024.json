@@ -1,0 +1,402 @@
+[
+  {
+    "id": "psd-0576",
+    "word": "زېږېدل",
+    "roman": "zeǵedël",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to be born"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B2%DB%90%DA%96%DB%90%D8%AF%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0577",
+    "word": "س",
+    "roman": "sin",
+    "pos": "character",
+    "posFa": "حرف",
+    "gender": "",
+    "meaning": {
+      "en": "The twenty-first letter of the Pashto alphabet, written in the Arabic script; preceded by ږ and followed by ش."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3#Pashto"
+  },
+  {
+    "id": "psd-0578",
+    "word": "سا",
+    "roman": "sā",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "breath; soul; throat; stink, reek"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D8%A7#Pashto"
+  },
+  {
+    "id": "psd-0579",
+    "word": "سابه",
+    "roman": "",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "vegetables, greens"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D8%A7%D8%A8%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0580",
+    "word": "سابون",
+    "roman": "sābūn",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "soap"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D8%A7%D8%A8%D9%88%D9%86#Pashto"
+  },
+  {
+    "id": "psd-0581",
+    "word": "ساتل",
+    "roman": "",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to save up, to spare (for future use); to hire (a servant, etc), to keep (livestock); to maintain (good connections); to care, to look after"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D8%A7%D8%AA%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0582",
+    "word": "ساحل",
+    "roman": "",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "coast"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D8%A7%D8%AD%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0583",
+    "word": "ساحلي",
+    "roman": "",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "coastal"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D8%A7%D8%AD%D9%84%D9%8A#Pashto"
+  },
+  {
+    "id": "psd-0584",
+    "word": "ساده",
+    "roman": "sādá",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "simple, uncomplicated, unpretentious, artless, primitive; simple-minded, credulous, naïve; short-witted, mentally limited; pure, without contaminants"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D8%A7%D8%AF%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0585",
+    "word": "سادو",
+    "roman": "sādú",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "swindler, imposter, cheat"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D8%A7%D8%AF%D9%88#Pashto"
+  },
+  {
+    "id": "psd-0586",
+    "word": "ساوو",
+    "roman": "sāwú",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "noble, of noble birth, aristocrat"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D8%A7%D9%88%D9%88#Pashto"
+  },
+  {
+    "id": "psd-0587",
+    "word": "ساوڼ",
+    "roman": "sāwaṇ",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "Shraavana"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D8%A7%D9%88%DA%BC#Pashto"
+  },
+  {
+    "id": "psd-0588",
+    "word": "ساپټ",
+    "roman": "sâpaṭ",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "wholly; entirely; completely"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D8%A7%D9%BE%D9%BC#Pashto"
+  },
+  {
+    "id": "psd-0589",
+    "word": "ساچمه",
+    "roman": "sāčma",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "buckshot"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D8%A7%DA%86%D9%85%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0590",
+    "word": "ساک",
+    "roman": "sâk",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "",
+    "meaning": {
+      "en": "Vaisakha (second month of the Vikrami calendar)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D8%A7%DA%A9#Pashto"
+  },
+  {
+    "id": "psd-0591",
+    "word": "ستا",
+    "roman": "stâ",
+    "pos": "pron",
+    "posFa": "ضمیر",
+    "gender": "",
+    "meaning": {
+      "en": "your (possessive of ته)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D8%AA%D8%A7#Pashto"
+  },
+  {
+    "id": "psd-0592",
+    "word": "ستاسې",
+    "roman": "stāse",
+    "pos": "pron",
+    "posFa": "ضمیر",
+    "gender": "",
+    "meaning": {
+      "en": "your (plural); your (singular, formal)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D8%AA%D8%A7%D8%B3%DB%90#Pashto"
+  },
+  {
+    "id": "psd-0593",
+    "word": "ستايل",
+    "roman": "",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to praise"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D8%AA%D8%A7%D9%8A%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0594",
+    "word": "ستر",
+    "roman": "stër",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "large, great, big"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D8%AA%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-0595",
+    "word": "سترګه",
+    "roman": "stərga",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "eye"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D8%AA%D8%B1%DA%AB%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0596",
+    "word": "سترګې په لار کول",
+    "roman": "stërge pë lâr këwël",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to wait"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D8%AA%D8%B1%DA%AB%DB%90%20%D9%BE%D9%87%20%D9%84%D8%A7%D8%B1%20%DA%A9%D9%88%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0597",
+    "word": "ستن",
+    "roman": "stən",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "needle; awl; pin; syringe"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D8%AA%D9%86#Pashto"
+  },
+  {
+    "id": "psd-0598",
+    "word": "ستورڅک",
+    "roman": "storśak",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "skyscraper"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D8%AA%D9%88%D8%B1%DA%85%DA%A9#Pashto"
+  },
+  {
+    "id": "psd-0599",
+    "word": "ستوری",
+    "roman": "stóray",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "star"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D8%AA%D9%88%D8%B1%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0600",
+    "word": "ستړی کول",
+    "roman": "",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to tire; to exhaust"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D8%AA%DA%93%DB%8C%20%DA%A9%D9%88%D9%84#Pashto"
+  }
+]

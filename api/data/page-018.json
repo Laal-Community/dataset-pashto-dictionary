@@ -1,0 +1,402 @@
+[
+  {
+    "id": "psd-0426",
+    "word": "خواشينی",
+    "roman": "xwāšínay",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "sad, gloomy"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AE%D9%88%D8%A7%D8%B4%D9%8A%D9%86%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0427",
+    "word": "خوان",
+    "roman": "xwân",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "a large tray which serves as a table"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AE%D9%88%D8%A7%D9%86#Pashto"
+  },
+  {
+    "id": "psd-0428",
+    "word": "خواږه",
+    "roman": "xwāǵə́",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "sweets; plural of خوږ"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AE%D9%88%D8%A7%DA%96%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0429",
+    "word": "خوب",
+    "roman": "xob",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "sleep, dream"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AE%D9%88%D8%A8#Pashto"
+  },
+  {
+    "id": "psd-0430",
+    "word": "خور",
+    "roman": "xor",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "sister"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AE%D9%88%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-0431",
+    "word": "خوراک",
+    "roman": "xwarā́k",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "food"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AE%D9%88%D8%B1%D8%A7%DA%A9#Pashto"
+  },
+  {
+    "id": "psd-0432",
+    "word": "خوله",
+    "roman": "xwlë",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "mouth"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AE%D9%88%D9%84%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0433",
+    "word": "خولۍ",
+    "roman": "xölëi",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "cap"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AE%D9%88%D9%84%DB%8D#Pashto"
+  },
+  {
+    "id": "psd-0434",
+    "word": "خونه",
+    "roman": "xuna",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "room, dwelling"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AE%D9%88%D9%86%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0435",
+    "word": "خوټه",
+    "roman": "xwə́ṭa",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "testicle"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AE%D9%88%D9%BC%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0436",
+    "word": "خوځنده انځور",
+    "roman": "xwəźənda anźor",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "moveable picture; motion picture"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AE%D9%88%DA%81%D9%86%D8%AF%D9%87%20%D8%A7%D9%86%DA%81%D9%88%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-0437",
+    "word": "خوړل",
+    "roman": "",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to eat"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AE%D9%88%DA%93%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0438",
+    "word": "خوړنځی",
+    "roman": "xwəṛənźáy",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "restaurant, café"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AE%D9%88%DA%93%D9%86%DA%81%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0439",
+    "word": "خوږ",
+    "roman": "xoǵ",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "masculine",
+    "meaning": {
+      "en": "sweet"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AE%D9%88%DA%96#Pashto"
+  },
+  {
+    "id": "psd-0440",
+    "word": "خيدک",
+    "roman": "xaydə́k",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "curdled milk; cheese"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AE%D9%8A%D8%AF%DA%A9#Pashto"
+  },
+  {
+    "id": "psd-0441",
+    "word": "خيرن",
+    "roman": "xirə́n",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "dirty, unclean"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AE%D9%8A%D8%B1%D9%86#Pashto"
+  },
+  {
+    "id": "psd-0442",
+    "word": "خټک",
+    "roman": "xəṭṭək",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "",
+    "meaning": {
+      "en": "a surname, Khattak"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AE%D9%BC%DA%A9#Pashto"
+  },
+  {
+    "id": "psd-0443",
+    "word": "خپرونه",
+    "roman": "xparawə́na",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "dispersion; dispersal; opening; unfolding; distribution; spreading; circulating (of rumours, publications, etc.); transmission; communication; announcement"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AE%D9%BE%D8%B1%D9%88%D9%86%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0444",
+    "word": "خپسه",
+    "roman": "xəpə́sa",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "night hag; ghoul or demon that suffocates people when they sleep"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AE%D9%BE%D8%B3%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0445",
+    "word": "خپلواک",
+    "roman": "xpəlwāk",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "independent"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AE%D9%BE%D9%84%D9%88%D8%A7%DA%A9#Pashto"
+  },
+  {
+    "id": "psd-0446",
+    "word": "خپلواکي",
+    "roman": "xpəlwākí",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "independence"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AE%D9%BE%D9%84%D9%88%D8%A7%DA%A9%D9%8A#Pashto"
+  },
+  {
+    "id": "psd-0447",
+    "word": "خپه",
+    "roman": "xëpa",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "sad, gloomy, upset"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AE%D9%BE%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0448",
+    "word": "خچر",
+    "roman": "xacar",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "mule"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AE%DA%86%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-0449",
+    "word": "خړ",
+    "roman": "xëṛ",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "grey"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AE%DA%93#Pashto"
+  },
+  {
+    "id": "psd-0450",
+    "word": "خښته",
+    "roman": "xᶕx̌ta",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "brick"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AE%DA%9A%D8%AA%D9%87#Pashto"
+  }
+]

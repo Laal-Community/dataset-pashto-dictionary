@@ -1,0 +1,402 @@
+[
+  {
+    "id": "psd-0501",
+    "word": "دويم",
+    "roman": "dwaym",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "second"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AF%D9%88%D9%8A%D9%85#Pashto"
+  },
+  {
+    "id": "psd-0502",
+    "word": "دويم ځل",
+    "roman": "dwaym źəl",
+    "pos": "adv",
+    "posFa": "قید",
+    "gender": "",
+    "meaning": {
+      "en": "second time"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AF%D9%88%D9%8A%D9%85%20%DA%81%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0503",
+    "word": "دوپټه",
+    "roman": "dopaṭa",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "a shawl (worn by men)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AF%D9%88%D9%BE%D9%BC%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0504",
+    "word": "دوی",
+    "roman": "doy",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "law"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AF%D9%88%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0505",
+    "word": "دوی",
+    "roman": "dūy",
+    "pos": "pron",
+    "posFa": "ضمیر",
+    "gender": "",
+    "meaning": {
+      "en": "they (visible plural third person)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AF%D9%88%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0506",
+    "word": "ديارلس",
+    "roman": "dyârlas",
+    "pos": "num",
+    "posFa": "عدد",
+    "gender": "",
+    "meaning": {
+      "en": "thirteen"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AF%D9%8A%D8%A7%D8%B1%D9%84%D8%B3#Pashto"
+  },
+  {
+    "id": "psd-0507",
+    "word": "دپاره",
+    "roman": "dëpâra",
+    "pos": "postp",
+    "posFa": "حرف اضافهٔ پسین",
+    "gender": "",
+    "meaning": {
+      "en": "for"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AF%D9%BE%D8%A7%D8%B1%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0508",
+    "word": "دړ",
+    "roman": "dëṛ",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "pain; ache"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AF%DA%93#Pashto"
+  },
+  {
+    "id": "psd-0509",
+    "word": "دړد",
+    "roman": "dëṛd",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "pain; ache"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AF%DA%93%D8%AF#Pashto"
+  },
+  {
+    "id": "psd-0510",
+    "word": "دښت",
+    "roman": "",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "desert"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AF%DA%9A%D8%AA#Pashto"
+  },
+  {
+    "id": "psd-0511",
+    "word": "دښمن",
+    "roman": "dux̌man",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "enemy"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AF%DA%9A%D9%85%D9%86#Pashto"
+  },
+  {
+    "id": "psd-0512",
+    "word": "دی",
+    "roman": "day",
+    "pos": "pron",
+    "posFa": "ضمیر",
+    "gender": "",
+    "meaning": {
+      "en": "he (visible masculine singular third person)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AF%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0513",
+    "word": "دې",
+    "roman": "dé",
+    "pos": "pron",
+    "posFa": "ضمیر",
+    "gender": "",
+    "meaning": {
+      "en": "your (affixed form, possessive of ته)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AF%DB%90#Pashto"
+  },
+  {
+    "id": "psd-0514",
+    "word": "دېرش",
+    "roman": "derš",
+    "pos": "num",
+    "posFa": "عدد",
+    "gender": "",
+    "meaning": {
+      "en": "thirty"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AF%DB%90%D8%B1%D8%B4#Pashto"
+  },
+  {
+    "id": "psd-0515",
+    "word": "دېو",
+    "roman": "dew",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "giant"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AF%DB%90%D9%88#Pashto"
+  },
+  {
+    "id": "psd-0516",
+    "word": "دېګ",
+    "roman": "deg",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "pot; cauldron"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AF%DB%90%DA%AB#Pashto"
+  },
+  {
+    "id": "psd-0517",
+    "word": "دېګلی",
+    "roman": "deglay",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "small pot"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AF%DB%90%DA%AB%D9%84%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0518",
+    "word": "ذ",
+    "roman": "zâl",
+    "pos": "character",
+    "posFa": "حرف",
+    "gender": "",
+    "meaning": {
+      "en": "The fifteenth letter of the Pashto alphabet, written in the Arabic script; preceded by ډ and followed by ر."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B0#Pashto"
+  },
+  {
+    "id": "psd-0519",
+    "word": "ذکر",
+    "roman": "zikr",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "remembrance; praise; commemoration"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B0%DA%A9%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-0520",
+    "word": "ر",
+    "roman": "re",
+    "pos": "character",
+    "posFa": "حرف",
+    "gender": "",
+    "meaning": {
+      "en": "The sixteenth letter of the Pashto alphabet, written in the Arabic script; preceded by ذ and followed by ړ."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-0521",
+    "word": "را",
+    "roman": "râ",
+    "pos": "pron",
+    "posFa": "ضمیر",
+    "gender": "",
+    "meaning": {
+      "en": "toward me or us (pronominal prefix of the first person)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B1%D8%A7#Pashto"
+  },
+  {
+    "id": "psd-0522",
+    "word": "راتلل",
+    "roman": "",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to come"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B1%D8%A7%D8%AA%D9%84%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0523",
+    "word": "راسې",
+    "roman": "râse",
+    "pos": "particle",
+    "posFa": "ادات",
+    "gender": "",
+    "meaning": {
+      "en": "since"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B1%D8%A7%D8%B3%DB%90#Pashto"
+  },
+  {
+    "id": "psd-0524",
+    "word": "راغه",
+    "roman": "rāghə",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "dale, meadow, plane; valley, hillside"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B1%D8%A7%D8%BA%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0525",
+    "word": "راهیسې",
+    "roman": "râhise",
+    "pos": "particle",
+    "posFa": "ادات",
+    "gender": "",
+    "meaning": {
+      "en": "since"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B1%D8%A7%D9%87%DB%8C%D8%B3%DB%90#Pashto"
+  }
+]

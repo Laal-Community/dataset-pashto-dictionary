@@ -1,0 +1,402 @@
+[
+  {
+    "id": "psd-1376",
+    "word": "ډاکو",
+    "roman": "ḍâku",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "bandit"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%89%D8%A7%DA%A9%D9%88#Pashto"
+  },
+  {
+    "id": "psd-1377",
+    "word": "ډبره",
+    "roman": "ḍabára",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "rock, stone"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%89%D8%A8%D8%B1%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1378",
+    "word": "ډبل",
+    "roman": "ḍabël",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "thick, heavy in build"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%89%D8%A8%D9%84#Pashto"
+  },
+  {
+    "id": "psd-1379",
+    "word": "ډز",
+    "roman": "ḍaz",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "gunshot"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%89%D8%B2#Pashto"
+  },
+  {
+    "id": "psd-1380",
+    "word": "ډله",
+    "roman": "ḍala",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "group; mob"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%89%D9%84%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1381",
+    "word": "ډنبره",
+    "roman": "ḍambára",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "sumac"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%89%D9%86%D8%A8%D8%B1%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1382",
+    "word": "ډنډ",
+    "roman": "ḍanḍ",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "pool; pond"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%89%D9%86%DA%89#Pashto"
+  },
+  {
+    "id": "psd-1383",
+    "word": "ډنګر",
+    "roman": "ḍangër",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "thin"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%89%D9%86%DA%AB%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-1384",
+    "word": "ډول",
+    "roman": "ḍawl",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "sort, variety; model, brand; manner, way, character; fashion, attire"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%89%D9%88%D9%84#Pashto"
+  },
+  {
+    "id": "psd-1385",
+    "word": "ډولي",
+    "roman": "Ḍaoli",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "fashionable"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%89%D9%88%D9%84%D9%8A#Pashto"
+  },
+  {
+    "id": "psd-1386",
+    "word": "ډوډۍ",
+    "roman": "ḍoḍə́y",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "food, meal; bread"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%89%D9%88%DA%89%DB%8D#Pashto"
+  },
+  {
+    "id": "psd-1387",
+    "word": "ډير",
+    "roman": "ḍér",
+    "pos": "adv",
+    "posFa": "قید",
+    "gender": "",
+    "meaning": {
+      "en": "very, much, many"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%89%D9%8A%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-1388",
+    "word": "ډک",
+    "roman": "ḍak",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "masculine",
+    "meaning": {
+      "en": "full"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%89%DA%A9#Pashto"
+  },
+  {
+    "id": "psd-1389",
+    "word": "ډګر",
+    "roman": "ḍəgə́r",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "steppe, field; area, square; ground, area, site; arena, field"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%89%DA%AB%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-1390",
+    "word": "ډګه",
+    "roman": "ḍëga",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "penis"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%89%DA%AB%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1391",
+    "word": "ړ",
+    "roman": "ṛe",
+    "pos": "character",
+    "posFa": "حرف",
+    "gender": "",
+    "meaning": {
+      "en": "The seventeenth letter of the Pashto alphabet, written in the Arabic script; preceded by ر and followed by ز."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%93#Pashto"
+  },
+  {
+    "id": "psd-1392",
+    "word": "ړوند",
+    "roman": "ṛund",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "masculine",
+    "meaning": {
+      "en": "blind"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%93%D9%88%D9%86%D8%AF#Pashto"
+  },
+  {
+    "id": "psd-1393",
+    "word": "ږ",
+    "roman": "ǵe",
+    "pos": "character",
+    "posFa": "حرف",
+    "gender": "",
+    "meaning": {
+      "en": "The twentieth letter of the Pashto alphabet, written in the Arabic script; preceded by ژ and followed by س."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%96#Pashto"
+  },
+  {
+    "id": "psd-1394",
+    "word": "ږمنځ",
+    "roman": "ǵmënź",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "comb"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%96%D9%85%D9%86%DA%81#Pashto"
+  },
+  {
+    "id": "psd-1395",
+    "word": "ږيره",
+    "roman": "ǵíra",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "beard"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%96%D9%8A%D8%B1%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1396",
+    "word": "ژ",
+    "roman": "že",
+    "pos": "character",
+    "posFa": "حرف",
+    "gender": "",
+    "meaning": {
+      "en": "The nineteenth letter of the Pashto alphabet, written in the Arabic script; preceded by ز and followed by ږ."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%98#Pashto"
+  },
+  {
+    "id": "psd-1397",
+    "word": "ژامه",
+    "roman": "žā́ma",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "jaw"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%98%D8%A7%D9%85%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1398",
+    "word": "ژباړل",
+    "roman": "žbâṛël",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to translate"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%98%D8%A8%D8%A7%DA%93%D9%84#Pashto"
+  },
+  {
+    "id": "psd-1399",
+    "word": "ژباړه",
+    "roman": "žbāṛa",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "translation"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%98%D8%A8%D8%A7%DA%93%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1400",
+    "word": "ژبه",
+    "roman": "žë́ba",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "language; tongue; word"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%98%D8%A8%D9%87#Pashto"
+  }
+]

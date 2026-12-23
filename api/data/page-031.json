@@ -1,0 +1,402 @@
+[
+  {
+    "id": "psd-0751",
+    "word": "غويی",
+    "roman": "ǧwayáy",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "ox, bull"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%BA%D9%88%D9%8A%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0752",
+    "word": "غوړي",
+    "roman": "ǧwaṛi",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "cooking oil; purified fat, ghee"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%BA%D9%88%DA%93%D9%8A#Pashto"
+  },
+  {
+    "id": "psd-0753",
+    "word": "غوږ",
+    "roman": "ǧwaǵ",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "ear"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%BA%D9%88%DA%96#Pashto"
+  },
+  {
+    "id": "psd-0754",
+    "word": "غوږ نيول",
+    "roman": "ǧwaǵ niwël",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to listen"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%BA%D9%88%DA%96%20%D9%86%D9%8A%D9%88%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0755",
+    "word": "غوښتل",
+    "roman": "ǧox̌tël",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to want; to request"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%BA%D9%88%DA%9A%D8%AA%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0756",
+    "word": "غوښه",
+    "roman": "ǧwax̌a",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "meat"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%BA%D9%88%DA%9A%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0757",
+    "word": "غویي",
+    "roman": "ǧwayi",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "oxen, bulls"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%BA%D9%88%DB%8C%D9%8A#Pashto"
+  },
+  {
+    "id": "psd-0758",
+    "word": "غيڼ",
+    "roman": "ǧiṇ",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "penis, dick, cock"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%BA%D9%8A%DA%BC#Pashto"
+  },
+  {
+    "id": "psd-0759",
+    "word": "غټ",
+    "roman": "ǧaṭ",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "masculine",
+    "meaning": {
+      "en": "big"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%BA%D9%BC#Pashto"
+  },
+  {
+    "id": "psd-0760",
+    "word": "غټاغټ",
+    "roman": "ǧaṭāǧaṭ",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "big; weight"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%BA%D9%BC%D8%A7%D8%BA%D9%BC#Pashto"
+  },
+  {
+    "id": "psd-0761",
+    "word": "غپا",
+    "roman": "ǧapâ",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "barking"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%BA%D9%BE%D8%A7#Pashto"
+  },
+  {
+    "id": "psd-0762",
+    "word": "غپل",
+    "roman": "",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to bark"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%BA%D9%BE%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0763",
+    "word": "غپول",
+    "roman": "ǧëpëwël",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to cause to bark"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%BA%D9%BE%D9%88%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0764",
+    "word": "غړومبل",
+    "roman": "ǧṛumbël",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to roar (tiger or lion)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%BA%DA%93%D9%88%D9%85%D8%A8%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0765",
+    "word": "غړی",
+    "roman": "ǧëṛay",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "member, organ; muscle"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%BA%DA%93%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0766",
+    "word": "غږېدل",
+    "roman": "ǧaǵedël",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to speak"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%BA%DA%96%DB%90%D8%AF%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0767",
+    "word": "غښتل",
+    "roman": "ǧəx̌tə́l",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to roll"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%BA%DA%9A%D8%AA%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0768",
+    "word": "غڼه",
+    "roman": "ǧëṇa",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "spider"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%BA%DA%BC%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0769",
+    "word": "غېږ",
+    "roman": "ǧeǵ",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "embrace; armful; wrestling"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%BA%DB%90%DA%96#Pashto"
+  },
+  {
+    "id": "psd-0770",
+    "word": "ـتوب",
+    "roman": "-tob",
+    "pos": "suffix",
+    "posFa": "پسوند",
+    "gender": "",
+    "meaning": {
+      "en": "a suffix added to nouns and adjectives to form nouns with stative meaning (\"the state of being X\"): -ness, -hood, -ship"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%80%D8%AA%D9%88%D8%A8#Pashto"
+  },
+  {
+    "id": "psd-0771",
+    "word": "ـتون",
+    "roman": "-tun",
+    "pos": "suffix",
+    "posFa": "پسوند",
+    "gender": "",
+    "meaning": {
+      "en": "a suffix added to nouns and adjectives to form nouns of location \"the place of X\""
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%80%D8%AA%D9%88%D9%86#Pashto"
+  },
+  {
+    "id": "psd-0772",
+    "word": "ـتیا",
+    "roman": "-tiyâ",
+    "pos": "suffix",
+    "posFa": "پسوند",
+    "gender": "",
+    "meaning": {
+      "en": "a suffix added to native Pashto adjectives to form abstract nouns: -ment, -cy"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%80%D8%AA%DB%8C%D8%A7#Pashto"
+  },
+  {
+    "id": "psd-0773",
+    "word": "ـزی",
+    "roman": "-zay",
+    "pos": "suffix",
+    "posFa": "پسوند",
+    "gender": "masculine",
+    "meaning": {
+      "en": "Suffix denoting the member of the tribe in several Pashtun tribes."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%80%D8%B2%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0774",
+    "word": "ـغاړی",
+    "roman": "-ğâṛay",
+    "pos": "suffix",
+    "posFa": "پسوند",
+    "gender": "",
+    "meaning": {
+      "en": "forms actor/agent nouns possessing an art or skill; creates adjectives related to the throat غاړه"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%80%D8%BA%D8%A7%DA%93%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0775",
+    "word": "ـنه",
+    "roman": "",
+    "pos": "suffix",
+    "posFa": "پسوند",
+    "gender": "",
+    "meaning": {
+      "en": "a suffix added to verbs to form stative nouns (the state of being X): -ship, -ity, -tion"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%80%D9%86%D9%87#Pashto"
+  }
+]

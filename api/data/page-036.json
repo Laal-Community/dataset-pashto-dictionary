@@ -1,0 +1,402 @@
+[
+  {
+    "id": "psd-0876",
+    "word": "لېونۍ",
+    "roman": "lewënai",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "crazy person, nutter, nutjob, basketcase"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%DB%90%D9%88%D9%86%DB%8D#Pashto"
+  },
+  {
+    "id": "psd-0877",
+    "word": "لېوۀ",
+    "roman": "lewë",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "wolf"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%DB%90%D9%88%DB%80#Pashto"
+  },
+  {
+    "id": "psd-0878",
+    "word": "لېږل",
+    "roman": "leǵël",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to send"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%DB%90%DA%96%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0879",
+    "word": "م",
+    "roman": "mim",
+    "pos": "character",
+    "posFa": "حرف",
+    "gender": "",
+    "meaning": {
+      "en": "The thirty-fifth letter of the Pashto alphabet, written in the Arabic script; preceded by ل and followed by ن."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85#Pashto"
+  },
+  {
+    "id": "psd-0880",
+    "word": "مالک",
+    "roman": "mâlik",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "proprietor, owner"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D8%A7%D9%84%DA%A9#Pashto"
+  },
+  {
+    "id": "psd-0881",
+    "word": "مالګه",
+    "roman": "mālga",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "salt"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D8%A7%D9%84%DA%AB%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0882",
+    "word": "ماما",
+    "roman": "mâmâ",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "maternal uncle"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D8%A7%D9%85%D8%A7#Pashto"
+  },
+  {
+    "id": "psd-0883",
+    "word": "مانګر",
+    "roman": "mângër",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "masculine",
+    "meaning": {
+      "en": "Margashirsha (ninth month of the Vikrami calendar)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D8%A7%D9%86%DA%AB%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-0884",
+    "word": "ماهی",
+    "roman": "māháy",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "fish"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D8%A7%D9%87%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0885",
+    "word": "ماڼو",
+    "roman": "māṇo",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "sailor; coxswain; skipper; myrtle"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D8%A7%DA%BC%D9%88#Pashto"
+  },
+  {
+    "id": "psd-0886",
+    "word": "ماڼۍ",
+    "roman": "mâṇëy",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "building; palace"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D8%A7%DA%BC%DB%8D#Pashto"
+  },
+  {
+    "id": "psd-0887",
+    "word": "مثل",
+    "roman": "misl",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "similarity, likeness; copy"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D8%AB%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0888",
+    "word": "مثلا",
+    "roman": "masalan",
+    "pos": "adv",
+    "posFa": "قید",
+    "gender": "",
+    "meaning": {
+      "en": "for example"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D8%AB%D9%84%D8%A7#Pashto"
+  },
+  {
+    "id": "psd-0889",
+    "word": "مجادله",
+    "roman": "mujādalá",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "argument, quarrel, discord, strife; fight, altercation, contention, struggle; conflict"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D8%AC%D8%A7%D8%AF%D9%84%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0890",
+    "word": "مجازات",
+    "roman": "mujāzát",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "punishment"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D8%AC%D8%A7%D8%B2%D8%A7%D8%AA#Pashto"
+  },
+  {
+    "id": "psd-0891",
+    "word": "مجاهد",
+    "roman": "mujāhíd",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "exerting effort, endeavoring; zealot, adherent, advocate, champion; fighter for the faith, mujahid, soldier in the holy war, jihadist; fighter, activist"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D8%AC%D8%A7%D9%87%D8%AF#Pashto"
+  },
+  {
+    "id": "psd-0892",
+    "word": "مجتهد",
+    "roman": "mujtahíd",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "zealous, fervent"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D8%AC%D8%AA%D9%87%D8%AF#Pashto"
+  },
+  {
+    "id": "psd-0893",
+    "word": "مجتهد",
+    "roman": "mujtahíd",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "mujtahid, (legal scholar of islamic law)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D8%AC%D8%AA%D9%87%D8%AF#Pashto"
+  },
+  {
+    "id": "psd-0894",
+    "word": "مجد",
+    "roman": "majd",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "glory, pride"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D8%AC%D8%AF#Pashto"
+  },
+  {
+    "id": "psd-0895",
+    "word": "مجرا",
+    "roman": "majrá",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "riverbed, channel; tributary; canal; current"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D8%AC%D8%B1%D8%A7#Pashto"
+  },
+  {
+    "id": "psd-0896",
+    "word": "محاذ",
+    "roman": "maház",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "front"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D8%AD%D8%A7%D8%B0#Pashto"
+  },
+  {
+    "id": "psd-0897",
+    "word": "محاربه",
+    "roman": "muhārabá",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "battle, fight, action, combat"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D8%AD%D8%A7%D8%B1%D8%A8%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0898",
+    "word": "محاصره",
+    "roman": "muhāsará",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "siege, blockade, encirclement"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D8%AD%D8%A7%D8%B5%D8%B1%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0899",
+    "word": "محافظ",
+    "roman": "muhāfíz",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "guarding, protecting"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D8%AD%D8%A7%D9%81%D8%B8#Pashto"
+  },
+  {
+    "id": "psd-0900",
+    "word": "محافظ",
+    "roman": "muhāfíz",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "watchman, guard"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D8%AD%D8%A7%D9%81%D8%B8#Pashto"
+  }
+]

@@ -1,0 +1,402 @@
+[
+  {
+    "id": "psd-0376",
+    "word": "جانان",
+    "roman": "jānān",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "darling, beloved"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AC%D8%A7%D9%86%D8%A7%D9%86#Pashto"
+  },
+  {
+    "id": "psd-0377",
+    "word": "جاپان",
+    "roman": "jāpān",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "",
+    "meaning": {
+      "en": "Japan (a country in East Asia)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AC%D8%A7%D9%BE%D8%A7%D9%86#Pashto"
+  },
+  {
+    "id": "psd-0378",
+    "word": "جراح",
+    "roman": "",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "surgeon"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AC%D8%B1%D8%A7%D8%AD#Pashto"
+  },
+  {
+    "id": "psd-0379",
+    "word": "جرمني",
+    "roman": "Jərmani",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "feminine",
+    "meaning": {
+      "en": "Germany (a country in Central Europe)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AC%D8%B1%D9%85%D9%86%D9%8A#Pashto"
+  },
+  {
+    "id": "psd-0380",
+    "word": "جرګه",
+    "roman": "jərga",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "jirga, council, assembly"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AC%D8%B1%DA%AB%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0381",
+    "word": "جست",
+    "roman": "jast",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "zinc"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AC%D8%B3%D8%AA#Pashto"
+  },
+  {
+    "id": "psd-0382",
+    "word": "جسور",
+    "roman": "jasur",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "bold, brave."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AC%D8%B3%D9%88%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-0383",
+    "word": "جلا",
+    "roman": "jəlā́",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "separate; divided"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AC%D9%84%D8%A7#Pashto"
+  },
+  {
+    "id": "psd-0384",
+    "word": "جماع",
+    "roman": "",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "coitus, sexual intercourse"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AC%D9%85%D8%A7%D8%B9#Pashto"
+  },
+  {
+    "id": "psd-0385",
+    "word": "جنسيت",
+    "roman": "jensyát",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "quality; sexuality"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AC%D9%86%D8%B3%D9%8A%D8%AA#Pashto"
+  },
+  {
+    "id": "psd-0386",
+    "word": "جنوب",
+    "roman": "junūb",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "south"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AC%D9%86%D9%88%D8%A8#Pashto"
+  },
+  {
+    "id": "psd-0387",
+    "word": "جنکۍ",
+    "roman": "jinəkə́y",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "girls"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AC%D9%86%DA%A9%DB%8D#Pashto"
+  },
+  {
+    "id": "psd-0388",
+    "word": "جنګ",
+    "roman": "jəng",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "war"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AC%D9%86%DA%AB#Pashto"
+  },
+  {
+    "id": "psd-0389",
+    "word": "جنګول",
+    "roman": "jangawə́l",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to wage war; to fight"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AC%D9%86%DA%AB%D9%88%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0390",
+    "word": "جنګيالی",
+    "roman": "jəngyāláy",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "masculine",
+    "meaning": {
+      "en": "warrior, fighter"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AC%D9%86%DA%AB%D9%8A%D8%A7%D9%84%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0391",
+    "word": "جهاز",
+    "roman": "jahâz",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "ship"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AC%D9%87%D8%A7%D8%B2#Pashto"
+  },
+  {
+    "id": "psd-0392",
+    "word": "جومات",
+    "roman": "jumāt",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "mosque"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AC%D9%88%D9%85%D8%A7%D8%AA#Pashto"
+  },
+  {
+    "id": "psd-0393",
+    "word": "جوړ",
+    "roman": "joṛ",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "well; built; repaired"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AC%D9%88%DA%93#Pashto"
+  },
+  {
+    "id": "psd-0394",
+    "word": "جوړول",
+    "roman": "",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to make, to construct"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AC%D9%88%DA%93%D9%88%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0395",
+    "word": "جيټ",
+    "roman": "jeṭ",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "",
+    "meaning": {
+      "en": "Jyeshta (third month of the Vikrami calendar)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AC%D9%8A%D9%BC#Pashto"
+  },
+  {
+    "id": "psd-0396",
+    "word": "جږګی",
+    "roman": "jëǵgay",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "hedgehog"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AC%DA%96%DA%AB%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0397",
+    "word": "جکړ",
+    "roman": "jakaṛ",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "a storm; a squall"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AC%DA%A9%DA%93#Pashto"
+  },
+  {
+    "id": "psd-0398",
+    "word": "جګ",
+    "roman": "jig",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "masculine",
+    "meaning": {
+      "en": "tall; erected, elevated"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AC%DA%AB#Pashto"
+  },
+  {
+    "id": "psd-0399",
+    "word": "جګتيا",
+    "roman": "jəgtyā́",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "height"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AC%DA%AB%D8%AA%D9%8A%D8%A7#Pashto"
+  },
+  {
+    "id": "psd-0400",
+    "word": "جګړن",
+    "roman": "jəgṛə́n",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "major; warrior, soldier"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AC%DA%AB%DA%93%D9%86#Pashto"
+  }
+]

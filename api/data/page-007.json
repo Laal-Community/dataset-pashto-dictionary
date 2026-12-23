@@ -1,0 +1,402 @@
+[
+  {
+    "id": "psd-0151",
+    "word": "اوسېدونکې",
+    "roman": "osedúnke",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "resident"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%88%D8%B3%DB%90%D8%AF%D9%88%D9%86%DA%A9%DB%90#Pashto"
+  },
+  {
+    "id": "psd-0152",
+    "word": "اوش",
+    "roman": "oš",
+    "pos": "intj",
+    "posFa": "صوت",
+    "gender": "",
+    "meaning": {
+      "en": "used for a donkey to make it stop"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%88%D8%B4#Pashto"
+  },
+  {
+    "id": "psd-0153",
+    "word": "اوشه",
+    "roman": "oša",
+    "pos": "intj",
+    "posFa": "صوت",
+    "gender": "",
+    "meaning": {
+      "en": "used for a donkey to make it go"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%88%D8%B4%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0154",
+    "word": "اولس",
+    "roman": "ulə́s",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "nation, people"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%88%D9%84%D8%B3#Pashto"
+  },
+  {
+    "id": "psd-0155",
+    "word": "اوم",
+    "roman": "um",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "masculine",
+    "meaning": {
+      "en": "raw, uncooked (of food); unripe (of fruit)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%88%D9%85#Pashto"
+  },
+  {
+    "id": "psd-0156",
+    "word": "اومامي",
+    "roman": "umā́mi",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "umami; a category of flavour of glutamates"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%88%D9%85%D8%A7%D9%85%D9%8A#Pashto"
+  },
+  {
+    "id": "psd-0157",
+    "word": "اوولس",
+    "roman": "uwəlás",
+    "pos": "num",
+    "posFa": "عدد",
+    "gender": "",
+    "meaning": {
+      "en": "seventeen"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%88%D9%88%D9%84%D8%B3#Pashto"
+  },
+  {
+    "id": "psd-0158",
+    "word": "اووه",
+    "roman": "uwə́",
+    "pos": "num",
+    "posFa": "عدد",
+    "gender": "",
+    "meaning": {
+      "en": "seven"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%88%D9%88%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0159",
+    "word": "اويا",
+    "roman": "awyā́",
+    "pos": "num",
+    "posFa": "عدد",
+    "gender": "",
+    "meaning": {
+      "en": "seventy"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%88%D9%8A%D8%A7#Pashto"
+  },
+  {
+    "id": "psd-0160",
+    "word": "اوړه",
+    "roman": "oṛə",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "flour; powder"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%88%DA%93%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0161",
+    "word": "اوړی",
+    "roman": "óṛay",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "summer"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%88%DA%93%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0162",
+    "word": "اوړېدل",
+    "roman": "awṛedə́l",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "of اړول."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%88%DA%93%DB%90%D8%AF%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0163",
+    "word": "اوږد",
+    "roman": "uǵd",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "masculine",
+    "meaning": {
+      "en": "long"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%88%DA%96%D8%AF#Pashto"
+  },
+  {
+    "id": "psd-0164",
+    "word": "اوږم",
+    "roman": "oǵm",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "moon"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%88%DA%96%D9%85#Pashto"
+  },
+  {
+    "id": "psd-0165",
+    "word": "اوږه",
+    "roman": "oǵa",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "shoulder"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%88%DA%96%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0166",
+    "word": "اوښ",
+    "roman": "ux̌",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "camel"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%88%DA%9A#Pashto"
+  },
+  {
+    "id": "psd-0167",
+    "word": "اوېجه",
+    "roman": "awéja",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "country, locality, territory"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%88%DB%90%D8%AC%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0168",
+    "word": "ايران",
+    "roman": "irān",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "masculine",
+    "meaning": {
+      "en": "Iran (a country in West Asia)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%8A%D8%B1%D8%A7%D9%86#Pashto"
+  },
+  {
+    "id": "psd-0169",
+    "word": "ايستل",
+    "roman": "",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to take off; to take out"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%8A%D8%B3%D8%AA%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0170",
+    "word": "ايسلنډ",
+    "roman": "ayslə́nḍ",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "masculine",
+    "meaning": {
+      "en": "Iceland (an island and country in the North Atlantic Ocean in Europe)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%8A%D8%B3%D9%84%D9%86%DA%89#Pashto"
+  },
+  {
+    "id": "psd-0171",
+    "word": "ايغلو",
+    "roman": "íɡ̌lu",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "igloo"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%8A%D8%BA%D9%84%D9%88#Pashto"
+  },
+  {
+    "id": "psd-0172",
+    "word": "اينو",
+    "roman": "inó",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "honeyguide"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%8A%D9%86%D9%88#Pashto"
+  },
+  {
+    "id": "psd-0173",
+    "word": "اپريدی",
+    "roman": "apriday",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "",
+    "meaning": {
+      "en": "a surname, Apridai and Afridi"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%BE%D8%B1%D9%8A%D8%AF%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0174",
+    "word": "اپريدی",
+    "roman": "apriday",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "an Afridi man"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%BE%D8%B1%D9%8A%D8%AF%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0175",
+    "word": "اپيم",
+    "roman": "apím",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "opium"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%BE%D9%8A%D9%85#Pashto"
+  }
+]

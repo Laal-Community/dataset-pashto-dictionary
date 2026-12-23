@@ -1,0 +1,82 @@
+[
+  {
+    "id": "psd-1551",
+    "word": "یونان",
+    "roman": "yūnān",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "",
+    "meaning": {
+      "en": "Greece (a country in Southeastern Europe)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DB%8C%D9%88%D9%86%D8%A7%D9%86#Pashto"
+  },
+  {
+    "id": "psd-1552",
+    "word": "ۍ",
+    "roman": "əi",
+    "pos": "character",
+    "posFa": "حرف",
+    "gender": "",
+    "meaning": {
+      "en": "The forty-fourth letter of the Pashto alphabet, called ښځينه يې (ẍëźina ye) and written in the Arabic script; preceded by ی and followed by ئ; used at the end of feminine nouns and adjectives that have stress on the last syllable."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DB%8D#Pashto"
+  },
+  {
+    "id": "psd-1553",
+    "word": "ې",
+    "roman": "",
+    "pos": "character",
+    "posFa": "حرف",
+    "gender": "",
+    "meaning": {
+      "en": "The forty-second letter of the Pashto alphabet, written in the Arabic script; preceded by ي and followed by ی."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DB%90#Pashto"
+  },
+  {
+    "id": "psd-1554",
+    "word": "ې",
+    "roman": "",
+    "pos": "suffix",
+    "posFa": "پسوند",
+    "gender": "",
+    "meaning": {
+      "en": "forms the feminine of nouns and adjectives; indicates the second person singular or past feminine third person plural of certain verbs; forms the feminine verbal participle of certain verbs; ends certain circumpositions"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DB%90#Pashto"
+  },
+  {
+    "id": "psd-1555",
+    "word": "۶",
+    "roman": "",
+    "pos": "num",
+    "posFa": "عدد",
+    "gender": "",
+    "meaning": {
+      "en": "6 (six)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DB%B6#Pashto"
+  }
+]

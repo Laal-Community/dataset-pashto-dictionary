@@ -1,0 +1,402 @@
+[
+  {
+    "id": "psd-1051",
+    "word": "نښه",
+    "roman": "náx̌a",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "sign, mark, indication, signal; trace, remnant; symptom; emblem, pattern"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%86%DA%9A%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1052",
+    "word": "نګاه",
+    "roman": "nigāh",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "a look, glance, sight; observing, watching; custody, care"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%86%DA%AB%D8%A7%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1053",
+    "word": "نیغ",
+    "roman": "nīğ",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "straight, right"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%86%DB%8C%D8%BA#Pashto"
+  },
+  {
+    "id": "psd-1054",
+    "word": "ه",
+    "roman": "gërda he",
+    "pos": "character",
+    "posFa": "حرف",
+    "gender": "",
+    "meaning": {
+      "en": "The thirty-ninth letter of the Pashto alphabet, written in the Arabic script; preceded by و and followed by ۀ."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1055",
+    "word": "هدف",
+    "roman": "hëdëf",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "goal"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%87%D8%AF%D9%81#Pashto"
+  },
+  {
+    "id": "psd-1056",
+    "word": "هديه",
+    "roman": "",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "gift"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%87%D8%AF%D9%8A%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1057",
+    "word": "هر",
+    "roman": "har",
+    "pos": "det",
+    "posFa": "معرف",
+    "gender": "",
+    "meaning": {
+      "en": "every, each"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%87%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-1058",
+    "word": "هرات",
+    "roman": "harāt",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "",
+    "meaning": {
+      "en": "Herat (a city in Afghanistan)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%87%D8%B1%D8%A7%D8%AA#Pashto"
+  },
+  {
+    "id": "psd-1059",
+    "word": "هسک",
+    "roman": "hask",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "masculine",
+    "meaning": {
+      "en": "high"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%87%D8%B3%DA%A9#Pashto"
+  },
+  {
+    "id": "psd-1060",
+    "word": "هسک",
+    "roman": "hask",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "sky"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%87%D8%B3%DA%A9#Pashto"
+  },
+  {
+    "id": "psd-1061",
+    "word": "هغه",
+    "roman": "hağë",
+    "pos": "pron",
+    "posFa": "ضمیر",
+    "gender": "",
+    "meaning": {
+      "en": "he, she (invisible singular third person)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%87%D8%BA%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1062",
+    "word": "هغوی",
+    "roman": "haǧuy",
+    "pos": "pron",
+    "posFa": "ضمیر",
+    "gender": "",
+    "meaning": {
+      "en": "they (invisible plural third person)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%87%D8%BA%D9%88%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-1063",
+    "word": "هغې",
+    "roman": "haɡ̌e",
+    "pos": "pron",
+    "posFa": "ضمیر",
+    "gender": "",
+    "meaning": {
+      "en": "she (invisible feminine singular third person indirect form)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%87%D8%BA%DB%90#Pashto"
+  },
+  {
+    "id": "psd-1064",
+    "word": "هفته",
+    "roman": "həfta",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "week"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%87%D9%81%D8%AA%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1065",
+    "word": "هلته",
+    "roman": "halta",
+    "pos": "adv",
+    "posFa": "قید",
+    "gender": "",
+    "meaning": {
+      "en": "there"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%87%D9%84%D8%AA%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1066",
+    "word": "هلمند",
+    "roman": "hilmand",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "",
+    "meaning": {
+      "en": "Helmand (a province of Afghanistan); Helmand (a river in Afghanistan)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%87%D9%84%D9%85%D9%86%D8%AF#Pashto"
+  },
+  {
+    "id": "psd-1067",
+    "word": "هلک",
+    "roman": "halëk",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "boy"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%87%D9%84%DA%A9#Pashto"
+  },
+  {
+    "id": "psd-1068",
+    "word": "هماليۀ",
+    "roman": "Himâlëyë",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "masculine",
+    "meaning": {
+      "en": "Himalayas"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%87%D9%85%D8%A7%D9%84%D9%8A%DB%80#Pashto"
+  },
+  {
+    "id": "psd-1069",
+    "word": "همیشه",
+    "roman": "",
+    "pos": "adv",
+    "posFa": "قید",
+    "gender": "",
+    "meaning": {
+      "en": "always"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%87%D9%85%DB%8C%D8%B4%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1070",
+    "word": "همېل",
+    "roman": "hamel",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "necklace; garland"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%87%D9%85%DB%90%D9%84#Pashto"
+  },
+  {
+    "id": "psd-1071",
+    "word": "هند",
+    "roman": "hind",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "",
+    "meaning": {
+      "en": "India (a country in South Asia)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%87%D9%86%D8%AF#Pashto"
+  },
+  {
+    "id": "psd-1072",
+    "word": "هنداره",
+    "roman": "hindā́ra",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "mirror"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%87%D9%86%D8%AF%D8%A7%D8%B1%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1073",
+    "word": "هندوانه",
+    "roman": "hindvāná",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "watermelon"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%87%D9%86%D8%AF%D9%88%D8%A7%D9%86%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1074",
+    "word": "هو",
+    "roman": "ho",
+    "pos": "adv",
+    "posFa": "قید",
+    "gender": "",
+    "meaning": {
+      "en": "yes"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%87%D9%88#Pashto"
+  },
+  {
+    "id": "psd-1075",
+    "word": "هوايي ډګر",
+    "roman": "hawāyí ḍəgə́r",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "airport"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%87%D9%88%D8%A7%D9%8A%D9%8A%20%DA%89%DA%AB%D8%B1#Pashto"
+  }
+]

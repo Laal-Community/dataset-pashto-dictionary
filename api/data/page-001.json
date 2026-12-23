@@ -1,34 +1,402 @@
 [
   {
-    "id": "PRJ-001",
-    "name": "کتابخانه دیجیتال",
-    "category": "آموزش",
-    "description": "مجموعه منابع آموزشی و کتاب‌های آزاد",
-    "status": "فعال",
-    "updatedAt": "2026-11-20"
+    "id": "psd-0001",
+    "word": "آ",
+    "roman": "alifmadā",
+    "pos": "character",
+    "posFa": "حرف",
+    "gender": "",
+    "meaning": {
+      "en": "alif with madda, a form of ا, the first letter of the Pashto alphabet"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A2#Pashto"
   },
   {
-    "id": "PRJ-002",
-    "name": "واژه‌نامه برنامه‌نویسی",
-    "category": "فناوری",
-    "description": "تعریف اصطلاحات رایج برنامه‌نویسی به زبان ساده",
-    "status": "فعال",
-    "updatedAt": "2026-11-18"
+    "id": "psd-0002",
+    "word": "آب پاشِي",
+    "roman": "ābpāší",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "watering, irrigation"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A2%D8%A8%20%D9%BE%D8%A7%D8%B4%D9%90%D9%8A#Pashto"
   },
   {
-    "id": "PRJ-003",
-    "name": "نقشه خدمات عمومی",
-    "category": "داده‌های عمومی",
-    "description": "فهرست نمونه‌ای از خدمات و مراکز عمومی",
-    "status": "در حال توسعه",
-    "updatedAt": "2026-11-15"
+    "id": "psd-0003",
+    "word": "آبادانی",
+    "roman": "ābādāní",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "population; prosperity, wellbeing; construction"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A2%D8%A8%D8%A7%D8%AF%D8%A7%D9%86%DB%8C#Pashto"
   },
   {
-    "id": "PRJ-004",
-    "name": "آرشیف منابع تاریخی",
-    "category": "فرهنگ",
-    "description": "اطلاعات آزمایشی برای نمایش ساختار آرشیف",
-    "status": "پیش‌نویس",
-    "updatedAt": "2026-11-12"
+    "id": "psd-0004",
+    "word": "آبخانە",
+    "roman": "ābxāna",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "reservoir"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A2%D8%A8%D8%AE%D8%A7%D9%86%DB%95#Pashto"
+  },
+  {
+    "id": "psd-0005",
+    "word": "آبرو",
+    "roman": "ābráw",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "aqueduct"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A2%D8%A8%D8%B1%D9%88#Pashto"
+  },
+  {
+    "id": "psd-0006",
+    "word": "آبکند",
+    "roman": "ābkánd",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "ravine"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A2%D8%A8%DA%A9%D9%86%D8%AF#Pashto"
+  },
+  {
+    "id": "psd-0007",
+    "word": "آجر",
+    "roman": "ājúr",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "brick (baked in a kiln)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A2%D8%AC%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-0008",
+    "word": "آر",
+    "roman": "ār",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "masculine",
+    "meaning": {
+      "en": "original; real"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A2%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-0009",
+    "word": "آره",
+    "roman": "āra",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "original; real"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A2%D8%B1%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0010",
+    "word": "آسو",
+    "roman": "âsu",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "",
+    "meaning": {
+      "en": "Aswayuja (seventh month of the Vikrami calendar)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A2%D8%B3%D9%88#Pashto"
+  },
+  {
+    "id": "psd-0011",
+    "word": "آلمان",
+    "roman": "Ālmā́n",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "masculine",
+    "meaning": {
+      "en": "Germany (a country in Central Europe)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A2%D9%84%D9%85%D8%A7%D9%86#Pashto"
+  },
+  {
+    "id": "psd-0012",
+    "word": "آم",
+    "roman": "ām",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "mango"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A2%D9%85#Pashto"
+  },
+  {
+    "id": "psd-0013",
+    "word": "آمېزش",
+    "roman": "āmezíš",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "blending, mixture"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A2%D9%85%DB%90%D8%B2%D8%B4#Pashto"
+  },
+  {
+    "id": "psd-0014",
+    "word": "آه",
+    "roman": "āh",
+    "pos": "intj",
+    "posFa": "صوت",
+    "gender": "",
+    "meaning": {
+      "en": "ah"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A2%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0015",
+    "word": "آه",
+    "roman": "āh",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "sigh"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A2%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0016",
+    "word": "آهن",
+    "roman": "āhín",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "iron (metal)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A2%D9%87%D9%86#Pashto"
+  },
+  {
+    "id": "psd-0017",
+    "word": "آهنگ",
+    "roman": "āháng",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "melody, musical theme, tune; sounding, sound; tone, intonation"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A2%D9%87%D9%86%DA%AF#Pashto"
+  },
+  {
+    "id": "psd-0018",
+    "word": "آهو",
+    "roman": "āhu",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "antelope; wild goat; gazelle"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A2%D9%87%D9%88#Pashto"
+  },
+  {
+    "id": "psd-0019",
+    "word": "آهوری",
+    "roman": "āhoráy",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "mustard; colza, coleseed"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A2%D9%87%D9%88%D8%B1%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0020",
+    "word": "آواز",
+    "roman": "āwáz",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "voice, sound; rumor, talk, talking"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A2%D9%88%D8%A7%D8%B2#Pashto"
+  },
+  {
+    "id": "psd-0021",
+    "word": "آيات",
+    "roman": "āyāt",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "verse (of the Qur'an)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A2%D9%8A%D8%A7%D8%AA#Pashto"
+  },
+  {
+    "id": "psd-0022",
+    "word": "آيرلنډ",
+    "roman": "āyrlə́nḍ",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "masculine",
+    "meaning": {
+      "en": "Ireland"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A2%D9%8A%D8%B1%D9%84%D9%86%DA%89#Pashto"
+  },
+  {
+    "id": "psd-0023",
+    "word": "ئ",
+    "roman": "",
+    "pos": "character",
+    "posFa": "حرف",
+    "gender": "",
+    "meaning": {
+      "en": "The forty-fifth and last letter of the Pashto alphabet, written in the Arabic script; preceded by ۍ."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A6#Pashto"
+  },
+  {
+    "id": "psd-0024",
+    "word": "ئ",
+    "roman": "",
+    "pos": "suffix",
+    "posFa": "پسوند",
+    "gender": "",
+    "meaning": {
+      "en": "forms the second-person plural verb ending"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A6#Pashto"
+  },
+  {
+    "id": "psd-0025",
+    "word": "ا",
+    "roman": "alíf",
+    "pos": "character",
+    "posFa": "حرف",
+    "gender": "",
+    "meaning": {
+      "en": "The first letter of the Pashto alphabet, written in the Arabic script; followed by ب."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7#Pashto"
   }
 ]

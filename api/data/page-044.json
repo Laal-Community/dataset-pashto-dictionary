@@ -1,0 +1,402 @@
+[
+  {
+    "id": "psd-1076",
+    "word": "هورې",
+    "roman": "hure",
+    "pos": "adv",
+    "posFa": "قید",
+    "gender": "",
+    "meaning": {
+      "en": "there"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%87%D9%88%D8%B1%DB%90#Pashto"
+  },
+  {
+    "id": "psd-1077",
+    "word": "هوسی",
+    "roman": "husay",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "deer"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%87%D9%88%D8%B3%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-1078",
+    "word": "هوښيار",
+    "roman": "húx̌yâr",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "masculine",
+    "meaning": {
+      "en": "intelligent; rational"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%87%D9%88%DA%9A%D9%8A%D8%A7%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-1079",
+    "word": "هوکړه",
+    "roman": "Hokṛa",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "consent"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%87%D9%88%DA%A9%DA%93%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1080",
+    "word": "هيله",
+    "roman": "híla",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "hope"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%87%D9%8A%D9%84%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1081",
+    "word": "هڅه",
+    "roman": "háśa",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "effort"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%87%DA%85%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1082",
+    "word": "هڅکه",
+    "roman": "háśka",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "motivation; hope; effort"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%87%DA%85%DA%A9%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1083",
+    "word": "هګۍ",
+    "roman": "hagë́y",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "egg"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%87%DA%AB%DB%8D#Pashto"
+  },
+  {
+    "id": "psd-1084",
+    "word": "هېر",
+    "roman": "her",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "forgotten"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%87%DB%90%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-1085",
+    "word": "هېلۍ",
+    "roman": "Helëy",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "feminine",
+    "meaning": {
+      "en": "a female given name, Helai"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%87%DB%90%D9%84%DB%8D#Pashto"
+  },
+  {
+    "id": "psd-1086",
+    "word": "هېلۍ",
+    "roman": "helë́y",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "duck, pochard, teal; waterfowl"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%87%DB%90%D9%84%DB%8D#Pashto"
+  },
+  {
+    "id": "psd-1087",
+    "word": "هېواد",
+    "roman": "Hewād",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "country; homeland"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%87%DB%90%D9%88%D8%A7%D8%AF#Pashto"
+  },
+  {
+    "id": "psd-1088",
+    "word": "و",
+    "roman": "wâw",
+    "pos": "character",
+    "posFa": "حرف",
+    "gender": "",
+    "meaning": {
+      "en": "The thirty-eighth letter of the Pashto alphabet, written in the Arabic script; preceded by ڼ and followed by ه."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88#Pashto"
+  },
+  {
+    "id": "psd-1089",
+    "word": "وئ",
+    "roman": "wëy",
+    "pos": "intj",
+    "posFa": "صوت",
+    "gender": "",
+    "meaning": {
+      "en": "ouch"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%D8%A6#Pashto"
+  },
+  {
+    "id": "psd-1090",
+    "word": "واورتون",
+    "roman": "Wâwratun",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "masculine",
+    "meaning": {
+      "en": "Himalayas"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%D8%A7%D9%88%D8%B1%D8%AA%D9%88%D9%86#Pashto"
+  },
+  {
+    "id": "psd-1091",
+    "word": "واورتون",
+    "roman": "wâwratun",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "place/home of snow"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%D8%A7%D9%88%D8%B1%D8%AA%D9%88%D9%86#Pashto"
+  },
+  {
+    "id": "psd-1092",
+    "word": "واوره",
+    "roman": "wāwra",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "snow"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%D8%A7%D9%88%D8%B1%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1093",
+    "word": "واټ",
+    "roman": "wâṭ",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "street, avenue"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%D8%A7%D9%BC#Pashto"
+  },
+  {
+    "id": "psd-1094",
+    "word": "واک",
+    "roman": "wâk",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "authority"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%D8%A7%DA%A9#Pashto"
+  },
+  {
+    "id": "psd-1095",
+    "word": "واکمن",
+    "roman": "wâkman",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "ruler: one who holds the reins of government."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%D8%A7%DA%A9%D9%85%D9%86#Pashto"
+  },
+  {
+    "id": "psd-1096",
+    "word": "وتل",
+    "roman": "",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "of ; to gout."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%D8%AA%D9%84#Pashto"
+  },
+  {
+    "id": "psd-1097",
+    "word": "وخ",
+    "roman": "wax",
+    "pos": "intj",
+    "posFa": "صوت",
+    "gender": "",
+    "meaning": {
+      "en": "ouch"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%D8%AE#Pashto"
+  },
+  {
+    "id": "psd-1098",
+    "word": "وخت",
+    "roman": "waxt",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "time"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%D8%AE%D8%AA#Pashto"
+  },
+  {
+    "id": "psd-1099",
+    "word": "ودان",
+    "roman": "Wëdān",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "prosperous; abundant"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%D8%AF%D8%A7%D9%86#Pashto"
+  },
+  {
+    "id": "psd-1100",
+    "word": "ودانول",
+    "roman": "",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to populate, build"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%88%D8%AF%D8%A7%D9%86%D9%88%D9%84#Pashto"
+  }
+]

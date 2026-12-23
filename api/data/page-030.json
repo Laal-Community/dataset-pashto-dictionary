@@ -1,0 +1,402 @@
+[
+  {
+    "id": "psd-0726",
+    "word": "غرڅنی",
+    "roman": "ğarśënay",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "man of the mountains, highlander; mountain animal; stag"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%BA%D8%B1%DA%85%D9%86%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0727",
+    "word": "غصب",
+    "roman": "ǧasab",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "seizure; appropriation"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%BA%D8%B5%D8%A8#Pashto"
+  },
+  {
+    "id": "psd-0728",
+    "word": "غضب",
+    "roman": "ǧazáb",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "rage; fury; irritation; violence; oppression"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%BA%D8%B6%D8%A8#Pashto"
+  },
+  {
+    "id": "psd-0729",
+    "word": "غضب کول",
+    "roman": "",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to oppress"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%BA%D8%B6%D8%A8%20%DA%A9%D9%88%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0730",
+    "word": "غل",
+    "roman": "ǧal",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "thief"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%BA%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0731",
+    "word": "غلا",
+    "roman": "ǧlâ",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "theft"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%BA%D9%84%D8%A7#Pashto"
+  },
+  {
+    "id": "psd-0732",
+    "word": "غلط",
+    "roman": "ǧalat",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "wrong"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%BA%D9%84%D8%B7#Pashto"
+  },
+  {
+    "id": "psd-0733",
+    "word": "غم",
+    "roman": "ǧam",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "grief, sorrow"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%BA%D9%85#Pashto"
+  },
+  {
+    "id": "psd-0734",
+    "word": "غمجن",
+    "roman": "ǧamjan",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "sad, sorrowful"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%BA%D9%85%D8%AC%D9%86#Pashto"
+  },
+  {
+    "id": "psd-0735",
+    "word": "غمی",
+    "roman": "ǧëmay",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "gem"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%BA%D9%85%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0736",
+    "word": "غندل",
+    "roman": "",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to blame"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%BA%D9%86%D8%AF%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0737",
+    "word": "غنم",
+    "roman": "ǧanëm",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "wheat"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%BA%D9%86%D9%85#Pashto"
+  },
+  {
+    "id": "psd-0738",
+    "word": "غو",
+    "roman": "ğo",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "sexual intercourse, coitus, fucking"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%BA%D9%88#Pashto"
+  },
+  {
+    "id": "psd-0739",
+    "word": "غوا",
+    "roman": "ǧwâ",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "cow"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%BA%D9%88%D8%A7#Pashto"
+  },
+  {
+    "id": "psd-0740",
+    "word": "غوبه",
+    "roman": "ǧoba",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "cowboy, cattle owner, cowherd"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%BA%D9%88%D8%A8%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0741",
+    "word": "غوره",
+    "roman": "ǧwëra",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "excellent, main"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%BA%D9%88%D8%B1%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0742",
+    "word": "غورځنګ",
+    "roman": "ǧordzang",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "movement, jump, leap, bound, rush, offense"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%BA%D9%88%D8%B1%DA%81%D9%86%DA%AB#Pashto"
+  },
+  {
+    "id": "psd-0743",
+    "word": "غورځول",
+    "roman": "ǧorźawël",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to drop; to throw"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%BA%D9%88%D8%B1%DA%81%D9%88%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0744",
+    "word": "غومبه",
+    "roman": "ǧumba",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "swelling; mushroom"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%BA%D9%88%D9%85%D8%A8%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0745",
+    "word": "غونه",
+    "roman": "ǧuná",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "colour"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%BA%D9%88%D9%86%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0746",
+    "word": "غونډ",
+    "roman": "ǧunḍ",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "round, spherical; gathered, collected, assembled; all"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%BA%D9%88%D9%86%DA%89#Pashto"
+  },
+  {
+    "id": "psd-0747",
+    "word": "غونډاری",
+    "roman": "ǧwënḍâray",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "sphere, globe"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%BA%D9%88%D9%86%DA%89%D8%A7%D8%B1%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0748",
+    "word": "غونډۍ",
+    "roman": "",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "hill, hillock; knoll, mound"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%BA%D9%88%D9%86%DA%89%DB%8D#Pashto"
+  },
+  {
+    "id": "psd-0749",
+    "word": "غوول",
+    "roman": "",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to fuck, to screw, to copulate"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%BA%D9%88%D9%88%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0750",
+    "word": "غويی",
+    "roman": "ǧwayay",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "masculine",
+    "meaning": {
+      "en": "Taurus"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%BA%D9%88%D9%8A%DB%8C#Pashto"
+  }
+]

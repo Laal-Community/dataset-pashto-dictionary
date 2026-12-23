@@ -1,30 +1,54 @@
-# د لعل کمیونټي پیلنی قالب (Laal Community Starter)
+# پښتو قاموس
 
 <p align="center">
   <a href="README.md">دری</a> | <a href="README.ps.md">پښتو</a>
 </p>
 
-دا زېرمتون د لعل کمیونټي (Laal Community) د پروژو لپاره یو پیلنی قالب (Starter Template) دی، چې موخه یې د خلاصې سرچینې پروژو لپاره د یو منظم، یو شان او معیاري جوړښت رامنځته کول دي.
+یو عام او وړیا API د **پښتو کلمو**، د لاتیني لیکدود، ګرامري ډول، جنس او انګلیسي مانا سره، او د هرې کلمې سرچینه.
 
-په دې قالب کې اړین فایلونه، لارښودونه او عمومي نمونې شاملې دي چې په بېلابېلو پروژو کې ترې ګټه اخیستل کېدای شي؛ لکه د ونډې اخیستلو اصول، امنیت، ملاتړ، د ټولنې د چلند اصول او د راپور ورکولو نمونې.
+دا پروژه د [لعل کمیونټي (Laal Community)](https://github.com/Laal-Community) د خلاصو معلوماتو برخه ده. معلومات د ثابتو فایلونو په توګه د GitHub Pages له لارې وړاندې کېږي؛ نو د API کلیدي، نوملیکنې یا ځانګړي سرور اړتیا نشته.
 
-## کارونه (Usage)
+> **یادونه:** دا ۰٫۱ نسخه ۱۵۵۵ کلمې لري. ټولې کلمې د انګلیسي ویکي‌سیند (Wiktionary) له پښتو برخې راغلي دي او باید د پښتو ویونکو لخوا بیا وکتل شي او پراخې شي. دري مانا لا نه ده ورزیاته شوې.
 
-دا زېرمتون د یوې نمونې (Template) په توګه جوړ شوی دی. کله چې د دې قالب له لارې نوې پروژه جوړوئ، د هغې فایلونه او منځپانګه د خپلې پروژې له اړتیاوو سره سمه برابره کړئ.
+## معلوماتو ته لاسرسی
 
-په ځانګړې توګه، د `README.md` فایل د خپلې نوې پروژې په اړه له معلوماتو، موخو، د کارولو له طریقې او اړوندو اسنادو سره بدل کړئ.
+- د لټون او معلوماتو د ترلاسه کولو پاڼه: <https://laal-community.github.io/dataset-pashto-dictionary/>
+- عام API (بشپړ JSON): <https://laal-community.github.io/dataset-pashto-dictionary/api/pashto-dictionary>
 
-همدارنګه، په هغو فایلونو کې چې `ProjectName` یا `اسم‌پروژه` نوم کارول شوی وي، د خپلې پروژې اصلي نوم ځای پر ځای کړئ.
+```bash
+curl -L "https://laal-community.github.io/dataset-pashto-dictionary/api/pashto-dictionary"
+```
 
-## شته فایلونه (Available Files)
+## د معلوماتو جوړښت
 
-- `LICENSE` — د پروژې د کارولو شرایط.
-- `CONTRIBUTING.md` — په پروژه کې د ونډې اخیستلو لارښود.
-- `CODE_OF_CONDUCT.md` — په ټولنه کې د چلند اصول.
-- `SECURITY.md` — د امنیتي ستونزو د راپور ورکولو لارښود.
-- `SUPPORT.md` — د ملاتړ ترلاسه کولو لارښود.
-- `.gitignore` — د غیرضروري فایلونو د اضافه کېدو مخنیوی.
-- `.github/ISSUE_TEMPLATE/bug_report.yml` — د ستونزو (Bug) راپور ورکولو نمونه.
-- `.github/ISSUE_TEMPLATE/feature_request.yml` — د نوې ځانګړنې د وړاندیز نمونه.
-- `.github/ISSUE_TEMPLATE/documentation.yml` — د اسنادو د غوښتنې یا راپور ورکولو نمونه.
-- `.github/PULL_REQUEST_TEMPLATE.md` — د Pull Request نمونه.
+هره کلمه په `entries` کې دا برخې لري: `id`، `word` (پښتو کلمه)، `roman` (لاتیني لیکدود)، `pos` (ګرامري ډول)، `posFa`، `gender` (`masculine` نارینه، `feminine` ښځینه)، `meaning.en` (انګلیسي مانا)، `status`، `sources` او `url`. سرچینې په `sources` کې دي.
+
+بېلګه:
+
+```json
+{
+  "id": "psd-1475",
+  "word": "کور",
+  "roman": "kor",
+  "pos": "noun",
+  "posFa": "اسم",
+  "gender": "masculine",
+  "meaning": { "en": "house" },
+  "status": "sourced",
+  "sources": ["wiktionary"],
+  "url": "https://en.wiktionary.org/wiki/%DA%A9%D9%88%D8%B1#Pashto"
+}
+```
+
+## سرچینې
+
+- `wiktionary`: انګلیسي ویکي‌سیند، پښتو کلمې: <https://en.wiktionary.org/wiki/Category:Pashto_lemmas> (CC BY-SA 4.0)
+- `kaikki`: د ویکي‌سیند ماشین‌لوستونکې بڼه: <https://kaikki.org/dictionary/Pashto/>
+
+## ونډه
+
+هره نوې کلمه باید **سرچینه** ولري. که پښتو ویونکی یاست او تېروتنه مو ولیده، Issue پرانیزئ یا Pull Request ولېږئ. د بدلون تر لېږلو مخکې `python3 scripts/validate.py` وچلوئ.
+
+## جواز
+
+د کارونې شرایط په [LICENSE.md](LICENSE.md) کې دي. له ویکي‌سیند اخیستل شوي معلومات د CC BY-SA 4.0 تابع هم دي.

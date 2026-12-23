@@ -1,0 +1,402 @@
+[
+  {
+    "id": "psd-0551",
+    "word": "زباتل",
+    "roman": "",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to remind someone of the favour you have done for them"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B2%D8%A8%D8%A7%D8%AA%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0552",
+    "word": "زبر",
+    "roman": "zabar",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "fatha"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B2%D8%A8%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-0553",
+    "word": "زبرځواک",
+    "roman": "zëbërźwâk",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "superpower"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B2%D8%A8%D8%B1%DA%81%D9%88%D8%A7%DA%A9#Pashto"
+  },
+  {
+    "id": "psd-0554",
+    "word": "زبرګ",
+    "roman": "zbërg",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "masculine",
+    "meaning": {
+      "en": "holy; saintly"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B2%D8%A8%D8%B1%DA%AB#Pashto"
+  },
+  {
+    "id": "psd-0555",
+    "word": "زده",
+    "roman": "zda",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "taught, learned"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B2%D8%AF%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0556",
+    "word": "زده کول",
+    "roman": "zda këwël",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to learn"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B2%D8%AF%D9%87%20%DA%A9%D9%88%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0557",
+    "word": "زر",
+    "roman": "zar",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "metal"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B2%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-0558",
+    "word": "زر",
+    "roman": "zër",
+    "pos": "num",
+    "posFa": "عدد",
+    "gender": "",
+    "meaning": {
+      "en": "thousand"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B2%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-0559",
+    "word": "زردالو",
+    "roman": "",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "apricot"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B2%D8%B1%D8%AF%D8%A7%D9%84%D9%88#Pashto"
+  },
+  {
+    "id": "psd-0560",
+    "word": "زرغون",
+    "roman": "zërǧun",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "masculine",
+    "meaning": {
+      "en": "green"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B2%D8%B1%D8%BA%D9%88%D9%86#Pashto"
+  },
+  {
+    "id": "psd-0561",
+    "word": "زعفران",
+    "roman": "za'farā́n",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "saffron"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B2%D8%B9%D9%81%D8%B1%D8%A7%D9%86#Pashto"
+  },
+  {
+    "id": "psd-0562",
+    "word": "زغره",
+    "roman": "zğara",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "armour; chainmail"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B2%D8%BA%D8%B1%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0563",
+    "word": "زغمل",
+    "roman": "",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to endure, to tolerate, to go through"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B2%D8%BA%D9%85%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0564",
+    "word": "زلیخا",
+    "roman": "Zulëixa",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "feminine",
+    "meaning": {
+      "en": "Zuleikha; a female given name, Zuleikha, from Arabic"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B2%D9%84%DB%8C%D8%AE%D8%A7#Pashto"
+  },
+  {
+    "id": "psd-0565",
+    "word": "زما",
+    "roman": "zmâ",
+    "pos": "pron",
+    "posFa": "ضمیر",
+    "gender": "",
+    "meaning": {
+      "en": "my"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B2%D9%85%D8%A7#Pashto"
+  },
+  {
+    "id": "psd-0566",
+    "word": "زمرد",
+    "roman": "zamurrúd",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "emerald"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B2%D9%85%D8%B1%D8%AF#Pashto"
+  },
+  {
+    "id": "psd-0567",
+    "word": "زمری",
+    "roman": "zmaráy",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "lion"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B2%D9%85%D8%B1%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0568",
+    "word": "زمرۍ",
+    "roman": "zmarëi",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "lioness"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B2%D9%85%D8%B1%DB%8D#Pashto"
+  },
+  {
+    "id": "psd-0569",
+    "word": "زموږ",
+    "roman": "zmuǵ",
+    "pos": "pron",
+    "posFa": "ضمیر",
+    "gender": "",
+    "meaning": {
+      "en": "our (plural first person)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B2%D9%85%D9%88%DA%96#Pashto"
+  },
+  {
+    "id": "psd-0570",
+    "word": "زنه",
+    "roman": "zën",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "chin"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B2%D9%86%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0571",
+    "word": "زه",
+    "roman": "zə",
+    "pos": "pron",
+    "posFa": "ضمیر",
+    "gender": "",
+    "meaning": {
+      "en": "I"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B2%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0572",
+    "word": "زوی",
+    "roman": "zoy",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "son"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B2%D9%88%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0573",
+    "word": "زړه",
+    "roman": "zrë",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "heart"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B2%DA%93%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0574",
+    "word": "زړهور",
+    "roman": "zṛawar",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "brave"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B2%DA%93%D9%87%D9%88%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-0575",
+    "word": "زڼکی",
+    "roman": "zëṇkāy",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "boy"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B2%DA%BC%DA%A9%DB%8C#Pashto"
+  }
+]

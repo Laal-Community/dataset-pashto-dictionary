@@ -1,0 +1,402 @@
+[
+  {
+    "id": "psd-0926",
+    "word": "مشغول",
+    "roman": "mašǧúl",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "busy"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D8%B4%D8%BA%D9%88%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0927",
+    "word": "مصر",
+    "roman": "misr",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "masculine",
+    "meaning": {
+      "en": "Egypt (a country in North Africa and West Asia)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D8%B5%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-0928",
+    "word": "معجزه",
+    "roman": "mu'jizá",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "miracle"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D8%B9%D8%AC%D8%B2%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0929",
+    "word": "معدن",
+    "roman": "mâdën",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "mineral"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D8%B9%D8%AF%D9%86#Pashto"
+  },
+  {
+    "id": "psd-0930",
+    "word": "مفهوم",
+    "roman": "mafhúm",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "sense, concept"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D9%81%D9%87%D9%88%D9%85#Pashto"
+  },
+  {
+    "id": "psd-0931",
+    "word": "مقاله",
+    "roman": "maqālá",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "article; speech; presentation"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D9%82%D8%A7%D9%84%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0932",
+    "word": "مقناطيس",
+    "roman": "meqnātís",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "magnet"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D9%82%D9%86%D8%A7%D8%B7%D9%8A%D8%B3#Pashto"
+  },
+  {
+    "id": "psd-0933",
+    "word": "مقناطیس",
+    "roman": "meqnātís",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "magnet"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D9%82%D9%86%D8%A7%D8%B7%DB%8C%D8%B3#Pashto"
+  },
+  {
+    "id": "psd-0934",
+    "word": "مل",
+    "roman": "mal",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "companion; comrade; friend"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0935",
+    "word": "ملت",
+    "roman": "millát",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "nation"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D9%84%D8%AA#Pashto"
+  },
+  {
+    "id": "psd-0936",
+    "word": "ملي",
+    "roman": "millí",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "national"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D9%84%D9%8A#Pashto"
+  },
+  {
+    "id": "psd-0937",
+    "word": "مليت",
+    "roman": "milliyát",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "nationality"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D9%84%D9%8A%D8%AA#Pashto"
+  },
+  {
+    "id": "psd-0938",
+    "word": "ملک",
+    "roman": "malik",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "king"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D9%84%DA%A9#Pashto"
+  },
+  {
+    "id": "psd-0939",
+    "word": "ملکه",
+    "roman": "malaka",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "angel"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D9%84%DA%A9%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0940",
+    "word": "ملګری",
+    "roman": "mëlgëray",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "friend; companion"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D9%84%DA%AB%D8%B1%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0941",
+    "word": "ملګرې",
+    "roman": "mëlgëre",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "friend; companion"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D9%84%DA%AB%D8%B1%DB%90#Pashto"
+  },
+  {
+    "id": "psd-0942",
+    "word": "من",
+    "roman": "man",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "maund (unit of mass)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D9%86#Pashto"
+  },
+  {
+    "id": "psd-0943",
+    "word": "منل",
+    "roman": "",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to accept"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D9%86%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0944",
+    "word": "مننه",
+    "roman": "manëna",
+    "pos": "intj",
+    "posFa": "صوت",
+    "gender": "",
+    "meaning": {
+      "en": "thank you"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D9%86%D9%86%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0945",
+    "word": "منو",
+    "roman": "mano",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "shark"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D9%86%D9%88#Pashto"
+  },
+  {
+    "id": "psd-0946",
+    "word": "مني",
+    "roman": "maní",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "semen, sperm"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D9%86%D9%8A#Pashto"
+  },
+  {
+    "id": "psd-0947",
+    "word": "منټ",
+    "roman": "minëṭ",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "minute (unit of time)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D9%86%D9%BC#Pashto"
+  },
+  {
+    "id": "psd-0948",
+    "word": "منټو",
+    "roman": "manṭu",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "manti (dumpling in Central Asian and Turkish cuisine)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D9%86%D9%BC%D9%88#Pashto"
+  },
+  {
+    "id": "psd-0949",
+    "word": "منځ",
+    "roman": "manź",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "middle"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D9%86%DA%81#Pashto"
+  },
+  {
+    "id": "psd-0950",
+    "word": "منځنی",
+    "roman": "mënźënai",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "masculine",
+    "meaning": {
+      "en": "central, middle"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D9%86%DA%81%D9%86%DB%8C#Pashto"
+  }
+]

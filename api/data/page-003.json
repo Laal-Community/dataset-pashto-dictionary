@@ -1,34 +1,402 @@
 [
   {
-    "id": "PRJ-009",
-    "name": "داده‌های آموزشی",
-    "category": "آموزش",
-    "description": "نمونه رکورد برای آزمایش فیلتر و خروجی",
-    "status": "فعال",
-    "updatedAt": "2026-10-29"
+    "id": "psd-0051",
+    "word": "ارزانه",
+    "roman": "arzāna",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "cheap, inexpensive"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D8%B1%D8%B2%D8%A7%D9%86%D9%87#Pashto"
   },
   {
-    "id": "PRJ-010",
-    "name": "کتابخانه کدهای نمونه",
-    "category": "فناوری",
-    "description": "قطعه‌کدهای کوچک برای تمرین برنامه‌نویسی",
-    "status": "فعال",
-    "updatedAt": "2026-10-25"
+    "id": "psd-0052",
+    "word": "ارزښت",
+    "roman": "arzə́x̌t",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "importance; value"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D8%B1%D8%B2%DA%9A%D8%AA#Pashto"
   },
   {
-    "id": "PRJ-011",
-    "name": "فهرست پروژه‌های اجتماعی",
-    "category": "داده‌های عمومی",
-    "description": "اطلاعات آزمایشی پروژه‌های اجتماعی",
-    "status": "در حال توسعه",
-    "updatedAt": "2026-10-21"
+    "id": "psd-0053",
+    "word": "ارمان",
+    "roman": "armā́n",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "wish, desire; sorrow; yearning"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D8%B1%D9%85%D8%A7%D9%86#Pashto"
   },
   {
-    "id": "PRJ-012",
-    "name": "آرشیف داستان‌ها",
-    "category": "فرهنگ",
-    "description": "نمونه داده برای نمایش متن و دسته‌بندی",
-    "status": "پیش‌نویس",
-    "updatedAt": "2026-10-18"
+    "id": "psd-0054",
+    "word": "اري",
+    "roman": "ári",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "Bactrian camel (a two humped camel)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D8%B1%D9%8A#Pashto"
+  },
+  {
+    "id": "psd-0055",
+    "word": "ازغی",
+    "roman": "azǧay",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "thorn"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D8%B2%D8%BA%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0056",
+    "word": "اس",
+    "roman": "as",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "horse"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D8%B3#Pashto"
+  },
+  {
+    "id": "psd-0057",
+    "word": "استخدام",
+    "roman": "estexdām",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "employment"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85#Pashto"
+  },
+  {
+    "id": "psd-0058",
+    "word": "استقلال",
+    "roman": "istiqlāl",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "independence"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0059",
+    "word": "استول",
+    "roman": "",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to send"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D8%B3%D8%AA%D9%88%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0060",
+    "word": "استوگنه",
+    "roman": "",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "dwelling, residence"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D8%B3%D8%AA%D9%88%DA%AF%D9%86%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0061",
+    "word": "اسد",
+    "roman": "asád",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "masculine",
+    "meaning": {
+      "en": "Leo"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D8%B3%D8%AF#Pashto"
+  },
+  {
+    "id": "psd-0062",
+    "word": "اسد",
+    "roman": "asád",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "lion"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D8%B3%D8%AF#Pashto"
+  },
+  {
+    "id": "psd-0063",
+    "word": "اسلام",
+    "roman": "islā́m",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "Islam"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D8%B3%D9%84%D8%A7%D9%85#Pashto"
+  },
+  {
+    "id": "psd-0064",
+    "word": "اسلامي",
+    "roman": "",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "Islamic"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%8A#Pashto"
+  },
+  {
+    "id": "psd-0065",
+    "word": "اسمان",
+    "roman": "asmā́n",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "sky; heaven"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D8%B3%D9%85%D8%A7%D9%86#Pashto"
+  },
+  {
+    "id": "psd-0066",
+    "word": "اسماني",
+    "roman": "asmā́ni",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "sky blue"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D8%B3%D9%85%D8%A7%D9%86%D9%8A#Pashto"
+  },
+  {
+    "id": "psd-0067",
+    "word": "اسټراليا",
+    "roman": "Asṭrā́lyā",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "feminine",
+    "meaning": {
+      "en": "Australia (a country consisting of a main island, the island of Tasmania and other smaller islands, located in Oceania; historically, a collection of former colonies of the British Empire); Australia (a continent consisting of the land on the Australian tectonic plate, i.e. Australia, New Guinea and intervening islands)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D8%B3%D9%BC%D8%B1%D8%A7%D9%84%D9%8A%D8%A7#Pashto"
+  },
+  {
+    "id": "psd-0068",
+    "word": "اسپانيا",
+    "roman": "aspā́nyā",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "feminine",
+    "meaning": {
+      "en": "Spain (a country in Southern Europe, including most of the Iberian peninsula)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D8%B3%D9%BE%D8%A7%D9%86%D9%8A%D8%A7#Pashto"
+  },
+  {
+    "id": "psd-0069",
+    "word": "اسپه",
+    "roman": "áspa",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "mare"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D8%B3%D9%BE%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0070",
+    "word": "اسکيمو",
+    "roman": "askimo",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "Eskimo"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D8%B3%DA%A9%D9%8A%D9%85%D9%88#Pashto"
+  },
+  {
+    "id": "psd-0071",
+    "word": "اعلان",
+    "roman": "",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "announcement; advertisement"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D8%B9%D9%84%D8%A7%D9%86#Pashto"
+  },
+  {
+    "id": "psd-0072",
+    "word": "اغزی",
+    "roman": "aǧzáy",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "thorn"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D8%BA%D8%B2%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0073",
+    "word": "اغوستل",
+    "roman": "aǧostə́l",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to wear, dress, put on"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D8%BA%D9%88%D8%B3%D8%AA%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0074",
+    "word": "اغږل",
+    "roman": "ağǵəl",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to knead"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D8%BA%DA%96%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0075",
+    "word": "افغان",
+    "roman": "afǧā́n",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "Afghan"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%81%D8%BA%D8%A7%D9%86#Pashto"
   }
 ]

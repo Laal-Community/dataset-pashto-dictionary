@@ -1,0 +1,402 @@
+[
+  {
+    "id": "psd-0076",
+    "word": "افغانستان",
+    "roman": "afǧānistā́n",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "masculine",
+    "meaning": {
+      "en": "Afghanistan (a landlocked country between Central Asia and South Asia)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%81%D8%BA%D8%A7%D9%86%D8%B3%D8%AA%D8%A7%D9%86#Pashto"
+  },
+  {
+    "id": "psd-0077",
+    "word": "افق",
+    "roman": "",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "horizon"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%81%D9%82#Pashto"
+  },
+  {
+    "id": "psd-0078",
+    "word": "اقتصادي",
+    "roman": "iqtisādí",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "economic"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A#Pashto"
+  },
+  {
+    "id": "psd-0079",
+    "word": "البانيا",
+    "roman": "Albā́nyā",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "feminine",
+    "meaning": {
+      "en": "Albania (a country in Southeastern Europe)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%84%D8%A8%D8%A7%D9%86%D9%8A%D8%A7#Pashto"
+  },
+  {
+    "id": "psd-0080",
+    "word": "البند",
+    "roman": "ilbánd",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "summer pasture, mountain pasture"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%84%D8%A8%D9%86%D8%AF#Pashto"
+  },
+  {
+    "id": "psd-0081",
+    "word": "الجزایر",
+    "roman": "aljazāyir",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "",
+    "meaning": {
+      "en": "Algeria (a country in North Africa)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%DB%8C%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-0082",
+    "word": "الله",
+    "roman": "allāh",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "",
+    "meaning": {
+      "en": "Allah"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%84%D9%84%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0083",
+    "word": "المان",
+    "roman": "almān",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "masculine",
+    "meaning": {
+      "en": "Germany (a country in Central Europe)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%84%D9%85%D8%A7%D9%86#Pashto"
+  },
+  {
+    "id": "psd-0084",
+    "word": "المانيا",
+    "roman": "Almā́nyā",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "feminine",
+    "meaning": {
+      "en": "Germany (a country in Central Europe)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A7#Pashto"
+  },
+  {
+    "id": "psd-0085",
+    "word": "المانی",
+    "roman": "almānáy",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "masculine",
+    "meaning": {
+      "en": "German (relating to the country of Germany, the German culture, or the German language); Germanic"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%84%D9%85%D8%A7%D9%86%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0086",
+    "word": "الو",
+    "roman": "alu",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "plum"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%84%D9%88#Pashto"
+  },
+  {
+    "id": "psd-0087",
+    "word": "الوبالو",
+    "roman": "alubā́lu",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "cherry"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%84%D9%88%D8%A8%D8%A7%D9%84%D9%88#Pashto"
+  },
+  {
+    "id": "psd-0088",
+    "word": "الوتل",
+    "roman": "alwətə́l",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to fly"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%84%D9%88%D8%AA%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0089",
+    "word": "الوتکه",
+    "roman": "alwatə́ka",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "airplane"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%84%D9%88%D8%AA%DA%A9%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0090",
+    "word": "الوچه",
+    "roman": "",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "plum, sloe"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%84%D9%88%DA%86%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0091",
+    "word": "الياس",
+    "roman": "ilyās",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "masculine",
+    "meaning": {
+      "en": "a male given name, Ilyas, from Arabic إِلْيَاس (ʔilyās)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%84%D9%8A%D8%A7%D8%B3#Pashto"
+  },
+  {
+    "id": "psd-0092",
+    "word": "امارت",
+    "roman": "imārát",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "emirate, principality"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%85%D8%A7%D8%B1%D8%AA#Pashto"
+  },
+  {
+    "id": "psd-0093",
+    "word": "امام",
+    "roman": "emām",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "imam"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%85%D8%A7%D9%85#Pashto"
+  },
+  {
+    "id": "psd-0094",
+    "word": "امان",
+    "roman": "amān",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "security, calm; mercy, pardon, amnesty"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%85%D8%A7%D9%86#Pashto"
+  },
+  {
+    "id": "psd-0095",
+    "word": "امانت",
+    "roman": "amānát",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "deposit"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%85%D8%A7%D9%86%D8%AA#Pashto"
+  },
+  {
+    "id": "psd-0096",
+    "word": "امبار",
+    "roman": "ambār",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "warehouse"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%85%D8%A8%D8%A7%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-0097",
+    "word": "امبولانس",
+    "roman": "ambulāns",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "ambulance"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%85%D8%A8%D9%88%D9%84%D8%A7%D9%86%D8%B3#Pashto"
+  },
+  {
+    "id": "psd-0098",
+    "word": "امريکا",
+    "roman": "amrikā́",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "feminine",
+    "meaning": {
+      "en": "America, United States of America (a country in North America; in full, United States of America); America, the Americas (a supercontinent consisting of North America, Central America and South America regarded as a whole; in full, the Americas)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%85%D8%B1%D9%8A%DA%A9%D8%A7#Pashto"
+  },
+  {
+    "id": "psd-0099",
+    "word": "امريکايی",
+    "roman": "amrikāyáy",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "American (of or pertaining to the United States or its culture)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%85%D8%B1%D9%8A%DA%A9%D8%A7%D9%8A%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0100",
+    "word": "امريکايی",
+    "roman": "amrikāyáy",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "American (citizen, resident)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%85%D8%B1%D9%8A%DA%A9%D8%A7%D9%8A%DB%8C#Pashto"
+  }
+]

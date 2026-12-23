@@ -1,0 +1,402 @@
+[
+  {
+    "id": "psd-1351",
+    "word": "چا کره ځې",
+    "roman": "ča kəra źe",
+    "pos": "phrase",
+    "posFa": "عبارت",
+    "gender": "",
+    "meaning": {
+      "en": "Whose (house, place etc) are you going to"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%86%D8%A7%20%DA%A9%D8%B1%D9%87%20%DA%81%DB%90#Pashto"
+  },
+  {
+    "id": "psd-1352",
+    "word": "چاينک",
+    "roman": "čâinëk",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "teapot"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%86%D8%A7%D9%8A%D9%86%DA%A9#Pashto"
+  },
+  {
+    "id": "psd-1353",
+    "word": "چاکلېټ",
+    "roman": "čākléṭ",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "chocolate"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%86%D8%A7%DA%A9%D9%84%DB%90%D9%BC#Pashto"
+  },
+  {
+    "id": "psd-1354",
+    "word": "چای",
+    "roman": "čây",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "tea"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%86%D8%A7%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-1355",
+    "word": "چتر",
+    "roman": "čátər",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "umbrella"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%86%D8%AA%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-1356",
+    "word": "چراغ",
+    "roman": "čirā́ǧ",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "candle; lamp; illumination"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%86%D8%B1%D8%A7%D8%BA#Pashto"
+  },
+  {
+    "id": "psd-1357",
+    "word": "چرګ",
+    "roman": "čərg",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "rooster, cock"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%86%D8%B1%DA%AB#Pashto"
+  },
+  {
+    "id": "psd-1358",
+    "word": "چرګه",
+    "roman": "čə́rga",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "hen"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%86%D8%B1%DA%AB%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1359",
+    "word": "چسکه",
+    "roman": "česka",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "pretty boy faggot, catamite"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%86%D8%B3%DA%A9%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1360",
+    "word": "چل",
+    "roman": "čal",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "deception; fraud"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%86%D9%84#Pashto"
+  },
+  {
+    "id": "psd-1361",
+    "word": "چلو",
+    "roman": "",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "plain cooked rice"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%86%D9%84%D9%88#Pashto"
+  },
+  {
+    "id": "psd-1362",
+    "word": "چورلکه",
+    "roman": "čurlëka",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "helicopter"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%86%D9%88%D8%B1%D9%84%DA%A9%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1363",
+    "word": "چوكره",
+    "roman": "čokra",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "boy, child; servant, slave; a boy dressed in female clothes, pretty boy, catamite; ignorant or inexperienced person"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%86%D9%88%D9%83%D8%B1%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1364",
+    "word": "چوپړ",
+    "roman": "čopaṛ",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "service"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%86%D9%88%D9%BE%DA%93#Pashto"
+  },
+  {
+    "id": "psd-1365",
+    "word": "چوڼيا",
+    "roman": "čuṇyâ",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "feminine",
+    "meaning": {
+      "en": "violet"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%86%D9%88%DA%BC%D9%8A%D8%A7#Pashto"
+  },
+  {
+    "id": "psd-1366",
+    "word": "چيتر",
+    "roman": "četër",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "",
+    "meaning": {
+      "en": "Chaitra (first month of the Vikrami calendar)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%86%D9%8A%D8%AA%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-1367",
+    "word": "چيچل",
+    "roman": "čičël",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to bite, sting"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%86%D9%8A%DA%86%D9%84#Pashto"
+  },
+  {
+    "id": "psd-1368",
+    "word": "چڼاس",
+    "roman": "",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "fungus"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%86%DA%BC%D8%A7%D8%B3#Pashto"
+  },
+  {
+    "id": "psd-1369",
+    "word": "چین",
+    "roman": "čīn",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "",
+    "meaning": {
+      "en": "China (a cultural region and civilization in East Asia, occupying the region around the Yellow, Yangtze, and Pearl Rivers, taken as a whole under its various dynasties); China (a large country in East Asia, occupying the region around the Yellow, Yangtze, and Pearl Rivers; the People's Republic of China, since 1949)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%86%DB%8C%D9%86#Pashto"
+  },
+  {
+    "id": "psd-1370",
+    "word": "چېرته",
+    "roman": "čerta",
+    "pos": "adv",
+    "posFa": "قید",
+    "gender": "",
+    "meaning": {
+      "en": "where, where to, where at, whither; somewhere"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%86%DB%90%D8%B1%D8%AA%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1371",
+    "word": "چېري",
+    "roman": "čeri",
+    "pos": "adv",
+    "posFa": "قید",
+    "gender": "",
+    "meaning": {
+      "en": "where, where to, where at, whither; somewhere"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%86%DB%90%D8%B1%D9%8A#Pashto"
+  },
+  {
+    "id": "psd-1372",
+    "word": "ډ",
+    "roman": "ḍâl",
+    "pos": "character",
+    "posFa": "حرف",
+    "gender": "",
+    "meaning": {
+      "en": "The fourteenth letter of the Pashto alphabet, written in the Arabic script; preceded by د and followed by ذ."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%89#Pashto"
+  },
+  {
+    "id": "psd-1373",
+    "word": "ډانډ",
+    "roman": "ḍânḍ",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "stem, stalk of a plant"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%89%D8%A7%D9%86%DA%89#Pashto"
+  },
+  {
+    "id": "psd-1374",
+    "word": "ډاډ",
+    "roman": "ḍāḍ",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "calming, comforting, quieting, soothing, comfort, consolation; confirmation, assurance, promise; certitude, confidence, sureness"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%89%D8%A7%DA%89#Pashto"
+  },
+  {
+    "id": "psd-1375",
+    "word": "ډاکه",
+    "roman": "ḍāká",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "",
+    "meaning": {
+      "en": "Dhaka (the capital city of Bangladesh)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%89%D8%A7%DA%A9%D9%87#Pashto"
+  }
+]

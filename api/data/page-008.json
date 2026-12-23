@@ -1,0 +1,402 @@
+[
+  {
+    "id": "psd-0176",
+    "word": "اپين",
+    "roman": "apín",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "opium"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%BE%D9%8A%D9%86#Pashto"
+  },
+  {
+    "id": "psd-0177",
+    "word": "اچول",
+    "roman": "",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to put; to pour"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%DA%86%D9%88%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0178",
+    "word": "اړخ",
+    "roman": "aṛx",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "side"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%DA%93%D8%AE#Pashto"
+  },
+  {
+    "id": "psd-0179",
+    "word": "اړول",
+    "roman": "",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to change; to convert to a particular faith; to turn around an axis; to roll around; to cross from one side to the other"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%DA%93%D9%88%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0180",
+    "word": "اړين",
+    "roman": "əṛín",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "masculine",
+    "meaning": {
+      "en": "necessary; important; essential"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%DA%93%D9%8A%D9%86#Pashto"
+  },
+  {
+    "id": "psd-0181",
+    "word": "اکوړ",
+    "roman": "akóṛ",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "walnut"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%DA%A9%D9%88%DA%93#Pashto"
+  },
+  {
+    "id": "psd-0182",
+    "word": "اګل",
+    "roman": "agál",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "clay pit; place from which pottery clay is obtained; quarry; drainage ditch"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%DA%AB%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0183",
+    "word": "ایالت",
+    "roman": "iyālát",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "district, province, state"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%DB%8C%D8%A7%D9%84%D8%AA#Pashto"
+  },
+  {
+    "id": "psd-0184",
+    "word": "ایټالیا",
+    "roman": "īṭājyā",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "",
+    "meaning": {
+      "en": "Italy (a country in Southern Europe)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%DB%8C%D9%BC%D8%A7%D9%84%DB%8C%D8%A7#Pashto"
+  },
+  {
+    "id": "psd-0185",
+    "word": "اېخ",
+    "roman": "ex",
+    "pos": "intj",
+    "posFa": "صوت",
+    "gender": "",
+    "meaning": {
+      "en": "used for a camel to make it kneel"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%DB%90%D8%AE#Pashto"
+  },
+  {
+    "id": "psd-0186",
+    "word": "اېسټونيا",
+    "roman": "esṭónyā",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "",
+    "meaning": {
+      "en": "Estonia (a country in northeastern Europe, on the southeastern coast of the Baltic Sea)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%DB%90%D8%B3%D9%BC%D9%88%D9%86%D9%8A%D8%A7#Pashto"
+  },
+  {
+    "id": "psd-0187",
+    "word": "اېموجي",
+    "roman": "emóji",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "emoji"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%DB%90%D9%85%D9%88%D8%AC%D9%8A#Pashto"
+  },
+  {
+    "id": "psd-0188",
+    "word": "اېکوادور",
+    "roman": "Ekwādór",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "masculine",
+    "meaning": {
+      "en": "Ecuador (a country in South America)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%DB%90%DA%A9%D9%88%D8%A7%D8%AF%D9%88%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-0189",
+    "word": "ب",
+    "roman": "b",
+    "pos": "character",
+    "posFa": "حرف",
+    "gender": "",
+    "meaning": {
+      "en": "The second letter of the Pashto alphabet, called بي and written in the Arabic script."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8#Pashto"
+  },
+  {
+    "id": "psd-0190",
+    "word": "بابا",
+    "roman": "bābā́",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "dad, daddy; grandfather"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%A7%D8%A8%D8%A7#Pashto"
+  },
+  {
+    "id": "psd-0191",
+    "word": "باتينګڼ",
+    "roman": "bâtiṅgëṇ",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "eggplant, aubergine."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%A7%D8%AA%D9%8A%D9%86%DA%AB%DA%BC#Pashto"
+  },
+  {
+    "id": "psd-0192",
+    "word": "باد",
+    "roman": "bād",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "wind"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%A7%D8%AF#Pashto"
+  },
+  {
+    "id": "psd-0193",
+    "word": "بادام",
+    "roman": "bādā́m",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "almond"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%A7%D8%AF%D8%A7%D9%85#Pashto"
+  },
+  {
+    "id": "psd-0194",
+    "word": "بادرنګ",
+    "roman": "",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "cucumber"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%A7%D8%AF%D8%B1%D9%86%DA%AB#Pashto"
+  },
+  {
+    "id": "psd-0195",
+    "word": "بادول",
+    "roman": "bādawə́l",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to blow"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%A7%D8%AF%D9%88%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0196",
+    "word": "باران",
+    "roman": "bārā́n",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "rain"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%A7%D8%B1%D8%A7%D9%86#Pashto"
+  },
+  {
+    "id": "psd-0197",
+    "word": "بارول",
+    "roman": "bārawə́l",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to load"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%A7%D8%B1%D9%88%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0198",
+    "word": "بارکزی",
+    "roman": "bārəkzay",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "",
+    "meaning": {
+      "en": "a surname, Barakzai"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%A7%D8%B1%DA%A9%D8%B2%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0199",
+    "word": "بارکزی",
+    "roman": "bārəkzay",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "a Barakzai man"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%A7%D8%B1%DA%A9%D8%B2%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0200",
+    "word": "باز",
+    "roman": "",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "hawk, falcon"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%A7%D8%B2#Pashto"
+  }
+]

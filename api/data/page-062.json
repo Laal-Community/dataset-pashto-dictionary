@@ -1,0 +1,402 @@
+[
+  {
+    "id": "psd-1526",
+    "word": "ګنډل",
+    "roman": "",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to sew"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%AB%D9%86%DA%89%D9%84#Pashto"
+  },
+  {
+    "id": "psd-1527",
+    "word": "ګهيځ",
+    "roman": "gahiź",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "morning"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%AB%D9%87%D9%8A%DA%81#Pashto"
+  },
+  {
+    "id": "psd-1528",
+    "word": "ګودر",
+    "roman": "gudar",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "ford; bank of the river where water is collected from"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%AB%D9%88%D8%AF%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-1529",
+    "word": "ګور",
+    "roman": "gor",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "grave; tomb"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%AB%D9%88%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-1530",
+    "word": "ګورل",
+    "roman": "gorə́l",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to look up"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%AB%D9%88%D8%B1%D9%84#Pashto"
+  },
+  {
+    "id": "psd-1531",
+    "word": "ګورم",
+    "roman": "gorəm",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "I look."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%AB%D9%88%D8%B1%D9%85#Pashto"
+  },
+  {
+    "id": "psd-1532",
+    "word": "ګوړه",
+    "roman": "gwëṛa",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "jaggery; brown sugar"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%AB%D9%88%DA%93%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1533",
+    "word": "ګيتار",
+    "roman": "gitā́r",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "guitar"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%AB%D9%8A%D8%AA%D8%A7%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-1534",
+    "word": "ګيټۍ",
+    "roman": "giṭëi",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "small piece of broken flat stone; potsherd; round flat stone"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%AB%D9%8A%D9%BC%DB%8D#Pashto"
+  },
+  {
+    "id": "psd-1535",
+    "word": "ګټل",
+    "roman": "",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to win; to gain; to earn"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%AB%D9%BC%D9%84#Pashto"
+  },
+  {
+    "id": "psd-1536",
+    "word": "ګټه",
+    "roman": "gëṭa",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "profit, benefit; rock, stone"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%AB%D9%BC%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1537",
+    "word": "ګډون",
+    "roman": "gaḍun",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "participation; mixture"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%AB%DA%89%D9%88%D9%86#Pashto"
+  },
+  {
+    "id": "psd-1538",
+    "word": "ګډی",
+    "roman": "gëɖay",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "ram"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%AB%DA%89%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-1539",
+    "word": "ګډېدل",
+    "roman": "gëḍedël",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to dance"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%AB%DA%89%DB%90%D8%AF%D9%84#Pashto"
+  },
+  {
+    "id": "psd-1540",
+    "word": "ګړدود",
+    "roman": "gëṛdod",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "dialect"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%AB%DA%93%D8%AF%D9%88%D8%AF#Pashto"
+  },
+  {
+    "id": "psd-1541",
+    "word": "ګړندی",
+    "roman": "gëṛënday",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "fast; quick; strong"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%AB%DA%93%D9%86%D8%AF%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-1542",
+    "word": "ګڼ",
+    "roman": "gaṇ",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "crowded, dense, thick"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%AB%DA%BC#Pashto"
+  },
+  {
+    "id": "psd-1543",
+    "word": "ګڼل",
+    "roman": "gaṇël",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to consider"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%AB%DA%BC%D9%84#Pashto"
+  },
+  {
+    "id": "psd-1544",
+    "word": "ګېنډی",
+    "roman": "genḍay",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "rhinoceros, rhino"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%AB%DB%90%D9%86%DA%89%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-1545",
+    "word": "ګېډه",
+    "roman": "geḍa",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "stomach"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%AB%DB%90%DA%89%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1546",
+    "word": "ں",
+    "roman": "nun páza",
+    "pos": "character",
+    "posFa": "حرف",
+    "gender": "",
+    "meaning": {
+      "en": "A letter of the Pashto alphabet, written in the Arabic script; preceded by ڼ and followed by و, representing nasalization of the previous vowel; limited to certain dialects."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%BA#Pashto"
+  },
+  {
+    "id": "psd-1547",
+    "word": "ڼ",
+    "roman": "nuṇ",
+    "pos": "character",
+    "posFa": "حرف",
+    "gender": "",
+    "meaning": {
+      "en": "The thirty-seventh letter of the Pashto alphabet, written in the Arabic script; preceded by ن and followed by ں."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%BC#Pashto"
+  },
+  {
+    "id": "psd-1548",
+    "word": "ۀ",
+    "roman": "he-hamza",
+    "pos": "character",
+    "posFa": "حرف",
+    "gender": "",
+    "meaning": {
+      "en": "The fortieth letter of the Pashto alphabet, written in the Arabic script; preceded by ه and followed by ي."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DB%80#Pashto"
+  },
+  {
+    "id": "psd-1549",
+    "word": "ی",
+    "roman": "nârina ye",
+    "pos": "character",
+    "posFa": "حرف",
+    "gender": "",
+    "meaning": {
+      "en": "The forty-third letter of the Pashto alphabet, written in the Arabic script; preceded by ې and followed by ۍ."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-1550",
+    "word": "یوسفزی",
+    "roman": "yūsufzay",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "",
+    "meaning": {
+      "en": "a surname, Yusufzai and Yousafzai"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DB%8C%D9%88%D8%B3%D9%81%D8%B2%DB%8C#Pashto"
+  }
+]

@@ -1,24 +1,264 @@
 {
-  "id": "project-name",
-  "title": "نمونه مجموعه‌داده",
-  "description": "داده‌های ساختگی برای نمایش و آزمایش قالب عمومی دیتاست.",
-  "updatedAt": "2026-12-10",
-  "sourceNote": "اطلاعات نمایشی و آزمایشی؛ برای استفاده واقعی با داده‌های پروژه جایگزین شود.",
-  "count": 12,
-  "recordsKey": "records",
-  "pageSize": 4,
+  "id": "pashto-dictionary",
+  "title": "قاموس پښتو",
+  "description": "یک API عمومی و رایگان از واژه‌های پشتو با نویسه‌گردانی لاتین، نوع دستوری، جنس و معنی انگلیسی، همراه با منبع هر مدخل",
+  "updatedAt": "2026-12-23",
+  "sourceNote": "Pashto dictionary dataset (v0.1) built from the Pashto entries of English Wiktionary, via the kaikki.org machine-readable extract. Inflected forms and alternative spellings were left out; only headwords with their romanization, part of speech, gender and English meanings were kept. Wiktionary text is licensed CC BY-SA 4.0. Dari meanings are not added yet. Needs native-speaker review.",
+  "count": 1555,
+  "recordsKey": "entries",
+  "pageSize": 25,
   "pages": [
     {
       "url": "./api/data/page-001.json",
-      "count": 4
+      "count": 25
     },
     {
       "url": "./api/data/page-002.json",
-      "count": 4
+      "count": 25
     },
     {
       "url": "./api/data/page-003.json",
-      "count": 4
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-004.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-005.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-006.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-007.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-008.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-009.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-010.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-011.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-012.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-013.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-014.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-015.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-016.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-017.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-018.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-019.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-020.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-021.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-022.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-023.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-024.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-025.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-026.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-027.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-028.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-029.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-030.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-031.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-032.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-033.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-034.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-035.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-036.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-037.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-038.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-039.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-040.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-041.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-042.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-043.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-044.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-045.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-046.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-047.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-048.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-049.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-050.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-051.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-052.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-053.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-054.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-055.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-056.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-057.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-058.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-059.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-060.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-061.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-062.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-063.json",
+      "count": 5
     }
   ]
 }

@@ -1,0 +1,402 @@
+[
+  {
+    "id": "psd-0601",
+    "word": "سخی",
+    "roman": "sxay",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "calf"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D8%AE%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0602",
+    "word": "سرباز",
+    "roman": "sarbā́z",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "a bold spirit, a daredevil; a patriot; a soldier"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D8%B1%D8%A8%D8%A7%D8%B2#Pashto"
+  },
+  {
+    "id": "psd-0603",
+    "word": "سردار",
+    "roman": "sardā́r",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "leader, head, chief, military commander; Sardar, prince"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D8%B1%D8%AF%D8%A7%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-0604",
+    "word": "سرطان",
+    "roman": "saratā́n",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "crawfish, crayfish, crab; cancer, carcinoma; Cancer (the constellation), saratan (fourth month of the solar calendar)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D8%B1%D8%B7%D8%A7%D9%86#Pashto"
+  },
+  {
+    "id": "psd-0605",
+    "word": "سرغ",
+    "roman": "sargh",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "saddle"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D8%B1%D8%BA#Pashto"
+  },
+  {
+    "id": "psd-0606",
+    "word": "سرغاړی",
+    "roman": "sarghā́ṛay",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "rebel, insurgent, mutineer, rioter"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D8%B1%D8%BA%D8%A7%DA%93%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0607",
+    "word": "سره",
+    "roman": "sara",
+    "pos": "postp",
+    "posFa": "حرف اضافهٔ پسین",
+    "gender": "",
+    "meaning": {
+      "en": "with"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D8%B1%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0608",
+    "word": "سرود",
+    "roman": "saród",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "song, melody"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D8%B1%D9%88%D8%AF#Pashto"
+  },
+  {
+    "id": "psd-0609",
+    "word": "سروه",
+    "roman": "sárwa",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "cypress"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D8%B1%D9%88%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0610",
+    "word": "سرينده",
+    "roman": "srindá",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "a musical instrument of the viol family, violin, fiddle; lyre"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D8%B1%D9%8A%D9%86%D8%AF%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0611",
+    "word": "سرک",
+    "roman": "sarák",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "road; street"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D8%B1%DA%A9#Pashto"
+  },
+  {
+    "id": "psd-0612",
+    "word": "سرکار",
+    "roman": "sarkar",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "government; estate, holdings; a district made up of several tribes; chief, leader"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D8%B1%DA%A9%D8%A7%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-0613",
+    "word": "سرېښ",
+    "roman": "srex̌",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "conterminal, neighbouring; having the same boundaries; bordering on"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D8%B1%DB%90%DA%9A#Pashto"
+  },
+  {
+    "id": "psd-0614",
+    "word": "سرېښ",
+    "roman": "sarex̌",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "glue"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D8%B1%DB%90%DA%9A#Pashto"
+  },
+  {
+    "id": "psd-0615",
+    "word": "سسپار",
+    "roman": "saspā́r",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "plowshare"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D8%B3%D9%BE%D8%A7%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-0616",
+    "word": "سل",
+    "roman": "sël",
+    "pos": "num",
+    "posFa": "عدد",
+    "gender": "",
+    "meaning": {
+      "en": "hundred"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0617",
+    "word": "سلهټ",
+    "roman": "silhaṭ",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "",
+    "meaning": {
+      "en": "Sylhet (a city, a divisional capital in Sylhet Division, Bangladesh); Sylhet District (a district of Bangladesh); Sylhet Division (a division of Bangladesh)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D9%84%D9%87%D9%BC#Pashto"
+  },
+  {
+    "id": "psd-0618",
+    "word": "سلواغه",
+    "roman": "salwāǧa",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "bucket; pail; The 11th month of the Pashto Solar Hijri calendar, equivalent to بهمن: Bahman in Iran, and دلو in Afghanistan"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D9%84%D9%88%D8%A7%D8%BA%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0619",
+    "word": "سم",
+    "roman": "sëm",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "masculine",
+    "meaning": {
+      "en": "right, proper, correct"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D9%85#Pashto"
+  },
+  {
+    "id": "psd-0620",
+    "word": "سمندر",
+    "roman": "səməndər",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "ocean"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D9%85%D9%86%D8%AF%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-0621",
+    "word": "سنډا",
+    "roman": "sanḍâ",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "buffalo"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D9%86%DA%89%D8%A7#Pashto"
+  },
+  {
+    "id": "psd-0622",
+    "word": "سهم",
+    "roman": "sahm",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "share"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D9%87%D9%85#Pashto"
+  },
+  {
+    "id": "psd-0623",
+    "word": "سور",
+    "roman": "sur",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "masculine",
+    "meaning": {
+      "en": "red"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D9%88%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-0624",
+    "word": "سورلنډی",
+    "roman": "surlanḍáy",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "jackal"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D9%88%D8%B1%D9%84%D9%86%DA%89%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0625",
+    "word": "سورنا",
+    "roman": "surná",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "musical instrument in the woodwind family, similar to a clarinet, shawm or oboe"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B3%D9%88%D8%B1%D9%86%D8%A7#Pashto"
+  }
+]

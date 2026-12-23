@@ -1,0 +1,402 @@
+[
+  {
+    "id": "psd-1426",
+    "word": "ښوونځی",
+    "roman": "x̌owanźáy",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "school"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%9A%D9%88%D9%88%D9%86%DA%81%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-1427",
+    "word": "ښوونکی",
+    "roman": "x̌owúnkay",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "teacher"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%9A%D9%88%D9%88%D9%86%DA%A9%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-1428",
+    "word": "ښځنوکی",
+    "roman": "x̌ëźanúkay",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "effeminate, feminine, womanly"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%9A%DA%81%D9%86%D9%88%DA%A9%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-1429",
+    "word": "ښځه",
+    "roman": "x̌əźa",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "woman"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%9A%DA%81%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1430",
+    "word": "ښځينه",
+    "roman": "x̌ëźiná",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "feminine, womanly, woman's, women's"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%9A%DA%81%D9%8A%D9%86%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1431",
+    "word": "ښځينه يې",
+    "roman": "x̌ëźina ye",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "The name of the letter ۍ."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%9A%DA%81%D9%8A%D9%86%D9%87%20%D9%8A%DB%90#Pashto"
+  },
+  {
+    "id": "psd-1432",
+    "word": "ښکار",
+    "roman": "x̌kār",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "hunt, hunting; prey"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%9A%DA%A9%D8%A7%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-1433",
+    "word": "ښکاره",
+    "roman": "x̌kâra",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "evident, clear, public"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%9A%DA%A9%D8%A7%D8%B1%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1434",
+    "word": "ښکر",
+    "roman": "x̌kar",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "horn"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%9A%DA%A9%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-1435",
+    "word": "ښکلی",
+    "roman": "x̌kúlay",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "masculine",
+    "meaning": {
+      "en": "beautiful; pretty"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%9A%DA%A9%D9%84%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-1436",
+    "word": "ښکنځل",
+    "roman": "x̌kënźël",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to abuse"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%9A%DA%A9%D9%86%DA%81%D9%84#Pashto"
+  },
+  {
+    "id": "psd-1437",
+    "word": "ک",
+    "roman": "kâf",
+    "pos": "character",
+    "posFa": "حرف",
+    "gender": "",
+    "meaning": {
+      "en": "The thirty-second letter of the Pashto alphabet, written in the Arabic script; preceded by ق and followed by ګ."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9#Pashto"
+  },
+  {
+    "id": "psd-1438",
+    "word": "کابل",
+    "roman": "",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "",
+    "meaning": {
+      "en": "Kabul (the capital city of Afghanistan)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%D8%A7%D8%A8%D9%84#Pashto"
+  },
+  {
+    "id": "psd-1439",
+    "word": "کارغه",
+    "roman": "kārǧə́",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "crow, raven"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%D8%A7%D8%B1%D8%BA%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1440",
+    "word": "کال",
+    "roman": "kāl",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "year"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%D8%A7%D9%84#Pashto"
+  },
+  {
+    "id": "psd-1441",
+    "word": "کالنی",
+    "roman": "kâlanay",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "masculine",
+    "meaning": {
+      "en": "annual"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%D8%A7%D9%84%D9%86%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-1442",
+    "word": "کالي",
+    "roman": "kāli",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "attire, cloth; jewellery"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%D8%A7%D9%84%D9%8A#Pashto"
+  },
+  {
+    "id": "psd-1443",
+    "word": "کاپيوره",
+    "roman": "kâpiwara",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "capybara"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%D8%A7%D9%BE%D9%8A%D9%88%D8%B1%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1444",
+    "word": "کاپیسا",
+    "roman": "kāpisā",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "",
+    "meaning": {
+      "en": "Kapisa (a province of Afghanistan)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%D8%A7%D9%BE%DB%8C%D8%B3%D8%A7#Pashto"
+  },
+  {
+    "id": "psd-1445",
+    "word": "کاکا",
+    "roman": "kākā",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "paternal uncle"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%D8%A7%DA%A9%D8%A7#Pashto"
+  },
+  {
+    "id": "psd-1446",
+    "word": "کاګل",
+    "roman": "kâgël",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "a mixture of mud/clay and straw applied to walls"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%D8%A7%DA%AB%D9%84#Pashto"
+  },
+  {
+    "id": "psd-1447",
+    "word": "کاڼی",
+    "roman": "kaṇay",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "hard"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%D8%A7%DA%BC%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-1448",
+    "word": "کاڼی",
+    "roman": "kaṇay",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "stone"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%D8%A7%DA%BC%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-1449",
+    "word": "کب",
+    "roman": "kab",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "fish"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%D8%A8#Pashto"
+  },
+  {
+    "id": "psd-1450",
+    "word": "کتاب",
+    "roman": "kitâb",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "book"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%D8%AA%D8%A7%D8%A8#Pashto"
+  }
+]

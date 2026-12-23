@@ -1,0 +1,402 @@
+[
+  {
+    "id": "psd-0701",
+    "word": "شېر",
+    "roman": "šer",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "masculine",
+    "meaning": {
+      "en": "a male given name, Sher, from Persian"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B4%DB%90%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-0702",
+    "word": "ص",
+    "roman": "swâd",
+    "pos": "character",
+    "posFa": "حرف",
+    "gender": "",
+    "meaning": {
+      "en": "The twenty-fourth letter of the Pashto alphabet, written in the Arabic script; preceded by ښ and followed by ض."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B5#Pashto"
+  },
+  {
+    "id": "psd-0703",
+    "word": "صحن",
+    "roman": "",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "courtyard"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B5%D8%AD%D9%86#Pashto"
+  },
+  {
+    "id": "psd-0704",
+    "word": "صدمه",
+    "roman": "sadamá",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "harm, hurt, injury; damage"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B5%D8%AF%D9%85%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0705",
+    "word": "صفحه",
+    "roman": "safha",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "page"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B5%D9%81%D8%AD%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0706",
+    "word": "صورت",
+    "roman": "surát",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "form; shape"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B5%D9%88%D8%B1%D8%AA#Pashto"
+  },
+  {
+    "id": "psd-0707",
+    "word": "ض",
+    "roman": "dwâd",
+    "pos": "character",
+    "posFa": "حرف",
+    "gender": "",
+    "meaning": {
+      "en": "The twenty-fifth letter of the Pashto alphabet, written in the Arabic script; preceded by ص and followed by ط."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B6#Pashto"
+  },
+  {
+    "id": "psd-0708",
+    "word": "ط",
+    "roman": "twe",
+    "pos": "character",
+    "posFa": "حرف",
+    "gender": "",
+    "meaning": {
+      "en": "The twenty-sixth letter of the Pashto alphabet, written in the Arabic script; preceded by ض and followed by ظ."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B7#Pashto"
+  },
+  {
+    "id": "psd-0709",
+    "word": "طالب",
+    "roman": "tālib",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "student; seeker; Taliban"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B7%D8%A7%D9%84%D8%A8#Pashto"
+  },
+  {
+    "id": "psd-0710",
+    "word": "طالبان",
+    "roman": "tālibān",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "masculine",
+    "meaning": {
+      "en": "Taliban (a Deobandi Islamist and largely Pashtun religious political movement founded in Afghanistan in 1994 by mullah Mohammad Omar, which has governed the country from 1996 to 2001 and since 2021)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B7%D8%A7%D9%84%D8%A8%D8%A7%D9%86#Pashto"
+  },
+  {
+    "id": "psd-0711",
+    "word": "ظ",
+    "roman": "zwe",
+    "pos": "character",
+    "posFa": "حرف",
+    "gender": "",
+    "meaning": {
+      "en": "The twenty-seventh letter of the Pashto alphabet, written in the Arabic script; preceded by ط and followed by ع."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B8#Pashto"
+  },
+  {
+    "id": "psd-0712",
+    "word": "ع",
+    "roman": "",
+    "pos": "character",
+    "posFa": "حرف",
+    "gender": "",
+    "meaning": {
+      "en": "The twenty-eighth letter of the Pashto alphabet, written in the Arabic script; preceded by ظ and followed by غ."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B9#Pashto"
+  },
+  {
+    "id": "psd-0713",
+    "word": "عاشق",
+    "roman": "āšíq",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "lover, amorist"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B9%D8%A7%D8%B4%D9%82#Pashto"
+  },
+  {
+    "id": "psd-0714",
+    "word": "عثمان",
+    "roman": "usmān",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "",
+    "meaning": {
+      "en": "Uthman (Uthman bin Affan, third Islamic caliph and a companion of Muhammad); a male given name, Osman and Usman, from Arabic, equivalent to English Uthman"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B9%D8%AB%D9%85%D8%A7%D9%86#Pashto"
+  },
+  {
+    "id": "psd-0715",
+    "word": "عداوت",
+    "roman": "adāvát",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "hostility, enmity"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B9%D8%AF%D8%A7%D9%88%D8%AA#Pashto"
+  },
+  {
+    "id": "psd-0716",
+    "word": "عراق",
+    "roman": "'irāq",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "",
+    "meaning": {
+      "en": "Iraq (a country in West Asia in the Middle East)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B9%D8%B1%D8%A7%D9%82#Pashto"
+  },
+  {
+    "id": "psd-0717",
+    "word": "عشق آباد",
+    "roman": "",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "Ashgabat (the capital city of Turkmenistan)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B9%D8%B4%D9%82%20%D8%A2%D8%A8%D8%A7%D8%AF#Pashto"
+  },
+  {
+    "id": "psd-0718",
+    "word": "عمر",
+    "roman": "",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "age"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B9%D9%85%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-0719",
+    "word": "غ",
+    "roman": "ǧayn",
+    "pos": "character",
+    "posFa": "حرف",
+    "gender": "",
+    "meaning": {
+      "en": "The twenty-ninth letter of the Pashto alphabet, written in the Arabic script; preceded by ع and followed by ف."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%BA#Pashto"
+  },
+  {
+    "id": "psd-0720",
+    "word": "غالۍ",
+    "roman": "ǧâlëy",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "rug; carpet"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%BA%D8%A7%D9%84%DB%8D#Pashto"
+  },
+  {
+    "id": "psd-0721",
+    "word": "غاښ",
+    "roman": "ǧāx̌",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "tooth"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%BA%D8%A7%DA%9A#Pashto"
+  },
+  {
+    "id": "psd-0722",
+    "word": "غبرګاوی",
+    "roman": "ğbargāwai",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "feedback"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%BA%D8%A8%D8%B1%DA%AB%D8%A7%D9%88%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0723",
+    "word": "غر",
+    "roman": "ǧar",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "mountain"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%BA%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-0724",
+    "word": "غريز",
+    "roman": "ǧariz",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "masculine",
+    "meaning": {
+      "en": "mountainous"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%BA%D8%B1%D9%8A%D8%B2#Pashto"
+  },
+  {
+    "id": "psd-0725",
+    "word": "غرڅنی",
+    "roman": "ğarśënay",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "masculine",
+    "meaning": {
+      "en": "relating to the mountains"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%BA%D8%B1%DA%85%D9%86%DB%8C#Pashto"
+  }
+]

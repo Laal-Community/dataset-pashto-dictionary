@@ -1,0 +1,402 @@
+[
+  {
+    "id": "psd-0126",
+    "word": "او",
+    "roman": "aw",
+    "pos": "conj",
+    "posFa": "حرف ربط",
+    "gender": "",
+    "meaning": {
+      "en": "and"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%88#Pashto"
+  },
+  {
+    "id": "psd-0127",
+    "word": "اوبازي",
+    "roman": "awbā́zi",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "swimming"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%88%D8%A8%D8%A7%D8%B2%D9%8A#Pashto"
+  },
+  {
+    "id": "psd-0128",
+    "word": "اوبال",
+    "roman": "awbál",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "delinquency, sin, fault"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%88%D8%A8%D8%A7%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0129",
+    "word": "اوبدل",
+    "roman": "",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to weave"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%88%D8%A8%D8%AF%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0130",
+    "word": "اوبسپی",
+    "roman": "ubəspáy",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "otter"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%88%D8%A8%D8%B3%D9%BE%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0131",
+    "word": "اوبه",
+    "roman": "óbə",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "water"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%88%D8%A8%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0132",
+    "word": "اوبوس",
+    "roman": "obús",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "howitzer"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%88%D8%A8%D9%88%D8%B3#Pashto"
+  },
+  {
+    "id": "psd-0133",
+    "word": "اوبچي",
+    "roman": "občí",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "warrior"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%88%D8%A8%DA%86%D9%8A#Pashto"
+  },
+  {
+    "id": "psd-0134",
+    "word": "اود",
+    "roman": "awd",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "reservoir, pond"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%88%D8%AF#Pashto"
+  },
+  {
+    "id": "psd-0135",
+    "word": "اودال",
+    "roman": "awdál",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "saint, religious anchorite or hermit"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%88%D8%AF%D8%A7%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0136",
+    "word": "اودس",
+    "roman": "awdas",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "ablution"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%88%D8%AF%D8%B3#Pashto"
+  },
+  {
+    "id": "psd-0137",
+    "word": "اودس خانه",
+    "roman": "awdas xāna",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "ablution room, bathroom"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%88%D8%AF%D8%B3%20%D8%AE%D8%A7%D9%86%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0138",
+    "word": "اوده",
+    "roman": "udə",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "asleep"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%88%D8%AF%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0139",
+    "word": "اور",
+    "roman": "or",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "fire"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%88%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-0140",
+    "word": "اورلوبه",
+    "roman": "orlóba",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "firework"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%88%D8%B1%D9%84%D9%88%D8%A8%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0141",
+    "word": "اورنګزېب",
+    "roman": "awrangzeb",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "masculine",
+    "meaning": {
+      "en": "a male given name, Aurangzeb, from Persian, of historical usage"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%88%D8%B1%D9%86%DA%AB%D8%B2%DB%90%D8%A8#Pashto"
+  },
+  {
+    "id": "psd-0142",
+    "word": "اورول",
+    "roman": "awrawə́l",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to hear"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%88%D8%B1%D9%88%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0143",
+    "word": "اوريګامي",
+    "roman": "origā́mi",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "origami"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%88%D8%B1%D9%8A%DA%AB%D8%A7%D9%85%D9%8A#Pashto"
+  },
+  {
+    "id": "psd-0144",
+    "word": "اورښت",
+    "roman": "orəx̌t",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "rain, rainfall, precipitation"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%88%D8%B1%DA%9A%D8%AA#Pashto"
+  },
+  {
+    "id": "psd-0145",
+    "word": "اورګاډی",
+    "roman": "orgā́ḍay",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "train"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%88%D8%B1%DA%AB%D8%A7%DA%89%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0146",
+    "word": "اورېدل",
+    "roman": "",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "of اورول."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%88%D8%B1%DB%90%D8%AF%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0147",
+    "word": "اورېدونکی",
+    "roman": "awredúnkay",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "masculine",
+    "meaning": {
+      "en": "listener"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%88%D8%B1%DB%90%D8%AF%D9%88%D9%86%DA%A9%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0148",
+    "word": "اوز",
+    "roman": "uz",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "goat"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%88%D8%B2#Pashto"
+  },
+  {
+    "id": "psd-0149",
+    "word": "اوسېدل",
+    "roman": "osedə́l",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to live; to reside; to remain"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%88%D8%B3%DB%90%D8%AF%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0150",
+    "word": "اوسېدونکی",
+    "roman": "osedúnkay",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "resident"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%88%D8%B3%DB%90%D8%AF%D9%88%D9%86%DA%A9%DB%8C#Pashto"
+  }
+]

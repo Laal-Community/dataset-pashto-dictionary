@@ -1,0 +1,402 @@
+[
+  {
+    "id": "psd-0851",
+    "word": "لوڅ",
+    "roman": "luś",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "naked, nude"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%D9%88%DA%85#Pashto"
+  },
+  {
+    "id": "psd-0852",
+    "word": "لوڅ تيا",
+    "roman": "luśtyâ",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "nakedness, nudity"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%D9%88%DA%85%20%D8%AA%D9%8A%D8%A7#Pashto"
+  },
+  {
+    "id": "psd-0853",
+    "word": "لوڅ لغړ",
+    "roman": "lúślağaṛ",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "completely nude, stark naked"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%D9%88%DA%85%20%D9%84%D8%BA%DA%93#Pashto"
+  },
+  {
+    "id": "psd-0854",
+    "word": "لوڅ لپړ",
+    "roman": "lúślapaṛ",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "completely nude, stark naked"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%D9%88%DA%85%20%D9%84%D9%BE%DA%93#Pashto"
+  },
+  {
+    "id": "psd-0855",
+    "word": "لوڅ پوڅ",
+    "roman": "luśpúś",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "completely nude, stark naked"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%D9%88%DA%85%20%D9%BE%D9%88%DA%85#Pashto"
+  },
+  {
+    "id": "psd-0856",
+    "word": "لوړ",
+    "roman": "lwaṛ",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "high"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%D9%88%DA%93#Pashto"
+  },
+  {
+    "id": "psd-0857",
+    "word": "لوړل",
+    "roman": "",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to vow; to take an oath"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%D9%88%DA%93%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0858",
+    "word": "لوښي",
+    "roman": "loẍi",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "appointment plural of لوښی"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%D9%88%DA%9A%D9%8A#Pashto"
+  },
+  {
+    "id": "psd-0859",
+    "word": "لوی",
+    "roman": "loy",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "masculine",
+    "meaning": {
+      "en": "great"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%D9%88%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0860",
+    "word": "لوی",
+    "roman": "loy",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "elder"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%D9%88%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0861",
+    "word": "لوېديځ",
+    "roman": "loediź",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "west"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%D9%88%DB%90%D8%AF%D9%8A%DA%81#Pashto"
+  },
+  {
+    "id": "psd-0862",
+    "word": "ليدل",
+    "roman": "lidə́l",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to see"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%D9%8A%D8%AF%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0863",
+    "word": "ليکوال",
+    "roman": "likwấl",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "writer"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%D9%8A%DA%A9%D9%88%D8%A7%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0864",
+    "word": "لپاره",
+    "roman": "lapâra",
+    "pos": "postp",
+    "posFa": "حرف اضافهٔ پسین",
+    "gender": "",
+    "meaning": {
+      "en": "for"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%D9%BE%D8%A7%D8%B1%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0865",
+    "word": "لپه",
+    "roman": "lapa",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "handful; the quantity that could be contained in the cup of both hands"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%D9%BE%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0866",
+    "word": "لړم",
+    "roman": "laṛám",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "scorpion"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%DA%93%D9%85#Pashto"
+  },
+  {
+    "id": "psd-0867",
+    "word": "لړه",
+    "roman": "lə́ṛa",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "mist, fog"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%DA%93%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0868",
+    "word": "لږ",
+    "roman": "lëǵ",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "masculine",
+    "meaning": {
+      "en": "little; few"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%DA%96#Pashto"
+  },
+  {
+    "id": "psd-0869",
+    "word": "لښکر",
+    "roman": "lax̌kár",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "army, troops; detachment of warriors (of a tribe); a flock (of locusts), a horde; a bank (of clouds)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%DA%9A%DA%A9%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-0870",
+    "word": "لښکرگاه",
+    "roman": "lax̌kargāh",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "",
+    "meaning": {
+      "en": "Lashkargah (a city in Helmand, Afghanistan)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%DA%9A%DA%A9%D8%B1%DA%AF%D8%A7%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0871",
+    "word": "لېشه کول",
+    "roman": "leša këwël",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to seduce"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%DB%90%D8%B4%D9%87%20%DA%A9%D9%88%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0872",
+    "word": "لېور",
+    "roman": "lewár",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "brother-in-law (husband's brother)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%DB%90%D9%88%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-0873",
+    "word": "لېونی",
+    "roman": "lewanáy",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "masculine",
+    "meaning": {
+      "en": "crazy, insane"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%DB%90%D9%88%D9%86%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0874",
+    "word": "لېونی",
+    "roman": "lewanáy",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "crazy person, nutter, nutjob, basketcase"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%DB%90%D9%88%D9%86%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0875",
+    "word": "لېونۍ",
+    "roman": "lewënai",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "masculine",
+    "meaning": {
+      "en": "crazy, insane"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%DB%90%D9%88%D9%86%DB%8D#Pashto"
+  }
+]

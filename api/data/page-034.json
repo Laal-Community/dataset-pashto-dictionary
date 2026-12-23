@@ -1,0 +1,402 @@
+[
+  {
+    "id": "psd-0826",
+    "word": "لشه",
+    "roman": "laša",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "a fish bone; splinter; sting of a wasp, scorpion etc; spike or beard of wheat or barley"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%D8%B4%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0827",
+    "word": "لغړ",
+    "roman": "laǧaṛ",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "naked; bare"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%D8%BA%DA%93#Pashto"
+  },
+  {
+    "id": "psd-0828",
+    "word": "لم",
+    "roman": "lëm",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "tail"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%D9%85#Pashto"
+  },
+  {
+    "id": "psd-0829",
+    "word": "لمانځل",
+    "roman": "lmânźël",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to celebrate"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%D9%85%D8%A7%D9%86%DA%81%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0830",
+    "word": "لمبړ",
+    "roman": "lumbáṛ",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "fox, fox-dog"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%D9%85%D8%A8%DA%93#Pashto"
+  },
+  {
+    "id": "psd-0831",
+    "word": "لمر",
+    "roman": "lmar",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "sun"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%D9%85%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-0832",
+    "word": "لمر تندره",
+    "roman": "lmër tëndra",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "solar eclipse"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%D9%85%D8%B1%20%D8%AA%D9%86%D8%AF%D8%B1%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0833",
+    "word": "لمريز",
+    "roman": "lmaríz",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "solar"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%D9%85%D8%B1%D9%8A%D8%B2#Pashto"
+  },
+  {
+    "id": "psd-0834",
+    "word": "لمريز غونډال",
+    "roman": "lmariz ğonḍâl",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "solar system"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%D9%85%D8%B1%D9%8A%D8%B2%20%D8%BA%D9%88%D9%86%DA%89%D8%A7%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0835",
+    "word": "لمسول",
+    "roman": "ləmsəwəl",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to instigate"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%D9%85%D8%B3%D9%88%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0836",
+    "word": "لمسی",
+    "roman": "lmasay",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "grandson"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%D9%85%D8%B3%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0837",
+    "word": "لمن",
+    "roman": "lamën",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "hem; skirt"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%D9%85%D9%86#Pashto"
+  },
+  {
+    "id": "psd-0838",
+    "word": "لمونځ",
+    "roman": "lmunź",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "prayer"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%D9%85%D9%88%D9%86%DA%81#Pashto"
+  },
+  {
+    "id": "psd-0839",
+    "word": "لوبه",
+    "roman": "loba",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "game"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%D9%88%D8%A8%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0840",
+    "word": "لوبه کول",
+    "roman": "loba këwël",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to play a particular game"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%D9%88%D8%A8%D9%87%20%DA%A9%D9%88%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0841",
+    "word": "لوبول",
+    "roman": "lobawël",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to play with something"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%D9%88%D8%A8%D9%88%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0842",
+    "word": "لوبې کول",
+    "roman": "lobe kawël",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to play, act in a game for recreation"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%D9%88%D8%A8%DB%90%20%DA%A9%D9%88%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0843",
+    "word": "لوبېدل",
+    "roman": "lobedël",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "of لوبول."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%D9%88%D8%A8%DB%90%D8%AF%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0844",
+    "word": "لور",
+    "roman": "lur",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "daughter"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%D9%88%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-0845",
+    "word": "لوست",
+    "roman": "lwëst",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "Lesson; Reading"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%D9%88%D8%B3%D8%AA#Pashto"
+  },
+  {
+    "id": "psd-0846",
+    "word": "لوستل",
+    "roman": "lwëstël",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to read"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%D9%88%D8%B3%D8%AA%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0847",
+    "word": "لوشل",
+    "roman": "lwašal",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to milk; to extort"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%D9%88%D8%B4%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0848",
+    "word": "لوغل",
+    "roman": "lwaǧal",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to milk"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%D9%88%D8%BA%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0849",
+    "word": "لومړی",
+    "roman": "lumṛay",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "first"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%D9%88%D9%85%DA%93%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0850",
+    "word": "لوند",
+    "roman": "lund",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "masculine",
+    "meaning": {
+      "en": "wet"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%84%D9%88%D9%86%D8%AF#Pashto"
+  }
+]

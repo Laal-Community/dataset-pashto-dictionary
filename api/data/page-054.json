@@ -1,0 +1,402 @@
+[
+  {
+    "id": "psd-1326",
+    "word": "څرګندول",
+    "roman": "śargandawë́l",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to show; to make visible; to reveal"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%85%D8%B1%DA%AB%D9%86%D8%AF%D9%88%D9%84#Pashto"
+  },
+  {
+    "id": "psd-1327",
+    "word": "څلور",
+    "roman": "śalor",
+    "pos": "num",
+    "posFa": "عدد",
+    "gender": "",
+    "meaning": {
+      "en": "four"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%85%D9%84%D9%88%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-1328",
+    "word": "څلوېښت",
+    "roman": "śalwex̌t",
+    "pos": "num",
+    "posFa": "عدد",
+    "gender": "",
+    "meaning": {
+      "en": "forty"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%85%D9%84%D9%88%DB%90%DA%9A%D8%AA#Pashto"
+  },
+  {
+    "id": "psd-1329",
+    "word": "څنډه",
+    "roman": "śënḍa",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "side"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%85%D9%86%DA%89%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1330",
+    "word": "څنګ",
+    "roman": "śang",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "side"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%85%D9%86%DA%AB#Pashto"
+  },
+  {
+    "id": "psd-1331",
+    "word": "څنګل",
+    "roman": "śëngël",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "elbow"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%85%D9%86%DA%AB%D9%84#Pashto"
+  },
+  {
+    "id": "psd-1332",
+    "word": "څنګه",
+    "roman": "śənga",
+    "pos": "adv",
+    "posFa": "قید",
+    "gender": "",
+    "meaning": {
+      "en": "how, as; how about, what about"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%85%D9%86%DA%AB%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1333",
+    "word": "څنګه",
+    "roman": "śənga",
+    "pos": "pron",
+    "posFa": "ضمیر",
+    "gender": "",
+    "meaning": {
+      "en": "what, what kind of (interrogative); how; what for, why"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%85%D9%86%DA%AB%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1334",
+    "word": "څه",
+    "roman": "śə",
+    "pos": "pron",
+    "posFa": "ضمیر",
+    "gender": "",
+    "meaning": {
+      "en": "what (interrogative); what, how (interrogative pronoun); something, anything (indefinite)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%85%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1335",
+    "word": "څوارلس",
+    "roman": "śwârlas",
+    "pos": "num",
+    "posFa": "عدد",
+    "gender": "",
+    "meaning": {
+      "en": "fourteen"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%85%D9%88%D8%A7%D8%B1%D9%84%D8%B3#Pashto"
+  },
+  {
+    "id": "psd-1336",
+    "word": "څومره",
+    "roman": "śumra",
+    "pos": "adv",
+    "posFa": "قید",
+    "gender": "",
+    "meaning": {
+      "en": "how many, how much"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%85%D9%88%D9%85%D8%B1%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1337",
+    "word": "څونوټ",
+    "roman": "śonoṭ",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "cenote"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%85%D9%88%D9%86%D9%88%D9%BC#Pashto"
+  },
+  {
+    "id": "psd-1338",
+    "word": "څوک",
+    "roman": "śok",
+    "pos": "pron",
+    "posFa": "ضمیر",
+    "gender": "",
+    "meaning": {
+      "en": "who"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%85%D9%88%DA%A9#Pashto"
+  },
+  {
+    "id": "psd-1339",
+    "word": "څوکه",
+    "roman": "śúka",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "peak; top"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%85%D9%88%DA%A9%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1340",
+    "word": "څټک",
+    "roman": "śaṭak",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "hammer; sledgehammer"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%85%D9%BC%DA%A9#Pashto"
+  },
+  {
+    "id": "psd-1341",
+    "word": "څپره",
+    "roman": "śapə́ra",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "hut, shed; prop, support"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%85%D9%BE%D8%B1%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1342",
+    "word": "څپلۍ",
+    "roman": "śaplə́y",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "sandals woven from grasses, leather, etc."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%85%D9%BE%D9%84%DB%8D#Pashto"
+  },
+  {
+    "id": "psd-1343",
+    "word": "څپېړه",
+    "roman": "śapeṛa",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "slap; slap in the face"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%85%D9%BE%DB%90%DA%93%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1344",
+    "word": "څښاک",
+    "roman": "śx̌âk",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "drink, beverage"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%85%DA%9A%D8%A7%DA%A9#Pashto"
+  },
+  {
+    "id": "psd-1345",
+    "word": "څکل",
+    "roman": "śkël",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to drink"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%85%DA%A9%D9%84#Pashto"
+  },
+  {
+    "id": "psd-1346",
+    "word": "څکه",
+    "roman": "śëka",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "a taste"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%85%DA%A9%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1347",
+    "word": "څېره",
+    "roman": "śerá",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "face; picture"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%85%DB%90%D8%B1%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1348",
+    "word": "څېړل",
+    "roman": "",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to study, to research"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%85%DB%90%DA%93%D9%84#Pashto"
+  },
+  {
+    "id": "psd-1349",
+    "word": "څېړنه",
+    "roman": "śeṛana",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "research"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%85%DB%90%DA%93%D9%86%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1350",
+    "word": "چ",
+    "roman": "če",
+    "pos": "character",
+    "posFa": "حرف",
+    "gender": "",
+    "meaning": {
+      "en": "The ninth letter of the Pashto alphabet, written in the Arabic script; preceded by ځ and followed by څ."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%86#Pashto"
+  }
+]

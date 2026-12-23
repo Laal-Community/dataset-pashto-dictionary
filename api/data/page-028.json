@@ -1,0 +1,402 @@
+[
+  {
+    "id": "psd-0676",
+    "word": "شرکت",
+    "roman": "širkát",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "company, society; partnership, fellowship, participation"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B4%D8%B1%DA%A9%D8%AA#Pashto"
+  },
+  {
+    "id": "psd-0677",
+    "word": "شغال",
+    "roman": "šaǧâl",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "jackal"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B4%D8%BA%D8%A7%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0678",
+    "word": "شفتالو",
+    "roman": "šaftālu",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "peach (fruit)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B4%D9%81%D8%AA%D8%A7%D9%84%D9%88#Pashto"
+  },
+  {
+    "id": "psd-0679",
+    "word": "شل",
+    "roman": "šël",
+    "pos": "num",
+    "posFa": "عدد",
+    "gender": "",
+    "meaning": {
+      "en": "twenty"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B4%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0680",
+    "word": "شلتالو",
+    "roman": "šaltâlu",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "peach fruit"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B4%D9%84%D8%AA%D8%A7%D9%84%D9%88#Pashto"
+  },
+  {
+    "id": "psd-0681",
+    "word": "شمال",
+    "roman": "šimāl",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "north"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B4%D9%85%D8%A7%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0682",
+    "word": "شمېر",
+    "roman": "šmer",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "count, number, arithmetic"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B4%D9%85%DB%90%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-0683",
+    "word": "شمېرپوهنه",
+    "roman": "šmerpohëna",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "mathematics, maths"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B4%D9%85%DB%90%D8%B1%D9%BE%D9%88%D9%87%D9%86%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0684",
+    "word": "شهلا",
+    "roman": "šahlā",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "hazel-eyed"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B4%D9%87%D9%84%D8%A7#Pashto"
+  },
+  {
+    "id": "psd-0685",
+    "word": "شوتالو",
+    "roman": "šawtâlu",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "peach fruit"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B4%D9%88%D8%AA%D8%A7%D9%84%D9%88#Pashto"
+  },
+  {
+    "id": "psd-0686",
+    "word": "شورا",
+    "roman": "shurā́",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "shura, council"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B4%D9%88%D8%B1%D8%A7#Pashto"
+  },
+  {
+    "id": "psd-0687",
+    "word": "شول",
+    "roman": "šwël",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to be; to become; to get"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B4%D9%88%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0688",
+    "word": "شوملې",
+    "roman": "šumle",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "buttermilk; a yogurt drink, lassi; yogurt mixed with water"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B4%D9%88%D9%85%D9%84%DB%90#Pashto"
+  },
+  {
+    "id": "psd-0689",
+    "word": "شومېر",
+    "roman": "šumer",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "masculine",
+    "meaning": {
+      "en": "Sumer"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B4%D9%88%D9%85%DB%90%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-0690",
+    "word": "شونی",
+    "roman": "šonay",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "masculine",
+    "meaning": {
+      "en": "possible"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B4%D9%88%D9%86%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0691",
+    "word": "شيدې",
+    "roman": "shide",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "milk"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B4%D9%8A%D8%AF%DB%90#Pashto"
+  },
+  {
+    "id": "psd-0692",
+    "word": "شين",
+    "roman": "šin",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "masculine",
+    "meaning": {
+      "en": "green; blue; sky blue"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B4%D9%8A%D9%86#Pashto"
+  },
+  {
+    "id": "psd-0693",
+    "word": "شيګره",
+    "roman": "šigara",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "rain"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B4%D9%8A%DA%AB%D8%B1%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0694",
+    "word": "شپاړس",
+    "roman": "špâṛës",
+    "pos": "num",
+    "posFa": "عدد",
+    "gender": "",
+    "meaning": {
+      "en": "sixteen"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B4%D9%BE%D8%A7%DA%93%D8%B3#Pashto"
+  },
+  {
+    "id": "psd-0695",
+    "word": "شپه",
+    "roman": "špa",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "night"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B4%D9%BE%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0696",
+    "word": "شپږ",
+    "roman": "špaǵ",
+    "pos": "num",
+    "posFa": "عدد",
+    "gender": "",
+    "meaning": {
+      "en": "six"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B4%D9%BE%DA%96#Pashto"
+  },
+  {
+    "id": "psd-0697",
+    "word": "شپېته",
+    "roman": "špetë",
+    "pos": "num",
+    "posFa": "عدد",
+    "gender": "",
+    "meaning": {
+      "en": "sixty"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B4%D9%BE%DB%90%D8%AA%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0698",
+    "word": "شډل",
+    "roman": "šaḍal",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "impolite, rude"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B4%DA%89%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0699",
+    "word": "شکر",
+    "roman": "šukr",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "gratitude, thanks"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B4%DA%A9%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-0700",
+    "word": "شګه",
+    "roman": "šëga",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "sand"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B4%DA%AB%D9%87#Pashto"
+  }
+]

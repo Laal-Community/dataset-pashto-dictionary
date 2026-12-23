@@ -1,0 +1,402 @@
+[
+  {
+    "id": "psd-0101",
+    "word": "املوک",
+    "roman": "amlúk",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "persimmon"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%85%D9%84%D9%88%DA%A9#Pashto"
+  },
+  {
+    "id": "psd-0102",
+    "word": "امېل",
+    "roman": "amél",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "necklace; wreath, garland"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%85%DB%90%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0103",
+    "word": "انا",
+    "roman": "anā́",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "grandmother"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%86%D8%A7#Pashto"
+  },
+  {
+    "id": "psd-0104",
+    "word": "انار",
+    "roman": "anā́r",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "pomegranate"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%86%D8%A7%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-0105",
+    "word": "انتداب",
+    "roman": "intidā́b",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "mandate"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%86%D8%AA%D8%AF%D8%A7%D8%A8#Pashto"
+  },
+  {
+    "id": "psd-0106",
+    "word": "انتفاع",
+    "roman": "",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "utilization, use"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%86%D8%AA%D9%81%D8%A7%D8%B9#Pashto"
+  },
+  {
+    "id": "psd-0107",
+    "word": "انتقام",
+    "roman": "",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "revenge, vengeance"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%85#Pashto"
+  },
+  {
+    "id": "psd-0108",
+    "word": "انجام",
+    "roman": "anjām",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "end, conclusion, outcome; tip, extremity"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%86%D8%AC%D8%A7%D9%85#Pashto"
+  },
+  {
+    "id": "psd-0109",
+    "word": "اند",
+    "roman": "and",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "view, thought"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%86%D8%AF#Pashto"
+  },
+  {
+    "id": "psd-0110",
+    "word": "انسان",
+    "roman": "insān",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "human, man; person"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%86%D8%B3%D8%A7%D9%86#Pashto"
+  },
+  {
+    "id": "psd-0111",
+    "word": "انعام",
+    "roman": "",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "favor, grace; recompense, reward"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%86%D8%B9%D8%A7%D9%85#Pashto"
+  },
+  {
+    "id": "psd-0112",
+    "word": "انفس",
+    "roman": "anfús",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "subject"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%86%D9%81%D8%B3#Pashto"
+  },
+  {
+    "id": "psd-0113",
+    "word": "انځور",
+    "roman": "anźór",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "picture, image; photograph; painting"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%86%DA%81%D9%88%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-0114",
+    "word": "انځورګر",
+    "roman": "anźorgár",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "painter (an artist who paints pictures)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%86%DA%81%D9%88%D8%B1%DA%AB%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-0115",
+    "word": "انډی",
+    "roman": "anḍáy",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "bale, load"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%86%DA%89%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0116",
+    "word": "انډېری",
+    "roman": "anḍeráy",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "mat"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%86%DA%89%DB%90%D8%B1%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0117",
+    "word": "انډېوال",
+    "roman": "anḍiwál",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "companion, friend, comrade; table"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%86%DA%89%DB%90%D9%88%D8%A7%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0118",
+    "word": "انګرېزي",
+    "roman": "angrezi",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "English"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%86%DA%AB%D8%B1%DB%90%D8%B2%D9%8A#Pashto"
+  },
+  {
+    "id": "psd-0119",
+    "word": "انګلستان",
+    "roman": "Inglistā́n",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "feminine",
+    "meaning": {
+      "en": "England (a constituent country of the United Kingdom)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%86%DA%AB%D9%84%D8%B3%D8%AA%D8%A7%D9%86#Pashto"
+  },
+  {
+    "id": "psd-0120",
+    "word": "انګور",
+    "roman": "angúr",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "grape"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%86%DA%AB%D9%88%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-0121",
+    "word": "انګوړی",
+    "roman": "angoṛáy",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "small pomegranate"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%86%DA%AB%D9%88%DA%93%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0122",
+    "word": "انگشت",
+    "roman": "angúšt",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "finger"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%86%DA%AF%D8%B4%D8%AA#Pashto"
+  },
+  {
+    "id": "psd-0123",
+    "word": "انگړ",
+    "roman": "angáṛ",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "fence; yard, court"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%86%DA%AF%DA%93#Pashto"
+  },
+  {
+    "id": "psd-0124",
+    "word": "اهاړ",
+    "roman": "ahâṛ",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "",
+    "meaning": {
+      "en": "Ashadha (fourth month of the Vikrami calendar)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%87%D8%A7%DA%93#Pashto"
+  },
+  {
+    "id": "psd-0125",
+    "word": "اهوړ",
+    "roman": "ahúṛ",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "century, epoch"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%87%D9%88%DA%93#Pashto"
+  }
+]

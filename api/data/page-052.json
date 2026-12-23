@@ -1,0 +1,402 @@
+[
+  {
+    "id": "psd-1276",
+    "word": "پښتون",
+    "roman": "pax̌tun",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "Pashtun (ethnic group)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88%D9%86#Pashto"
+  },
+  {
+    "id": "psd-1277",
+    "word": "پښه",
+    "roman": "px̌a",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "leg; foot"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BE%DA%9A%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1278",
+    "word": "پکان",
+    "roman": "pakân",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "pecan; pecannuts"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BE%DA%A9%D8%A7%D9%86#Pashto"
+  },
+  {
+    "id": "psd-1279",
+    "word": "پګړۍ",
+    "roman": "pagëṛëy",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "turban"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BE%DA%AB%DA%93%DB%8D#Pashto"
+  },
+  {
+    "id": "psd-1280",
+    "word": "پیغور",
+    "roman": "peǧor",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "follower; stem"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BE%DB%8C%D8%BA%D9%88%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-1281",
+    "word": "پیل",
+    "roman": "pil",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "elephant"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BE%DB%8C%D9%84#Pashto"
+  },
+  {
+    "id": "psd-1282",
+    "word": "پې",
+    "roman": "Pe",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "feminine",
+    "meaning": {
+      "en": "Name of the third letter of Pashto alphabet پ"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BE%DB%90#Pashto"
+  },
+  {
+    "id": "psd-1283",
+    "word": "پېرل",
+    "roman": "perël",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to buy"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BE%DB%90%D8%B1%D9%84#Pashto"
+  },
+  {
+    "id": "psd-1284",
+    "word": "پېزه",
+    "roman": "péza",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "ledge, pinnacle, peak"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BE%DB%90%D8%B2%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1285",
+    "word": "پېچ",
+    "roman": "pech",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "bend, twist, turn, crookedness, screw; dysentery"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BE%DB%90%DA%86#Pashto"
+  },
+  {
+    "id": "psd-1286",
+    "word": "پېړۍ",
+    "roman": "peṛɘˈɪ",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "century"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BE%DB%90%DA%93%DB%8D#Pashto"
+  },
+  {
+    "id": "psd-1287",
+    "word": "پېژندل",
+    "roman": "pežandël",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to know; to be aware; to know, to be acquainted with; to recognize; to identify"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BE%DB%90%DA%98%D9%86%D8%AF%D9%84#Pashto"
+  },
+  {
+    "id": "psd-1288",
+    "word": "پېښور",
+    "roman": "pex̌awár",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "masculine",
+    "meaning": {
+      "en": "Peshawar (a city, the capital of Khyber Pakhtunkhwa, Pakistan)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BE%DB%90%DA%9A%D9%88%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-1289",
+    "word": "ځ",
+    "roman": "źim",
+    "pos": "character",
+    "posFa": "حرف",
+    "gender": "",
+    "meaning": {
+      "en": "The eighth letter of the Pashto alphabet, written in the Arabic script; preceded by ج and followed by چ."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%81#Pashto"
+  },
+  {
+    "id": "psd-1290",
+    "word": "ځار",
+    "roman": "źâr",
+    "pos": "intj",
+    "posFa": "صوت",
+    "gender": "",
+    "meaning": {
+      "en": "dear"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%81%D8%A7%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-1291",
+    "word": "ځان",
+    "roman": "źān",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "self; life"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%81%D8%A7%D9%86#Pashto"
+  },
+  {
+    "id": "psd-1292",
+    "word": "ځان",
+    "roman": "źân",
+    "pos": "pron",
+    "posFa": "ضمیر",
+    "gender": "",
+    "meaning": {
+      "en": "oneself"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%81%D8%A7%D9%86#Pashto"
+  },
+  {
+    "id": "psd-1293",
+    "word": "ځای",
+    "roman": "źây",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "place"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%81%D8%A7%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-1294",
+    "word": "ځغستل",
+    "roman": "źǧëstël",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "of ځغلول."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%81%D8%BA%D8%B3%D8%AA%D9%84#Pashto"
+  },
+  {
+    "id": "psd-1295",
+    "word": "ځغلول",
+    "roman": "źǧëlawël",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to run"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%81%D8%BA%D9%84%D9%88%D9%84#Pashto"
+  },
+  {
+    "id": "psd-1296",
+    "word": "ځل",
+    "roman": "źal",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "time (an instance or occurrence); refulgence (a light,ray, brightness); sparkle"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%81%D9%84#Pashto"
+  },
+  {
+    "id": "psd-1297",
+    "word": "ځلمی",
+    "roman": "dzëlmai",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "young"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%81%D9%84%D9%85%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-1298",
+    "word": "ځمکه",
+    "roman": "źməka",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "earth; soil; floor; territory"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%81%D9%85%DA%A9%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1299",
+    "word": "ځمکپوهنه",
+    "roman": "źməkpohəna",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "geography"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%81%D9%85%DA%A9%D9%BE%D9%88%D9%87%D9%86%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1300",
+    "word": "ځنډ",
+    "roman": "źanḍ",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "delay"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%81%D9%86%DA%89#Pashto"
+  }
+]

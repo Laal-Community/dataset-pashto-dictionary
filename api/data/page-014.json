@@ -1,0 +1,402 @@
+[
+  {
+    "id": "psd-0326",
+    "word": "بېلچه",
+    "roman": "bélča",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "shovel"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%DB%90%D9%84%DA%86%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0327",
+    "word": "بېړۍ",
+    "roman": "beṛə́y",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "ship, boat"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%DB%90%DA%93%DB%8D#Pashto"
+  },
+  {
+    "id": "psd-0328",
+    "word": "ت",
+    "roman": "te",
+    "pos": "character",
+    "posFa": "حرف",
+    "gender": "",
+    "meaning": {
+      "en": "The fourth letter of the Pashto alphabet, written in the Arabic script; preceded by پ and followed by ټ."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AA#Pashto"
+  },
+  {
+    "id": "psd-0329",
+    "word": "تاجیکستان",
+    "roman": "tājīkistān",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "",
+    "meaning": {
+      "en": "Tajikistan (a country in Central Asia; capital: Dushanbe)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AA%D8%A7%D8%AC%DB%8C%DA%A9%D8%B3%D8%AA%D8%A7%D9%86#Pashto"
+  },
+  {
+    "id": "psd-0330",
+    "word": "تاسې",
+    "roman": "tāse",
+    "pos": "pron",
+    "posFa": "ضمیر",
+    "gender": "",
+    "meaning": {
+      "en": "you (plural); you (singular, formal)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AA%D8%A7%D8%B3%DB%90#Pashto"
+  },
+  {
+    "id": "psd-0331",
+    "word": "تاشکند",
+    "roman": "tāškand",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "",
+    "meaning": {
+      "en": "Tashkent (the capital city of Uzbekistan)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AA%D8%A7%D8%B4%DA%A9%D9%86%D8%AF#Pashto"
+  },
+  {
+    "id": "psd-0332",
+    "word": "تانوکی",
+    "roman": "tānúkay",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "raccoon dog"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AA%D8%A7%D9%86%D9%88%DA%A9%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0333",
+    "word": "تاو",
+    "roman": "tāw",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "heat"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AA%D8%A7%D9%88#Pashto"
+  },
+  {
+    "id": "psd-0334",
+    "word": "تاوان",
+    "roman": "tāwān",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "harm, injury; loss; compensation, indemnity, reparations"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AA%D8%A7%D9%88%D8%A7%D9%86#Pashto"
+  },
+  {
+    "id": "psd-0335",
+    "word": "تاوول",
+    "roman": "tāwawə́l",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to rotate around a point or axis; to turn to a different direction; to revolve, orbit a central point"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AA%D8%A7%D9%88%D9%88%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0336",
+    "word": "تخت",
+    "roman": "taxt",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "throne"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AA%D8%AE%D8%AA#Pashto"
+  },
+  {
+    "id": "psd-0337",
+    "word": "ترش",
+    "roman": "turš",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "sour; unsatisfied; irritable; gloomy; morose"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AA%D8%B1%D8%B4#Pashto"
+  },
+  {
+    "id": "psd-0338",
+    "word": "ترکاڼ",
+    "roman": "tarkấṇ",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "carpenter"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AA%D8%B1%DA%A9%D8%A7%DA%BC#Pashto"
+  },
+  {
+    "id": "psd-0339",
+    "word": "ترکيه",
+    "roman": "turkya",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "",
+    "meaning": {
+      "en": "Turkey (a country located in Eastern Thrace in Southeastern Europe and Anatolia in West Asia)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AA%D8%B1%DA%A9%D9%8A%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0340",
+    "word": "تغافل",
+    "roman": "taǧāfúl",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "negligence"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AA%D8%BA%D8%A7%D9%81%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0341",
+    "word": "تل",
+    "roman": "tal",
+    "pos": "adv",
+    "posFa": "قید",
+    "gender": "",
+    "meaning": {
+      "en": "always; every time; ever"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AA%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0342",
+    "word": "تلفظ",
+    "roman": "talaffoz",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "pronunciation"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AA%D9%84%D9%81%D8%B8#Pashto"
+  },
+  {
+    "id": "psd-0343",
+    "word": "تلل",
+    "roman": "tləl",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to go"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AA%D9%84%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0344",
+    "word": "تلوسه",
+    "roman": "talwasa",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "longing, yearning, craving, strong desire, uneasiness, deep agitation"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AA%D9%84%D9%88%D8%B3%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0345",
+    "word": "تماله",
+    "roman": "tamā́la",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "Indian bay leaf; cinnamomum tamala"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AA%D9%85%D8%A7%D9%84%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0346",
+    "word": "تندولی",
+    "roman": "tandólaj",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "purslane"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AA%D9%86%D8%AF%D9%88%D9%84%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0347",
+    "word": "تنور",
+    "roman": "tənúr",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "oven"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AA%D9%86%D9%88%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-0348",
+    "word": "ته",
+    "roman": "ta",
+    "pos": "postp",
+    "posFa": "حرف اضافهٔ پسین",
+    "gender": "",
+    "meaning": {
+      "en": "to"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AA%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0349",
+    "word": "ته",
+    "roman": "tə",
+    "pos": "pron",
+    "posFa": "ضمیر",
+    "gender": "",
+    "meaning": {
+      "en": "you (singular)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AA%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0350",
+    "word": "توت",
+    "roman": "tut",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "mulberry"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AA%D9%88%D8%AA#Pashto"
+  }
+]

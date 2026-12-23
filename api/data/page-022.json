@@ -1,0 +1,402 @@
+[
+  {
+    "id": "psd-0526",
+    "word": "راوستل",
+    "roman": "râwëstël",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to bring to me or us (to transport toward the first person)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B1%D8%A7%D9%88%D8%B3%D8%AA%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0527",
+    "word": "راوړل",
+    "roman": "",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to bring"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B1%D8%A7%D9%88%DA%93%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0528",
+    "word": "راکول",
+    "roman": "",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to give to me or us (to transfer one's possession toward the first person)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B1%D8%A7%DA%A9%D9%88%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0529",
+    "word": "رحم",
+    "roman": "rëhëm",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "mercy"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B1%D8%AD%D9%85#Pashto"
+  },
+  {
+    "id": "psd-0530",
+    "word": "رديف",
+    "roman": "",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "radif"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B1%D8%AF%D9%8A%D9%81#Pashto"
+  },
+  {
+    "id": "psd-0531",
+    "word": "رستم",
+    "roman": "rustam",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "masculine",
+    "meaning": {
+      "en": "Rostam, the greatest hero of Iranian mythology; a male given name, Rustam, from Persian"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B1%D8%B3%D8%AA%D9%85#Pashto"
+  },
+  {
+    "id": "psd-0532",
+    "word": "رسنۍ",
+    "roman": "rësënai",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "media"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B1%D8%B3%D9%86%DB%8D#Pashto"
+  },
+  {
+    "id": "psd-0533",
+    "word": "رم",
+    "roman": "ram",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "fear, fright"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B1%D9%85#Pashto"
+  },
+  {
+    "id": "psd-0534",
+    "word": "رنډۍ",
+    "roman": "rënḍëy",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "prostitute, hooker, whore, harlot; slut"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B1%D9%86%DA%89%DB%8D#Pashto"
+  },
+  {
+    "id": "psd-0535",
+    "word": "رنګ",
+    "roman": "rang",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "color"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B1%D9%86%DA%AB#Pashto"
+  },
+  {
+    "id": "psd-0536",
+    "word": "رنګین",
+    "roman": "rangín",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "colorful"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B1%D9%86%DA%AB%DB%8C%D9%86#Pashto"
+  },
+  {
+    "id": "psd-0537",
+    "word": "رو",
+    "roman": "rav",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "soul, spirit"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B1%D9%88#Pashto"
+  },
+  {
+    "id": "psd-0538",
+    "word": "روزنامه",
+    "roman": "roznāmá",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "newspaper"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B1%D9%88%D8%B2%D9%86%D8%A7%D9%85%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0539",
+    "word": "روسيه",
+    "roman": "rusyá",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "feminine",
+    "meaning": {
+      "en": "Russia (a transcontinental country in Eastern Europe and North Asia)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B1%D9%88%D8%B3%D9%8A%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0540",
+    "word": "روش",
+    "roman": "rawíš",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "manner, behaviour; method, way, approach"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B1%D9%88%D8%B4#Pashto"
+  },
+  {
+    "id": "psd-0541",
+    "word": "روغتون",
+    "roman": "roǧtún",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "hospital"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B1%D9%88%D8%BA%D8%AA%D9%88%D9%86#Pashto"
+  },
+  {
+    "id": "psd-0542",
+    "word": "روغتيا",
+    "roman": "roǧtyâ",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "health"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B1%D9%88%D8%BA%D8%AA%D9%8A%D8%A7#Pashto"
+  },
+  {
+    "id": "psd-0543",
+    "word": "رول",
+    "roman": "rol",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "role"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B1%D9%88%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0544",
+    "word": "روپۍ",
+    "roman": "",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "money; currency; rupee"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B1%D9%88%D9%BE%DB%8D#Pashto"
+  },
+  {
+    "id": "psd-0545",
+    "word": "رڼا",
+    "roman": "rëṇā",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "light"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B1%DA%BC%D8%A7#Pashto"
+  },
+  {
+    "id": "psd-0546",
+    "word": "رېبز",
+    "roman": "rebëz",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "broom"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B1%DB%90%D8%A8%D8%B2#Pashto"
+  },
+  {
+    "id": "psd-0547",
+    "word": "ز",
+    "roman": "ze",
+    "pos": "character",
+    "posFa": "حرف",
+    "gender": "",
+    "meaning": {
+      "en": "The eighteenth letter of the Pashto alphabet, written in the Arabic script; preceded by ړ and followed by ژ."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B2#Pashto"
+  },
+  {
+    "id": "psd-0548",
+    "word": "زامبه",
+    "roman": "žā́mba",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "jaw"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B2%D8%A7%D9%85%D8%A8%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0549",
+    "word": "زاګرېب",
+    "roman": "zāgréb",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "",
+    "meaning": {
+      "en": "Zagreb (the capital and largest city of Croatia)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B2%D8%A7%DA%AB%D8%B1%DB%90%D8%A8#Pashto"
+  },
+  {
+    "id": "psd-0550",
+    "word": "زاڼه",
+    "roman": "zâṇa",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "crane"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B2%D8%A7%DA%BC%D9%87#Pashto"
+  }
+]

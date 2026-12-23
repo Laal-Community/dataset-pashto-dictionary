@@ -1,0 +1,402 @@
+[
+  {
+    "id": "psd-1176",
+    "word": "ټ",
+    "roman": "ṭe",
+    "pos": "character",
+    "posFa": "حرف",
+    "gender": "",
+    "meaning": {
+      "en": "The fifth letter of the Pashto alphabet, written in the Arabic script; preceded by ت and followed by ث."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BC#Pashto"
+  },
+  {
+    "id": "psd-1177",
+    "word": "ټاپو",
+    "roman": "ṭāpú",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "island"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BC%D8%A7%D9%BE%D9%88#Pashto"
+  },
+  {
+    "id": "psd-1178",
+    "word": "ټبر",
+    "roman": "ṭabár",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "tribe"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BC%D8%A8%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-1179",
+    "word": "ټماټر",
+    "roman": "",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "tomato; tomatoes"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BC%D9%85%D8%A7%D9%BC%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-1180",
+    "word": "ټنډه",
+    "roman": "ṭënḍa",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "forehead; fat, pregnant, swollen"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BC%D9%86%DA%89%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1181",
+    "word": "ټوسپارۍ",
+    "roman": "tuspārëy",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "dashing; charming; cute; handsome"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BC%D9%88%D8%B3%D9%BE%D8%A7%D8%B1%DB%8D#Pashto"
+  },
+  {
+    "id": "psd-1182",
+    "word": "ټول",
+    "roman": "ṭol",
+    "pos": "pron",
+    "posFa": "ضمیر",
+    "gender": "",
+    "meaning": {
+      "en": "all, everyone"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BC%D9%88%D9%84#Pashto"
+  },
+  {
+    "id": "psd-1183",
+    "word": "ټولنه",
+    "roman": "ṭolə́na",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "meeting, assembly, conference, congregation, gathering; society, organization, association"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BC%D9%88%D9%84%D9%86%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1184",
+    "word": "ټوپکی",
+    "roman": "ṭupakay",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "ball"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BC%D9%88%D9%BE%DA%A9%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-1185",
+    "word": "ټوکر",
+    "roman": "",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "piece; cloth, fabric"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BC%D9%88%DA%A9%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-1186",
+    "word": "ټوکه",
+    "roman": "ṭoka",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "joke; jest; gag"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BC%D9%88%DA%A9%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1187",
+    "word": "ټوکي",
+    "roman": "ṭoki",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "joker; jester; comedian"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BC%D9%88%DA%A9%D9%8A#Pashto"
+  },
+  {
+    "id": "psd-1188",
+    "word": "ټوکیو",
+    "roman": "ṭokyo",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "",
+    "meaning": {
+      "en": "Tokyo (a prefecture and capital city of Japan)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BC%D9%88%DA%A9%DB%8C%D9%88#Pashto"
+  },
+  {
+    "id": "psd-1189",
+    "word": "ټينګ",
+    "roman": "ṭing",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "viscous, thick, dense; firm"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BC%D9%8A%D9%86%DA%AB#Pashto"
+  },
+  {
+    "id": "psd-1190",
+    "word": "ټکی",
+    "roman": "ṭəkay",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "word; point, dot, period; speck, spot, mark"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BC%DA%A9%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-1191",
+    "word": "پ",
+    "roman": "pe",
+    "pos": "character",
+    "posFa": "حرف",
+    "gender": "",
+    "meaning": {
+      "en": "The third letter of the Pashto alphabet, written in the Arabic script; preceded by ب and followed by ت."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BE#Pashto"
+  },
+  {
+    "id": "psd-1192",
+    "word": "پاتا",
+    "roman": "pātā́",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "funeral, requiem; funeral prayer"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BE%D8%A7%D8%AA%D8%A7#Pashto"
+  },
+  {
+    "id": "psd-1193",
+    "word": "پاراشوت",
+    "roman": "pārāšút",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "parachute (device designed to control the fall of an object or person)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BE%D8%A7%D8%B1%D8%A7%D8%B4%D9%88%D8%AA#Pashto"
+  },
+  {
+    "id": "psd-1194",
+    "word": "پارسه",
+    "roman": "Pârsa",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "feminine",
+    "meaning": {
+      "en": "Persia; Persis"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BE%D8%A7%D8%B1%D8%B3%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1195",
+    "word": "پارسیوان",
+    "roman": "pârsiwân",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "Persian speaker; a Persian person"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BE%D8%A7%D8%B1%D8%B3%DB%8C%D9%88%D8%A7%D9%86#Pashto"
+  },
+  {
+    "id": "psd-1196",
+    "word": "پاریس",
+    "roman": "pāris",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "masculine",
+    "meaning": {
+      "en": "Paris (the capital and largest city of France)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BE%D8%A7%D8%B1%DB%8C%D8%B3#Pashto"
+  },
+  {
+    "id": "psd-1197",
+    "word": "پامدور",
+    "roman": "pâmador",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "tomato"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BE%D8%A7%D9%85%D8%AF%D9%88%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-1198",
+    "word": "پايله",
+    "roman": "pâyla",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "result"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BE%D8%A7%D9%8A%D9%84%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1199",
+    "word": "پايول",
+    "roman": "pâyawál",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to continue"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BE%D8%A7%D9%8A%D9%88%D9%84#Pashto"
+  },
+  {
+    "id": "psd-1200",
+    "word": "پاړو",
+    "roman": "pâṛu",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "snake charmer"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BE%D8%A7%DA%93%D9%88#Pashto"
+  }
+]

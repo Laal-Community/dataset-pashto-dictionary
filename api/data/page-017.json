@@ -1,0 +1,402 @@
+[
+  {
+    "id": "psd-0401",
+    "word": "جګړه",
+    "roman": "jəgə́ṛa",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "fight"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AC%DA%AB%DA%93%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0402",
+    "word": "جګړول",
+    "roman": "jagṛawə́l",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to wage war; to fight"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AC%DA%AB%DA%93%D9%88%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0403",
+    "word": "جې",
+    "roman": "je",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "feminine",
+    "meaning": {
+      "en": "The name of the sixth letter of the Pashto alphabet (ج)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AC%DB%90#Pashto"
+  },
+  {
+    "id": "psd-0404",
+    "word": "جېبوتي",
+    "roman": "Jibuti",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "feminine",
+    "meaning": {
+      "en": "Country in Eastern Africa, official name: Republic of Djibouti"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AC%DB%90%D8%A8%D9%88%D8%AA%D9%8A#Pashto"
+  },
+  {
+    "id": "psd-0405",
+    "word": "ح",
+    "roman": "he",
+    "pos": "character",
+    "posFa": "حرف",
+    "gender": "",
+    "meaning": {
+      "en": "The eleventh letter of the Pashto alphabet, written in the Arabic script; preceded by څ and followed by خ."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AD#Pashto"
+  },
+  {
+    "id": "psd-0406",
+    "word": "حاصل",
+    "roman": "",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "harvest, crop"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AD%D8%A7%D8%B5%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0407",
+    "word": "حامد",
+    "roman": "Hāmid",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "",
+    "meaning": {
+      "en": "a male given name, Hamid, from Arabic"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AD%D8%A7%D9%85%D8%AF#Pashto"
+  },
+  {
+    "id": "psd-0408",
+    "word": "حضرت",
+    "roman": "hazrát",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "presence; Honorific"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AD%D8%B6%D8%B1%D8%AA#Pashto"
+  },
+  {
+    "id": "psd-0409",
+    "word": "حلب",
+    "roman": "haláb",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "",
+    "meaning": {
+      "en": "Aleppo (the capital city of Aleppo governorate, Syria); Aleppo (a governorate of Syria)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AD%D9%84%D8%A8#Pashto"
+  },
+  {
+    "id": "psd-0410",
+    "word": "حوض",
+    "roman": "",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "reservoir"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AD%D9%88%D8%B6#Pashto"
+  },
+  {
+    "id": "psd-0411",
+    "word": "حکومت",
+    "roman": "hukumát",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "government"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AD%DA%A9%D9%88%D9%85%D8%AA#Pashto"
+  },
+  {
+    "id": "psd-0412",
+    "word": "خ",
+    "roman": "xe",
+    "pos": "character",
+    "posFa": "حرف",
+    "gender": "",
+    "meaning": {
+      "en": "The twelfth letter of the Pashto alphabet, written in the Arabic script; preceded by ح and followed by د."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AE#Pashto"
+  },
+  {
+    "id": "psd-0413",
+    "word": "خارخ",
+    "roman": "xārax",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "itch, itching"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AE%D8%A7%D8%B1%D8%AE#Pashto"
+  },
+  {
+    "id": "psd-0414",
+    "word": "خام",
+    "roman": "xām",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "raw, uncooked (of food); unpaved (of a road); unripe (of fruit)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AE%D8%A7%D9%85#Pashto"
+  },
+  {
+    "id": "psd-0415",
+    "word": "خاوره",
+    "roman": "khā́vra",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "soil, land; dust, dirt; clay"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AE%D8%A7%D9%88%D8%B1%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0416",
+    "word": "خبره",
+    "roman": "khabə́ra",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "word; conversation, talk; matter, question, problem"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AE%D8%A8%D8%B1%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0417",
+    "word": "خت",
+    "roman": "xət",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "shirt; kamees"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AE%D8%AA#Pashto"
+  },
+  {
+    "id": "psd-0418",
+    "word": "ختل",
+    "roman": "xatə́l",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to climb"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AE%D8%AA%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0419",
+    "word": "ختيځ",
+    "roman": "xətíź",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "east"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AE%D8%AA%D9%8A%DA%81#Pashto"
+  },
+  {
+    "id": "psd-0420",
+    "word": "خدای",
+    "roman": "xdāy",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "God"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AE%D8%AF%D8%A7%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0421",
+    "word": "خشونت",
+    "roman": "xušunát",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "harshness; rudeness"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AE%D8%B4%D9%88%D9%86%D8%AA#Pashto"
+  },
+  {
+    "id": "psd-0422",
+    "word": "خفگان",
+    "roman": "xaufgān",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "sad, sadness"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AE%D9%81%DA%AF%D8%A7%D9%86#Pashto"
+  },
+  {
+    "id": "psd-0423",
+    "word": "خلافت",
+    "roman": "xilāfát",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "caliphate"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AE%D9%84%D8%A7%D9%81%D8%AA#Pashto"
+  },
+  {
+    "id": "psd-0424",
+    "word": "خليج",
+    "roman": "xalíj",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "gulf"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AE%D9%84%D9%8A%D8%AC#Pashto"
+  },
+  {
+    "id": "psd-0425",
+    "word": "خمچې",
+    "roman": "xəmáče",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "rice millet; rice bran"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AE%D9%85%DA%86%DB%90#Pashto"
+  }
+]

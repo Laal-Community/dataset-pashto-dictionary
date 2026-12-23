@@ -1,0 +1,402 @@
+[
+  {
+    "id": "psd-0226",
+    "word": "بدلاری",
+    "roman": "badlā́ray",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "masculine",
+    "meaning": {
+      "en": "bad"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%AF%D9%84%D8%A7%D8%B1%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0227",
+    "word": "بدلول",
+    "roman": "badalawə́l",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to change"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%AF%D9%84%D9%88%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0228",
+    "word": "بدلېدل",
+    "roman": "badledə́l",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to change"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%AF%D9%84%DB%90%D8%AF%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0229",
+    "word": "بدمخی",
+    "roman": "bədmə́xay",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "masculine",
+    "meaning": {
+      "en": "impolite, rude; unfriendly"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%AF%D9%85%D8%AE%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0230",
+    "word": "بده",
+    "roman": "bə́da",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "feminine",
+    "meaning": {
+      "en": "bad"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%AF%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0231",
+    "word": "بده",
+    "roman": "búda",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "weft, woof"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%AF%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0232",
+    "word": "بدي",
+    "roman": "bə́di",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "feud; enmity"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%AF%D9%8A#Pashto"
+  },
+  {
+    "id": "psd-0233",
+    "word": "بدپوری",
+    "roman": "bədpóray",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "bad debtor"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%AF%D9%BE%D9%88%D8%B1%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0234",
+    "word": "بدړ",
+    "roman": "badáṛ",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "Populus euphratica, Euphrates poplar"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%AF%DA%93#Pashto"
+  },
+  {
+    "id": "psd-0235",
+    "word": "بدکار",
+    "roman": "badkár",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "villain, scoundrel, fiend"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%AF%DA%A9%D8%A7%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-0236",
+    "word": "برابر",
+    "roman": "barābár",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "even; equal"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%B1%D8%A7%D8%A8%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-0237",
+    "word": "براونه",
+    "roman": "barāvəna",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "victory"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%B1%D8%A7%D9%88%D9%86%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0238",
+    "word": "برايي",
+    "roman": "bərā́yi",
+    "pos": "adv",
+    "posFa": "قید",
+    "gender": "",
+    "meaning": {
+      "en": "last night"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%B1%D8%A7%D9%8A%D9%8A#Pashto"
+  },
+  {
+    "id": "psd-0239",
+    "word": "بربر",
+    "roman": "barbar",
+    "pos": "adv",
+    "posFa": "قید",
+    "gender": "",
+    "meaning": {
+      "en": "repeatedly, often, frequently"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%B1%D8%A8%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-0240",
+    "word": "بربنډ",
+    "roman": "bərbə́nḍ",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "naked, nude"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%B1%D8%A8%D9%86%DA%89#Pashto"
+  },
+  {
+    "id": "psd-0241",
+    "word": "برتانيه",
+    "roman": "bartā́nya",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "feminine",
+    "meaning": {
+      "en": "Britain (the United Kingdom, a kingdom and country in Northern Europe including the island of Great Britain as well as Northern Ireland on the northeastern portion of the island of Ireland); Britain (great Britain, a large island (sometimes also including some of the surrounding smaller islands) off the north-west coast of Western Europe, made up of England, Scotland, and Wales; especially (but not exclusively) during antiquity)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%B1%D8%AA%D8%A7%D9%86%D9%8A%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0242",
+    "word": "برج",
+    "roman": "braj",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "tower"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%B1%D8%AC#Pashto"
+  },
+  {
+    "id": "psd-0243",
+    "word": "برجۍ",
+    "roman": "burjə́y",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "pillar"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%B1%D8%AC%DB%8D#Pashto"
+  },
+  {
+    "id": "psd-0244",
+    "word": "برخه",
+    "roman": "bárxa",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "part, portion; portion of land, allotment"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%B1%D8%AE%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0245",
+    "word": "برداشت",
+    "roman": "bardā́št",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "patience; firmness, steadfastness; advance (in pay); introduction, forward (in a book)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%B1%D8%AF%D8%A7%D8%B4%D8%AA#Pashto"
+  },
+  {
+    "id": "psd-0246",
+    "word": "برده",
+    "roman": "bardá",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "slave; captive"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%B1%D8%AF%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0247",
+    "word": "برطانيه",
+    "roman": "bartā́nya",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "feminine",
+    "meaning": {
+      "en": "Britain (the United Kingdom, a kingdom and country in Northern Europe including the island of Great Britain as well as Northern Ireland on the northeastern portion of the island of Ireland); Britain (great Britain, a large island (sometimes also including some of the surrounding smaller islands) off the north-west coast of Western Europe, made up of England, Scotland, and Wales; especially (but not exclusively) during antiquity)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%B1%D8%B7%D8%A7%D9%86%D9%8A%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0248",
+    "word": "برغټ",
+    "roman": "bərǧə́ṭ",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "manul, wild cat, mountain cat"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%B1%D8%BA%D9%BC#Pashto"
+  },
+  {
+    "id": "psd-0249",
+    "word": "بريتانيا",
+    "roman": "britāniyā́",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "feminine",
+    "meaning": {
+      "en": "Britain (the United Kingdom, a kingdom and country in Northern Europe including the island of Great Britain as well as Northern Ireland on the northeastern portion of the island of Ireland); Britain (great Britain, a large island (sometimes also including some of the surrounding smaller islands) off the north-west coast of Western Europe, made up of England, Scotland, and Wales; especially (but not exclusively) during antiquity)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%B1%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D8%A7#Pashto"
+  },
+  {
+    "id": "psd-0250",
+    "word": "بريد",
+    "roman": "brid",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "attack, assault; beginning, starting point, access"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%B1%D9%8A%D8%AF#Pashto"
+  }
+]

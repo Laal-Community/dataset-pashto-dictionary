@@ -1,0 +1,402 @@
+[
+  {
+    "id": "psd-0901",
+    "word": "محمد",
+    "roman": "mohammad",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "",
+    "meaning": {
+      "en": "Muhammad; a male given name, Muhammad, Mohammed, and Mohammad, from Arabic"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D8%AD%D9%85%D8%AF#Pashto"
+  },
+  {
+    "id": "psd-0902",
+    "word": "مخوېينه",
+    "roman": "mëxweyëna",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "prediction, foretelling"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D8%AE%D9%88%DB%90%D9%8A%D9%86%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0903",
+    "word": "مدافع",
+    "roman": "mudāfí",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "defender, advocate"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D8%AF%D8%A7%D9%81%D8%B9#Pashto"
+  },
+  {
+    "id": "psd-0904",
+    "word": "مدح",
+    "roman": "madh",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "praise, lauding, extolling"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D8%AF%D8%AD#Pashto"
+  },
+  {
+    "id": "psd-0905",
+    "word": "مدرس",
+    "roman": "mudarrís",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "teacher, instructor, lecturer; professor"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D8%AF%D8%B1%D8%B3#Pashto"
+  },
+  {
+    "id": "psd-0906",
+    "word": "مذهب",
+    "roman": "mazhab",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "religion"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D8%B0%D9%87%D8%A8#Pashto"
+  },
+  {
+    "id": "psd-0907",
+    "word": "مرخېړی",
+    "roman": "marxeṛai",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "mushroom"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D8%B1%D8%AE%DB%90%DA%93%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0908",
+    "word": "مرد",
+    "roman": "mard",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "man, male, person; brave man, courageous man; brave, noble and decent person, real man"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D8%B1%D8%AF#Pashto"
+  },
+  {
+    "id": "psd-0909",
+    "word": "مردم",
+    "roman": "mardúm",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "people, the world, mankind, humanity"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D8%B1%D8%AF%D9%85#Pashto"
+  },
+  {
+    "id": "psd-0910",
+    "word": "مرسته",
+    "roman": "mrásta",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "help, aid, assistance, support, cooperation"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D8%B1%D8%B3%D8%AA%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0911",
+    "word": "مرستونی",
+    "roman": "mrastunay",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "helper; aide"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D8%B1%D8%B3%D8%AA%D9%88%D9%86%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0912",
+    "word": "مرغ",
+    "roman": "mraġ",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "a weight used in bodybuilding; a large stone at just the weight that a man can lift, and used in the game or exercise of putting the stone"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D8%B1%D8%BA#Pashto"
+  },
+  {
+    "id": "psd-0913",
+    "word": "مرغه",
+    "roman": "mërǧë",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "bird"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D8%B1%D8%BA%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0914",
+    "word": "مرغړی",
+    "roman": "marğaṛay",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "gland; glandular swelling"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D8%B1%D8%BA%DA%93%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0915",
+    "word": "مرغۀ",
+    "roman": "mërǧë",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "bird"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D8%B1%D8%BA%DB%80#Pashto"
+  },
+  {
+    "id": "psd-0916",
+    "word": "مرلۍ",
+    "roman": "murlə́j",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "reed pipe (snake catcher's)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D8%B1%D9%84%DB%8D#Pashto"
+  },
+  {
+    "id": "psd-0917",
+    "word": "مريه",
+    "roman": "mrajə́",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "slave"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D8%B1%D9%8A%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0918",
+    "word": "مرکز",
+    "roman": "markáz",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "center, midpoint; center (of power, culture etc.); capital; center (an organization, institution)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D8%B1%DA%A9%D8%B2#Pashto"
+  },
+  {
+    "id": "psd-0919",
+    "word": "مرګ",
+    "roman": "marg",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "death"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D8%B1%DA%AB#Pashto"
+  },
+  {
+    "id": "psd-0920",
+    "word": "مرۍ",
+    "roman": "marə́j",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "throat; Adam's apple"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D8%B1%DB%8D#Pashto"
+  },
+  {
+    "id": "psd-0921",
+    "word": "مزری",
+    "roman": "mzaráy",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "lion alternative form of زمری (zmaráy, “lion”)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D8%B2%D8%B1%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0922",
+    "word": "مسه",
+    "roman": "msa",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "crocodile"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D8%B3%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0923",
+    "word": "مسکو",
+    "roman": "maskaw",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "masculine",
+    "meaning": {
+      "en": "Moscow (a federal city, the capital of Russia); Moscow (an oblast of Russia, surrounding the city of Moscow)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D8%B3%DA%A9%D9%88#Pashto"
+  },
+  {
+    "id": "psd-0924",
+    "word": "مشرانوجرګه",
+    "roman": "mëšërânojarga",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "Parliament; the upper house"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D8%B4%D8%B1%D8%A7%D9%86%D9%88%D8%AC%D8%B1%DA%AB%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0925",
+    "word": "مشعل",
+    "roman": "maš'ál",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "torch"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D8%B4%D8%B9%D9%84#Pashto"
+  }
+]

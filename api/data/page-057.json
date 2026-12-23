@@ -1,0 +1,402 @@
+[
+  {
+    "id": "psd-1401",
+    "word": "ژبپوهنه",
+    "roman": "žëbpohëna",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "linguistics"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%98%D8%A8%D9%BE%D9%88%D9%87%D9%86%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1402",
+    "word": "ژبکۍ",
+    "roman": "žabakëy",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "uvula"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%98%D8%A8%DA%A9%DB%8D#Pashto"
+  },
+  {
+    "id": "psd-1403",
+    "word": "ژرنده",
+    "roman": "žranda",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "mill; water mill; wind mill"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%98%D8%B1%D9%86%D8%AF%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1404",
+    "word": "ژمی",
+    "roman": "žəmay",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "winter"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%98%D9%85%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-1405",
+    "word": "ژور",
+    "roman": "žawar",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "masculine",
+    "meaning": {
+      "en": "deep"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%98%D9%88%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-1406",
+    "word": "ژوند",
+    "roman": "žwënd",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "life"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%98%D9%88%D9%86%D8%AF#Pashto"
+  },
+  {
+    "id": "psd-1407",
+    "word": "ژوند کول",
+    "roman": "žwënd kawël",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to live"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%98%D9%88%D9%86%D8%AF%20%DA%A9%D9%88%D9%84#Pashto"
+  },
+  {
+    "id": "psd-1408",
+    "word": "ژوندون",
+    "roman": "žwandún",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "life"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%98%D9%88%D9%86%D8%AF%D9%88%D9%86#Pashto"
+  },
+  {
+    "id": "psd-1409",
+    "word": "ژوندينکه",
+    "roman": "žwandinaka",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "cell: the basic unit of a living organism, consisting of a quantity of protoplasm surrounded by a cell membrane, which is able to synthesize proteins and replicate itself."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%98%D9%88%D9%86%D8%AF%D9%8A%D9%86%DA%A9%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1410",
+    "word": "ژوندپوهنه",
+    "roman": "žwandpohëna",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "biology"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%98%D9%88%D9%86%D8%AF%D9%BE%D9%88%D9%87%D9%86%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1411",
+    "word": "ژوندی",
+    "roman": "žwënday",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "masculine",
+    "meaning": {
+      "en": "alive"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%98%D9%88%D9%86%D8%AF%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-1412",
+    "word": "ژونکه",
+    "roman": "žwanaka",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "cell: the basic unit of a living organism, consisting of a quantity of protoplasm surrounded by a cell membrane, which is able to synthesize proteins and replicate itself."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%98%D9%88%D9%86%DA%A9%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1413",
+    "word": "ژوپوهنه",
+    "roman": "žopohëna",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "zoology"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%98%D9%88%D9%BE%D9%88%D9%87%D9%86%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1414",
+    "word": "ژګاګ",
+    "roman": "žigâg",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "skunk"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%98%DA%AB%D8%A7%DA%AB#Pashto"
+  },
+  {
+    "id": "psd-1415",
+    "word": "ژېړ",
+    "roman": "žeṛ",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "masculine",
+    "meaning": {
+      "en": "yellow"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%98%DB%90%DA%93#Pashto"
+  },
+  {
+    "id": "psd-1416",
+    "word": "ښ",
+    "roman": "x̌in",
+    "pos": "character",
+    "posFa": "حرف",
+    "gender": "",
+    "meaning": {
+      "en": "The twenty-third letter of the Pashto alphabet, written in the Arabic script; preceded by ش and followed by ص."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%9A#Pashto"
+  },
+  {
+    "id": "psd-1417",
+    "word": "ښار",
+    "roman": "x̌âr",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "city"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%9A%D8%A7%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-1418",
+    "word": "ښارو",
+    "roman": "x̌âro",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "myna, mynah"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%9A%D8%A7%D8%B1%D9%88#Pashto"
+  },
+  {
+    "id": "psd-1419",
+    "word": "ښاغلی",
+    "roman": "x̌âğëlay",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "mister, gentleman"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%9A%D8%A7%D8%BA%D9%84%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-1420",
+    "word": "ښامار",
+    "roman": "x̌âmâr",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "large serpent; dragon"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%9A%D8%A7%D9%85%D8%A7%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-1421",
+    "word": "ښايي",
+    "roman": "x̌âyi",
+    "pos": "adv",
+    "posFa": "قید",
+    "gender": "",
+    "meaning": {
+      "en": "perhaps; possibly"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%9A%D8%A7%D9%8A%D9%8A#Pashto"
+  },
+  {
+    "id": "psd-1422",
+    "word": "ښایسته",
+    "roman": "xāysta",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "lovely; beautiful; pretty"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%9A%D8%A7%DB%8C%D8%B3%D8%AA%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1423",
+    "word": "ښه",
+    "roman": "x̌ë",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "good; well"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%9A%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1424",
+    "word": "ښه",
+    "roman": "x̌a",
+    "pos": "adv",
+    "posFa": "قید",
+    "gender": "feminine",
+    "meaning": {
+      "en": "OK, alright"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%9A%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1425",
+    "word": "ښون",
+    "roman": "x̌uván",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "olive"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%9A%D9%88%D9%86#Pashto"
+  }
+]

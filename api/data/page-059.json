@@ -1,0 +1,402 @@
+[
+  {
+    "id": "psd-1451",
+    "word": "کتل",
+    "roman": "",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to look (at), to view, to see"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%D8%AA%D9%84#Pashto"
+  },
+  {
+    "id": "psd-1452",
+    "word": "کدخدا",
+    "roman": "kadxudā́",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "village elder, village headman, head of a family"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%D8%AF%D8%AE%D8%AF%D8%A7#Pashto"
+  },
+  {
+    "id": "psd-1453",
+    "word": "کر",
+    "roman": "kar",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "sowing, planting; field"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-1454",
+    "word": "کراول",
+    "roman": "karāwúl",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "gunsight, laying, aiming; patrol, guard"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%D8%B1%D8%A7%D9%88%D9%84#Pashto"
+  },
+  {
+    "id": "psd-1455",
+    "word": "کرته",
+    "roman": "kurtá",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "jacket, coat, tunic, kirtle"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%D8%B1%D8%AA%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1456",
+    "word": "کرسي",
+    "roman": "kursi",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "chair, seat, throne; firmament, heaven"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%D8%B1%D8%B3%D9%8A#Pashto"
+  },
+  {
+    "id": "psd-1457",
+    "word": "کروېشيا",
+    "roman": "kroešiyā",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "",
+    "meaning": {
+      "en": "Croatia (a country on the Balkan Peninsula in Southeastern Europe)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%D8%B1%D9%88%DB%90%D8%B4%D9%8A%D8%A7#Pashto"
+  },
+  {
+    "id": "psd-1458",
+    "word": "کرټ",
+    "roman": "krəṭ",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "a Pashtun cheese dish"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%D8%B1%D9%BC#Pashto"
+  },
+  {
+    "id": "psd-1459",
+    "word": "کرکره",
+    "roman": "karkara",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "crown of a chicken; crane (bird)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%D8%B1%DA%A9%D8%B1%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1460",
+    "word": "کسم",
+    "roman": "kasëm",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "I watch, look."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%D8%B3%D9%85#Pashto"
+  },
+  {
+    "id": "psd-1461",
+    "word": "کشور",
+    "roman": "kišwár",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "land, region, territory, country"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%D8%B4%D9%88%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-1462",
+    "word": "کشک",
+    "roman": "kašík",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "guard, watch, escort, protection"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%D8%B4%DA%A9#Pashto"
+  },
+  {
+    "id": "psd-1463",
+    "word": "کلتور",
+    "roman": "kultúr",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "culture"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%D9%84%D8%AA%D9%88%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-1464",
+    "word": "کله",
+    "roman": "kəla",
+    "pos": "adv",
+    "posFa": "قید",
+    "gender": "",
+    "meaning": {
+      "en": "when"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%D9%84%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1465",
+    "word": "کلک",
+    "roman": "klak",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "hard; tough; rigid, firm, stiff; inflexible; unyielding; austere"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%D9%84%DA%A9#Pashto"
+  },
+  {
+    "id": "psd-1466",
+    "word": "کلکوالى",
+    "roman": "klakwâlay",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "hardness; firmness; toughness"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%D9%84%DA%A9%D9%88%D8%A7%D9%84%D9%89#Pashto"
+  },
+  {
+    "id": "psd-1467",
+    "word": "کلی",
+    "roman": "kəlay",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "village"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%D9%84%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-1468",
+    "word": "کند",
+    "roman": "kand",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "ravine, gorge; pit; honeycomb"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%D9%86%D8%AF#Pashto"
+  },
+  {
+    "id": "psd-1469",
+    "word": "کندهار",
+    "roman": "kandahār",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "Kandahar (a province of Afghanistan); Kandahar (the capital city of Kandahar Province, Afghanistan)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%D9%86%D8%AF%D9%87%D8%A7%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-1470",
+    "word": "کنوه",
+    "roman": "kinwa",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "quinoa"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%D9%86%D9%88%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1471",
+    "word": "کنګال",
+    "roman": "kangâl",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "masculine",
+    "meaning": {
+      "en": "washed, rinsed"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%D9%86%DA%AB%D8%A7%D9%84#Pashto"
+  },
+  {
+    "id": "psd-1472",
+    "word": "که",
+    "roman": "kë",
+    "pos": "conj",
+    "posFa": "حرف ربط",
+    "gender": "",
+    "meaning": {
+      "en": "if; or"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1473",
+    "word": "کوب",
+    "roman": "kub",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "hump"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%D9%88%D8%A8#Pashto"
+  },
+  {
+    "id": "psd-1474",
+    "word": "کوبا",
+    "roman": "kubâ",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "feminine",
+    "meaning": {
+      "en": "Cuba (a country, the largest island (based on land area) in the Caribbean)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%D9%88%D8%A8%D8%A7#Pashto"
+  },
+  {
+    "id": "psd-1475",
+    "word": "کور",
+    "roman": "kor",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "house"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%D9%88%D8%B1#Pashto"
+  }
+]

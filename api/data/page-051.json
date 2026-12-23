@@ -1,0 +1,402 @@
+[
+  {
+    "id": "psd-1251",
+    "word": "پوخ",
+    "roman": "pox",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "masculine",
+    "meaning": {
+      "en": "ripe; permanent"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BE%D9%88%D8%AE#Pashto"
+  },
+  {
+    "id": "psd-1252",
+    "word": "پور",
+    "roman": "por",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "loan, debt, advance"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BE%D9%88%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-1253",
+    "word": "پورې کول",
+    "roman": "póre kawə́l",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to cross from one side of something to the other"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BE%D9%88%D8%B1%DB%90%20%DA%A9%D9%88%D9%84#Pashto"
+  },
+  {
+    "id": "psd-1254",
+    "word": "پوله",
+    "roman": "pula",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "border, boundary, frontier"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BE%D9%88%D9%84%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1255",
+    "word": "پوليس",
+    "roman": "polis",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "police"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BE%D9%88%D9%84%D9%8A%D8%B3#Pashto"
+  },
+  {
+    "id": "psd-1256",
+    "word": "پونده",
+    "roman": "punda",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "heel"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BE%D9%88%D9%86%D8%AF%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1257",
+    "word": "پوه",
+    "roman": "poh",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "wise, understanding, intelligent"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BE%D9%88%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1258",
+    "word": "پوهاند",
+    "roman": "pohānd",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "scholar; professor"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BE%D9%88%D9%87%D8%A7%D9%86%D8%AF#Pashto"
+  },
+  {
+    "id": "psd-1259",
+    "word": "پوهنتون",
+    "roman": "pohantún",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "university"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BE%D9%88%D9%87%D9%86%D8%AA%D9%88%D9%86#Pashto"
+  },
+  {
+    "id": "psd-1260",
+    "word": "پوهنه",
+    "roman": "pohëna",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "science, knowledge"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BE%D9%88%D9%87%D9%86%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1261",
+    "word": "پوهه",
+    "roman": "póha",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "reason, intellect; comprehension; realisation, understanding; knowledge, learning"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BE%D9%88%D9%87%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1262",
+    "word": "پوهېدل",
+    "roman": "pohedël",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to understand"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BE%D9%88%D9%87%DB%90%D8%AF%D9%84#Pashto"
+  },
+  {
+    "id": "psd-1263",
+    "word": "پوځ",
+    "roman": "pawź",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "army, military"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BE%D9%88%DA%81#Pashto"
+  },
+  {
+    "id": "psd-1264",
+    "word": "پوڅه",
+    "roman": "pośa",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "cheese; coagulated milk"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BE%D9%88%DA%85%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1265",
+    "word": "پوړۍ",
+    "roman": "poṛɘɪ",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "step, stair, stairs, steps, packet, stratification, stratum"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BE%D9%88%DA%93%DB%8D#Pashto"
+  },
+  {
+    "id": "psd-1266",
+    "word": "پوښتنه",
+    "roman": "pox̌tëna",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "question"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BE%D9%88%DA%9A%D8%AA%D9%86%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1267",
+    "word": "پياز",
+    "roman": "pyāz",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "onion"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BE%D9%8A%D8%A7%D8%B2#Pashto"
+  },
+  {
+    "id": "psd-1268",
+    "word": "پيسې",
+    "roman": "paise",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "money"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BE%D9%8A%D8%B3%DB%90#Pashto"
+  },
+  {
+    "id": "psd-1269",
+    "word": "پيشو",
+    "roman": "pišó",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "cat"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BE%D9%8A%D8%B4%D9%88#Pashto"
+  },
+  {
+    "id": "psd-1270",
+    "word": "پيل",
+    "roman": "pail",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "start; commencement; beginning"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BE%D9%8A%D9%84#Pashto"
+  },
+  {
+    "id": "psd-1271",
+    "word": "پټکی",
+    "roman": "paṭkay",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "turban; a certain style of turban; patka"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BE%D9%BC%DA%A9%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-1272",
+    "word": "پړانګ",
+    "roman": "pṛâng",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "leopard"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BE%DA%93%D8%A7%D9%86%DA%AB#Pashto"
+  },
+  {
+    "id": "psd-1273",
+    "word": "پړسوب",
+    "roman": "paṛsob",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "inflation"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BE%DA%93%D8%B3%D9%88%D8%A8#Pashto"
+  },
+  {
+    "id": "psd-1274",
+    "word": "پړی",
+    "roman": "pəṛay",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "rope, cord, string"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BE%DA%93%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-1275",
+    "word": "پښتو",
+    "roman": "pax̌to",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "Pashto language"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88#Pashto"
+  }
+]

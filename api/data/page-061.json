@@ -1,0 +1,402 @@
+[
+  {
+    "id": "psd-1501",
+    "word": "کینخي",
+    "roman": "kinaxi",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "purple"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%DB%8C%D9%86%D8%AE%D9%8A#Pashto"
+  },
+  {
+    "id": "psd-1502",
+    "word": "کې",
+    "roman": "ke",
+    "pos": "postp",
+    "posFa": "حرف اضافهٔ پسین",
+    "gender": "",
+    "meaning": {
+      "en": "in"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%DB%90#Pashto"
+  },
+  {
+    "id": "psd-1503",
+    "word": "کېدل",
+    "roman": "",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "of کول; to become."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%DB%90%D8%AF%D9%84#Pashto"
+  },
+  {
+    "id": "psd-1504",
+    "word": "کېدې شي",
+    "roman": "kede ši",
+    "pos": "adv",
+    "posFa": "قید",
+    "gender": "",
+    "meaning": {
+      "en": "perhaps; could be; maybe"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%DB%90%D8%AF%DB%90%20%D8%B4%D9%8A#Pashto"
+  },
+  {
+    "id": "psd-1505",
+    "word": "کېښکودل",
+    "roman": "kex̌kodë́l",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to squeeze"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%A9%DB%90%DA%9A%DA%A9%D9%88%D8%AF%D9%84#Pashto"
+  },
+  {
+    "id": "psd-1506",
+    "word": "ګ",
+    "roman": "gâf",
+    "pos": "character",
+    "posFa": "حرف",
+    "gender": "",
+    "meaning": {
+      "en": "The thirty-third letter of the Pashto alphabet, written in the Arabic script; preceded by ک and followed by ل."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%AB#Pashto"
+  },
+  {
+    "id": "psd-1507",
+    "word": "ګازره",
+    "roman": "gāzara",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "carrot"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%AB%D8%A7%D8%B2%D8%B1%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1508",
+    "word": "ګام",
+    "roman": "gâm",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "step; footstep"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%AB%D8%A7%D9%85#Pashto"
+  },
+  {
+    "id": "psd-1509",
+    "word": "ګاټوونی",
+    "roman": "gāṭaunay",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "A fire poker; a stick or rod used to push, stir, or arrange burning wood or coals in a fire or stove.; A wooden stick used to manage or stoke the fire in a traditional clay cooking stove."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%AB%D8%A7%D9%BC%D9%88%D9%88%D9%86%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-1510",
+    "word": "ګاډی",
+    "roman": "gāḍay",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "carriage; car; vehicle"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%AB%D8%A7%DA%89%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-1511",
+    "word": "ګاڼه",
+    "roman": "gāṇa",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "jewellery; ornament"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%AB%D8%A7%DA%BC%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1512",
+    "word": "ګبين",
+    "roman": "gabin",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "honey"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%AB%D8%A8%D9%8A%D9%86#Pashto"
+  },
+  {
+    "id": "psd-1513",
+    "word": "ګران",
+    "roman": "grân",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "expensive, dear; loved; difficult"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%AB%D8%B1%D8%A7%D9%86#Pashto"
+  },
+  {
+    "id": "psd-1514",
+    "word": "ګرجستان",
+    "roman": "gurjistān",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "masculine",
+    "meaning": {
+      "en": "Georgia (a transcontinental country in the Caucasus region of Europe and Asia, on the coast of the Black Sea)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%AB%D8%B1%D8%AC%D8%B3%D8%AA%D8%A7%D9%86#Pashto"
+  },
+  {
+    "id": "psd-1515",
+    "word": "ګرد",
+    "roman": "gərd",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "masculine",
+    "meaning": {
+      "en": "round"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%AB%D8%B1%D8%AF#Pashto"
+  },
+  {
+    "id": "psd-1516",
+    "word": "ګردی",
+    "roman": "gërdai",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "round"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%AB%D8%B1%D8%AF%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-1517",
+    "word": "ګرمي",
+    "roman": "garmí",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "heat"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%AB%D8%B1%D9%85%D9%8A#Pashto"
+  },
+  {
+    "id": "psd-1518",
+    "word": "ګروس",
+    "roman": "garūs",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "strawberry"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%AB%D8%B1%D9%88%D8%B3#Pashto"
+  },
+  {
+    "id": "psd-1519",
+    "word": "ګروه",
+    "roman": "groh",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "group"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%AB%D8%B1%D9%88%D9%87#Pashto"
+  },
+  {
+    "id": "psd-1520",
+    "word": "ګرځول",
+    "roman": "gərźawə́l",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to take for a walk; to rotate; to make, cause to become"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%AB%D8%B1%DA%81%D9%88%D9%84#Pashto"
+  },
+  {
+    "id": "psd-1521",
+    "word": "ګرځېدل",
+    "roman": "gërźedël",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "of ګرځول; to walk"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%AB%D8%B1%DA%81%DB%90%D8%AF%D9%84#Pashto"
+  },
+  {
+    "id": "psd-1522",
+    "word": "ګل",
+    "roman": "gul",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "flower; Monday"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%AB%D9%84#Pashto"
+  },
+  {
+    "id": "psd-1523",
+    "word": "ګلاب",
+    "roman": "gulāb",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "rose"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%AB%D9%84%D8%A7%D8%A8#Pashto"
+  },
+  {
+    "id": "psd-1524",
+    "word": "ګلابي",
+    "roman": "gwëlâbi",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "pink"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%AB%D9%84%D8%A7%D8%A8%D9%8A#Pashto"
+  },
+  {
+    "id": "psd-1525",
+    "word": "ګنده",
+    "roman": "sxâ",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "dirty; rotten"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DA%AB%D9%86%D8%AF%D9%87#Pashto"
+  }
+]

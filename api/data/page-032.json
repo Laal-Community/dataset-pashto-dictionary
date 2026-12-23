@@ -1,0 +1,402 @@
+[
+  {
+    "id": "psd-0776",
+    "word": "ـوال",
+    "roman": "-wâl",
+    "pos": "suffix",
+    "posFa": "پسوند",
+    "gender": "",
+    "meaning": {
+      "en": "A suffix added to nouns to form nouns denoting an occupant or an owner (\"one who owns or inhabits X\"): -man, -person"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%80%D9%88%D8%A7%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0777",
+    "word": "ـوالی",
+    "roman": "-wâlay",
+    "pos": "suffix",
+    "posFa": "پسوند",
+    "gender": "",
+    "meaning": {
+      "en": "a suffix added to nouns and adjectives to form abstract nouns which generalise the scope or volume of an object"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%80%D9%88%D8%A7%D9%84%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0778",
+    "word": "ـونکی",
+    "roman": "-unkay",
+    "pos": "suffix",
+    "posFa": "پسوند",
+    "gender": "",
+    "meaning": {
+      "en": "a suffix added to verbs to form agent nouns (one who does X): -er"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%80%D9%88%D9%86%DA%A9%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0779",
+    "word": "ـوړ",
+    "roman": "-wëṛ",
+    "pos": "suffix",
+    "posFa": "پسوند",
+    "gender": "",
+    "meaning": {
+      "en": "-able, capable of, worthy of, fit for"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%80%D9%88%DA%93#Pashto"
+  },
+  {
+    "id": "psd-0780",
+    "word": "ـي",
+    "roman": "",
+    "pos": "suffix",
+    "posFa": "پسوند",
+    "gender": "",
+    "meaning": {
+      "en": "a suffix added to nouns to form abstract nouns: -ship, -ity, -tion"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%80%D9%8A#Pashto"
+  },
+  {
+    "id": "psd-0781",
+    "word": "ـځی",
+    "roman": "-źay",
+    "pos": "suffix",
+    "posFa": "پسوند",
+    "gender": "",
+    "meaning": {
+      "en": "suffix to make nouns, indicating place of action"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%80%DA%81%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0782",
+    "word": "ـښت",
+    "roman": "-ëx̌t",
+    "pos": "suffix",
+    "posFa": "پسوند",
+    "gender": "",
+    "meaning": {
+      "en": "a suffix added to adjectives (including verbal adjectives) to form nouns with stative meaning (\"the state of being X\"): -ness, -hood, -ship"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%80%DA%9A%D8%AA#Pashto"
+  },
+  {
+    "id": "psd-0783",
+    "word": "ف",
+    "roman": "fe",
+    "pos": "character",
+    "posFa": "حرف",
+    "gender": "",
+    "meaning": {
+      "en": "The thirtieth letter of the Pashto alphabet, written in the Arabic script; preceded by غ and followed by ق."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%81#Pashto"
+  },
+  {
+    "id": "psd-0784",
+    "word": "فرانس",
+    "roman": "frāns",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "feminine",
+    "meaning": {
+      "en": "France (a country located primarily in Western Europe)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%81%D8%B1%D8%A7%D9%86%D8%B3#Pashto"
+  },
+  {
+    "id": "psd-0785",
+    "word": "فرانسه",
+    "roman": "farānsa",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "feminine",
+    "meaning": {
+      "en": "France (a country located primarily in Western Europe)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%81%D8%B1%D8%A7%D9%86%D8%B3%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0786",
+    "word": "فردوس",
+    "roman": "firdaws",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "the highest level of paradise"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%81%D8%B1%D8%AF%D9%88%D8%B3#Pashto"
+  },
+  {
+    "id": "psd-0787",
+    "word": "فرش",
+    "roman": "",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "carpet"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%81%D8%B1%D8%B4#Pashto"
+  },
+  {
+    "id": "psd-0788",
+    "word": "فعلا",
+    "roman": "fe'alan",
+    "pos": "adv",
+    "posFa": "قید",
+    "gender": "",
+    "meaning": {
+      "en": "now, at present, currently"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%81%D8%B9%D9%84%D8%A7#Pashto"
+  },
+  {
+    "id": "psd-0789",
+    "word": "فقط",
+    "roman": "faqát",
+    "pos": "adv",
+    "posFa": "قید",
+    "gender": "",
+    "meaning": {
+      "en": "only"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%81%D9%82%D8%B7#Pashto"
+  },
+  {
+    "id": "psd-0790",
+    "word": "فلسطین",
+    "roman": "falastīn",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "",
+    "meaning": {
+      "en": "Palestine (the region in Western Asia in the Middle East between the Mediterranean Sea and the Jordan River); Palestine (a country in Western Asia, in the Middle East; the State of Palestine; the homeland of the Palestinian people)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%81%D9%84%D8%B3%D8%B7%DB%8C%D9%86#Pashto"
+  },
+  {
+    "id": "psd-0791",
+    "word": "فهرست",
+    "roman": "fihrist",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "list"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%81%D9%87%D8%B1%D8%B3%D8%AA#Pashto"
+  },
+  {
+    "id": "psd-0792",
+    "word": "ق",
+    "roman": "qâf",
+    "pos": "character",
+    "posFa": "حرف",
+    "gender": "",
+    "meaning": {
+      "en": "The thirty-first letter of the Pashto alphabet, written in the Arabic script; preceded by ف and followed by ک."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%82#Pashto"
+  },
+  {
+    "id": "psd-0793",
+    "word": "قاري",
+    "roman": "",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "qari"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%82%D8%A7%D8%B1%D9%8A#Pashto"
+  },
+  {
+    "id": "psd-0794",
+    "word": "قاشوغه",
+    "roman": "qāʃʊɣa",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "spoon, ladle"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%82%D8%A7%D8%B4%D9%88%D8%BA%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0795",
+    "word": "قاموس",
+    "roman": "qāmus",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "dictionary"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%82%D8%A7%D9%85%D9%88%D8%B3#Pashto"
+  },
+  {
+    "id": "psd-0796",
+    "word": "قاچاق",
+    "roman": "qāčā́q",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "contraband, smuggling"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%82%D8%A7%DA%86%D8%A7%D9%82#Pashto"
+  },
+  {
+    "id": "psd-0797",
+    "word": "قبيله",
+    "roman": "",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "tribe"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%82%D8%A8%D9%8A%D9%84%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0798",
+    "word": "قد",
+    "roman": "",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "height"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%82%D8%AF#Pashto"
+  },
+  {
+    "id": "psd-0799",
+    "word": "قدرت",
+    "roman": "ḳudrát",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "power, force, might"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%82%D8%AF%D8%B1%D8%AA#Pashto"
+  },
+  {
+    "id": "psd-0800",
+    "word": "قصه",
+    "roman": "qisa",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "tale, anecdote, story; event, history; matter, affair, business; subject, topic"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%82%D8%B5%D9%87#Pashto"
+  }
+]

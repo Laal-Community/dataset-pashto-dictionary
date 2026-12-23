@@ -1,0 +1,402 @@
+[
+  {
+    "id": "psd-0201",
+    "word": "بازو",
+    "roman": "bāzú",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "arm; a wooden long and rigid object on each of the four sides of a simple cot bed"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%A7%D8%B2%D9%88#Pashto"
+  },
+  {
+    "id": "psd-0202",
+    "word": "باغ",
+    "roman": "bāǧ",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "garden"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%A7%D8%BA#Pashto"
+  },
+  {
+    "id": "psd-0203",
+    "word": "باغوان",
+    "roman": "bāǧwā́n",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "gardener"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%A7%D8%BA%D9%88%D8%A7%D9%86#Pashto"
+  },
+  {
+    "id": "psd-0204",
+    "word": "بالښت",
+    "roman": "bālə́x̌t",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "pillow"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%A7%D9%84%DA%9A%D8%AA#Pashto"
+  },
+  {
+    "id": "psd-0205",
+    "word": "بام",
+    "roman": "bām",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "top of the house; roof"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%A7%D9%85#Pashto"
+  },
+  {
+    "id": "psd-0206",
+    "word": "بانجان",
+    "roman": "bānjān",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "eggplant"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%A7%D9%86%D8%AC%D8%A7%D9%86#Pashto"
+  },
+  {
+    "id": "psd-0207",
+    "word": "بانجڼ",
+    "roman": "bānjáṇ",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "eggplant"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%A7%D9%86%D8%AC%DA%BC#Pashto"
+  },
+  {
+    "id": "psd-0208",
+    "word": "باندې",
+    "roman": "bā́nde",
+    "pos": "adv",
+    "posFa": "قید",
+    "gender": "",
+    "meaning": {
+      "en": "upon; above"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%A7%D9%86%D8%AF%DB%90#Pashto"
+  },
+  {
+    "id": "psd-0209",
+    "word": "بايلل",
+    "roman": "bāylə́l",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to lose"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%A7%D9%8A%D9%84%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0210",
+    "word": "باچا",
+    "roman": "bāčā́",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "king"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%A7%DA%86%D8%A7#Pashto"
+  },
+  {
+    "id": "psd-0211",
+    "word": "باڼه",
+    "roman": "bāṇə́",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "eyelash"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%A7%DA%BC%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0212",
+    "word": "بته",
+    "roman": "bə́ta",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "goose"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%AA%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0213",
+    "word": "بحث کول",
+    "roman": "báhəs kawə́l",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to discuss; to debate"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%AD%D8%AB%20%DA%A9%D9%88%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0214",
+    "word": "بحر",
+    "roman": "bahr",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "sea; meter, rhythm"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%AD%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-0215",
+    "word": "بخارا",
+    "roman": "buxārā",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "",
+    "meaning": {
+      "en": "Bukhara (a city in Uzbekistan)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%AE%D8%A7%D8%B1%D8%A7#Pashto"
+  },
+  {
+    "id": "psd-0216",
+    "word": "بخمل",
+    "roman": "baxmal",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "velvet"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%AE%D9%85%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0217",
+    "word": "بخښل",
+    "roman": "baxx̌ə́l",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to forgive"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%AE%DA%9A%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0218",
+    "word": "بخښنه",
+    "roman": "bəx̌ə́na",
+    "pos": "intj",
+    "posFa": "صوت",
+    "gender": "",
+    "meaning": {
+      "en": "sorry"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%AE%DA%9A%D9%86%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0219",
+    "word": "بخښنه",
+    "roman": "bəx̌ə́na",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "forgiveness"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%AE%DA%9A%D9%86%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0220",
+    "word": "بد",
+    "roman": "bəd",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "",
+    "meaning": {
+      "en": "bad"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%AF#Pashto"
+  },
+  {
+    "id": "psd-0221",
+    "word": "بد",
+    "roman": "bad",
+    "pos": "adv",
+    "posFa": "قید",
+    "gender": "",
+    "meaning": {
+      "en": "badly"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%AF#Pashto"
+  },
+  {
+    "id": "psd-0222",
+    "word": "بد خوب",
+    "roman": "bəd xob",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "nightmare, bad dream"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%AF%20%D8%AE%D9%88%D8%A8#Pashto"
+  },
+  {
+    "id": "psd-0223",
+    "word": "بدخواه",
+    "roman": "badxwáh",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "enemy, foe"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%AF%D8%AE%D9%88%D8%A7%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0224",
+    "word": "بدرو",
+    "roman": "bádru",
+    "pos": "name",
+    "posFa": "اسم خاص",
+    "gender": "",
+    "meaning": {
+      "en": "Bhadrapada (sixth month of the Vikrami calendar)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%AF%D8%B1%D9%88#Pashto"
+  },
+  {
+    "id": "psd-0225",
+    "word": "بدسترګی",
+    "roman": "badstə́rgay",
+    "pos": "adj",
+    "posFa": "صفت",
+    "gender": "masculine",
+    "meaning": {
+      "en": "shameless"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%AF%D8%B3%D8%AA%D8%B1%DA%AB%DB%8C#Pashto"
+  }
+]

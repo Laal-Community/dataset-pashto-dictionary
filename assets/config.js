@@ -4,33 +4,37 @@
  * مخزن، مسیر API و ظاهر پروژه تنظیم کنید.
  */
 window.DATASET_CONFIG = {
-  id: "project-name",
-  title: "نمونه مجموعه‌داده",
-  description: "این یک دیتاست آزمایشی است که برای نمایش امکانات قالب ساخته شده است. اطلاعات و رکوردها را با داده‌های واقعی پروژه خود جایگزین کنید.",
-  repository: "https://github.com/Laal-Community/dataset-template",
+  id: "pashto-dictionary",
+  title: "قاموس پښتو",
+  description: "یک API عمومی و رایگان از واژه‌های پشتو با نویسه‌گردانی لاتین، نوع دستوری، جنس و معنی انگلیسی، همراه با منبع هر مدخل",
+  repository: "https://github.com/Laal-Community/dataset-pashto-dictionary",
   publicBaseUrl: "https://laal-community.github.io",
   manifestUrl: "./api/manifest.json",
-  dataUrl: "./api/ProjectName",
-  recordsKey: "records",
-  pageSize: 4,
+  dataUrl: "./api/pashto-dictionary",
+  recordsKey: "entries",
+  pageSize: 25,
   locale: "fa",
   direction: "rtl",
   theme: {
-    background: "#f3eee5",
+    background: "#f8f0e8",
     surface: "#ffffff",
-    ink: "#242821",
-    muted: "#77796f",
-    accent: "#713c42",
-    accentSoft: "#efe3e2",
-    line: "#ded5c8",
-    code: "#292522"
+    ink: "#2b1d12",
+    muted: "#7f6a58",
+    accent: "#b4531f",
+    accentSoft: "#f6e2d3",
+    line: "#e6d5c4",
+    code: "#2a1c12"
   },
   fields: {
     id: { label: "شناسه", visible: true },
-    name: { label: "نام", visible: true },
-    category: { label: "دسته‌بندی", visible: true },
-    description: { label: "توضیحات", visible: true },
-    status: { label: "وضعیت", visible: true },
-    updatedAt: { label: "آخرین به‌روزرسانی", visible: true }
+    word: { label: "واژهٔ پشتو", visible: true },
+    roman: { label: "نویسه‌گردانی", visible: true },
+    pos: { label: "نوع (کد)", visible: false },
+    posFa: { label: "نوع دستوری", visible: true },
+    gender: { label: "جنس", visible: true },
+    meaning: { label: "معنی", visible: true },
+    status: { label: "وضعیت", visible: false },
+    sources: { label: "منابع", visible: false },
+    url: { label: "نشانی منبع", visible: false }
   }
 };

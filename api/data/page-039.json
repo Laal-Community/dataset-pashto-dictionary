@@ -1,0 +1,402 @@
+[
+  {
+    "id": "psd-0951",
+    "word": "منډه",
+    "roman": "mënḍa",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "a run"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D9%86%DA%89%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0952",
+    "word": "منی",
+    "roman": "mənay",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "Autumn"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D9%86%DB%8C#Pashto"
+  },
+  {
+    "id": "psd-0953",
+    "word": "مو",
+    "roman": "mō",
+    "pos": "pron",
+    "posFa": "ضمیر",
+    "gender": "",
+    "meaning": {
+      "en": "our (affixed form); your (affixed form, possessive of تاسو)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D9%88#Pashto"
+  },
+  {
+    "id": "psd-0954",
+    "word": "موج",
+    "roman": "",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "wave"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D9%88%D8%AC#Pashto"
+  },
+  {
+    "id": "psd-0955",
+    "word": "مور",
+    "roman": "mor",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "mother"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D9%88%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-0956",
+    "word": "موسيقي",
+    "roman": "musiqi",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "music"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D9%88%D8%B3%D9%8A%D9%82%D9%8A#Pashto"
+  },
+  {
+    "id": "psd-0957",
+    "word": "موقف",
+    "roman": "mawqíf",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "position, status, point of view"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D9%88%D9%82%D9%81#Pashto"
+  },
+  {
+    "id": "psd-0958",
+    "word": "موندل",
+    "roman": "mundël",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to find"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D9%88%D9%86%D8%AF%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0959",
+    "word": "موټک",
+    "roman": "muṭak",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "masturbation"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D9%88%D9%BC%DA%A9#Pashto"
+  },
+  {
+    "id": "psd-0960",
+    "word": "موټک وهل",
+    "roman": "Mūṭëk wëhël",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to masturbate"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D9%88%D9%BC%DA%A9%20%D9%88%D9%87%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0961",
+    "word": "موږ",
+    "roman": "muǵ",
+    "pos": "pron",
+    "posFa": "ضمیر",
+    "gender": "",
+    "meaning": {
+      "en": "we (plural first person)"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D9%88%DA%96#Pashto"
+  },
+  {
+    "id": "psd-0962",
+    "word": "موږک",
+    "roman": "múǵëk",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "mouse"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D9%88%DA%96%DA%A9#Pashto"
+  },
+  {
+    "id": "psd-0963",
+    "word": "مياشت",
+    "roman": "myâšt",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "month"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D9%8A%D8%A7%D8%B4%D8%AA#Pashto"
+  },
+  {
+    "id": "psd-0964",
+    "word": "ميليون",
+    "roman": "milyun",
+    "pos": "num",
+    "posFa": "عدد",
+    "gender": "",
+    "meaning": {
+      "en": "million"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D9%8A%D9%84%D9%8A%D9%88%D9%86#Pashto"
+  },
+  {
+    "id": "psd-0965",
+    "word": "مينه",
+    "roman": "mína",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "love"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D9%8A%D9%86%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0966",
+    "word": "مينه کول",
+    "roman": "mina kawël",
+    "pos": "verb",
+    "posFa": "فعل",
+    "gender": "",
+    "meaning": {
+      "en": "to love"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D9%8A%D9%86%D9%87%20%DA%A9%D9%88%D9%84#Pashto"
+  },
+  {
+    "id": "psd-0967",
+    "word": "ميېر",
+    "roman": "myer",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "sun"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D9%8A%DB%90%D8%B1#Pashto"
+  },
+  {
+    "id": "psd-0968",
+    "word": "مټ",
+    "roman": "mëṭ",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "arm"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D9%BC#Pashto"
+  },
+  {
+    "id": "psd-0969",
+    "word": "مټه",
+    "roman": "máṭa",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "dust, clay; pillar, column"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D9%BC%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0970",
+    "word": "مټونګى",
+    "roman": "mëṭungay",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "masculine",
+    "meaning": {
+      "en": "bastard, illegitimate child"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D9%BC%D9%88%D9%86%DA%AB%D9%89#Pashto"
+  },
+  {
+    "id": "psd-0971",
+    "word": "مځکه",
+    "roman": "mźəka",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "earth; soil; floor; territory"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%DA%81%DA%A9%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0972",
+    "word": "مچۍ",
+    "roman": "",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "",
+    "meaning": {
+      "en": "bee"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%DA%86%DB%8D#Pashto"
+  },
+  {
+    "id": "psd-0973",
+    "word": "مړانه",
+    "roman": "maṛā́na",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "courage, valor, bravery, heroism; maturity, virility; generosity, magnanimity"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%DA%93%D8%A7%D9%86%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0974",
+    "word": "مړه",
+    "roman": "mëṛa",
+    "pos": "intj",
+    "posFa": "صوت",
+    "gender": "",
+    "meaning": {
+      "en": "dude; A term of address for man"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%DA%93%D9%87#Pashto"
+  },
+  {
+    "id": "psd-0975",
+    "word": "مړکونه",
+    "roman": "məṛkawə́na",
+    "pos": "noun",
+    "posFa": "اسم",
+    "gender": "feminine",
+    "meaning": {
+      "en": "murder, assassination"
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D9%85%DA%93%DA%A9%D9%88%D9%86%D9%87#Pashto"
+  }
+]

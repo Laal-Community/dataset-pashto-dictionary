@@ -7,6 +7,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "جنگ؛ دعوا",
       "en": "fight"
     },
     "status": "sourced",
@@ -23,6 +24,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "جنگ به راه انداختن؛ جنگیدن",
       "en": "to wage war; to fight"
     },
     "status": "sourced",
@@ -39,6 +41,7 @@
     "posFa": "اسم خاص",
     "gender": "feminine",
     "meaning": {
+      "fa": "نام حرف ششم الفبای پشتو (ج)",
       "en": "The name of the sixth letter of the Pashto alphabet (ج)"
     },
     "status": "sourced",
@@ -55,6 +58,7 @@
     "posFa": "اسم خاص",
     "gender": "feminine",
     "meaning": {
+      "fa": "جیبوتی (کشوری در شرق افریقا؛ نام رسمی: جمهوری جیبوتی)",
       "en": "Country in Eastern Africa, official name: Republic of Djibouti"
     },
     "status": "sourced",
@@ -71,6 +75,7 @@
     "posFa": "حرف",
     "gender": "",
     "meaning": {
+      "fa": "حرف یازدهم الفبای پشتو",
       "en": "The eleventh letter of the Pashto alphabet, written in the Arabic script; preceded by څ and followed by خ."
     },
     "status": "sourced",
@@ -87,6 +92,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "حاصل؛ محصول",
       "en": "harvest, crop"
     },
     "status": "sourced",
@@ -103,6 +109,7 @@
     "posFa": "اسم خاص",
     "gender": "",
     "meaning": {
+      "fa": "نام مردانه، حامد، از عربی",
       "en": "a male given name, Hamid, from Arabic"
     },
     "status": "sourced",
@@ -119,6 +126,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "حضور؛ لقب احترام‌آمیز",
       "en": "presence; Honorific"
     },
     "status": "sourced",
@@ -135,6 +143,7 @@
     "posFa": "اسم خاص",
     "gender": "",
     "meaning": {
+      "fa": "حلب (مرکز ولایت حلب، سوریه)؛ حلب (ولایتی در سوریه)",
       "en": "Aleppo (the capital city of Aleppo governorate, Syria); Aleppo (a governorate of Syria)"
     },
     "status": "sourced",
@@ -151,6 +160,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "حوض؛ مخزن آب",
       "en": "reservoir"
     },
     "status": "sourced",
@@ -167,6 +177,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "حکومت",
       "en": "government"
     },
     "status": "sourced",
@@ -183,6 +194,7 @@
     "posFa": "حرف",
     "gender": "",
     "meaning": {
+      "fa": "حرف دوازدهم الفبای پشتو",
       "en": "The twelfth letter of the Pashto alphabet, written in the Arabic script; preceded by ح and followed by د."
     },
     "status": "sourced",
@@ -199,6 +211,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "خارش",
       "en": "itch, itching"
     },
     "status": "sourced",
@@ -215,6 +228,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "خام، ناپخته (خوراک)؛ خامه (سرک)؛ نارس (میوه)",
       "en": "raw, uncooked (of food); unpaved (of a road); unripe (of fruit)"
     },
     "status": "sourced",
@@ -231,6 +245,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "خاک، زمین؛ گرد، خاک‌وخل؛ گِل",
       "en": "soil, land; dust, dirt; clay"
     },
     "status": "sourced",
@@ -247,6 +262,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "کلمه؛ گفت‌وگو، صحبت؛ موضوع، مسئله، مشکل",
       "en": "word; conversation, talk; matter, question, problem"
     },
     "status": "sourced",
@@ -263,6 +279,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "پیراهن؛ کمیس",
       "en": "shirt; kamees"
     },
     "status": "sourced",
@@ -279,6 +296,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "بالا رفتن",
       "en": "to climb"
     },
     "status": "sourced",
@@ -295,6 +313,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "شرق",
       "en": "east"
     },
     "status": "sourced",
@@ -311,6 +330,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "خدا",
       "en": "God"
     },
     "status": "sourced",
@@ -327,6 +347,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "خشونت؛ بی‌ادبی",
       "en": "harshness; rudeness"
     },
     "status": "sourced",
@@ -343,6 +364,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "غمگین؛ غم",
       "en": "sad, sadness"
     },
     "status": "sourced",
@@ -359,6 +381,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "خلافت",
       "en": "caliphate"
     },
     "status": "sourced",
@@ -375,6 +398,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "خلیج",
       "en": "gulf"
     },
     "status": "sourced",
@@ -391,6 +415,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "گال؛ سبوس برنج",
       "en": "rice millet; rice bran"
     },
     "status": "sourced",

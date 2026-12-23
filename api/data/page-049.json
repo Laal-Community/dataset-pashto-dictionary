@@ -7,6 +7,7 @@
     "posFa": "اسم خاص",
     "gender": "masculine",
     "meaning": {
+      "fa": "پاکستان (کشوری در جنوب آسیا)",
       "en": "Pakistan (a country in South Asia)"
     },
     "status": "sourced",
@@ -23,6 +24,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "برگ؛ کاغذ؛ ورق",
       "en": "leaf; paper; sheet"
     },
     "status": "sourced",
@@ -39,6 +41,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "به پایان رسیدن، تمام شدن",
       "en": "to end, to finish"
     },
     "status": "sourced",
@@ -55,6 +58,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "عزت؛ احترام",
       "en": "honour; respect"
     },
     "status": "sourced",
@@ -71,6 +75,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "مرغابی نر؛ شکل مذکر پتخه",
       "en": "drake; masculine form of پتخه"
     },
     "status": "sourced",
@@ -87,6 +92,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "مرغابی",
       "en": "duck"
     },
     "status": "sourced",
@@ -103,6 +109,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "پروانهٔ شب",
       "en": "moth"
     },
     "status": "sourced",
@@ -119,6 +126,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "آشپزی",
       "en": "cooking"
     },
     "status": "sourced",
@@ -135,6 +143,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "پختن",
       "en": "to cook"
     },
     "status": "sourced",
@@ -151,6 +160,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "پختن",
       "en": "to cook"
     },
     "status": "sourced",
@@ -167,6 +177,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "پخته شدن؛ پخته و رسیده شدن",
       "en": "to be cooked; to become matured"
     },
     "status": "sourced",
@@ -183,6 +194,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "مقایسه",
       "en": "comparison"
     },
     "status": "sourced",
@@ -199,6 +211,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "تنبان؛ شلوار",
       "en": "trousers; shalwar"
     },
     "status": "sourced",
@@ -215,6 +228,7 @@
     "posFa": "صفت",
     "gender": "masculine",
     "meaning": {
+      "fa": "دراز کشیده",
       "en": "lying"
     },
     "status": "sourced",
@@ -231,6 +245,7 @@
     "posFa": "اسم خاص",
     "gender": "masculine",
     "meaning": {
+      "fa": "ثریا، پروین",
       "en": "Pleiades"
     },
     "status": "sourced",
@@ -247,6 +262,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "کاه، پوشال",
       "en": "straw, thatch"
     },
     "status": "sourced",
@@ -263,6 +279,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "فرشته",
       "en": "angel"
     },
     "status": "sourced",
@@ -279,6 +296,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "طایفه",
       "en": "clan"
     },
     "status": "sourced",
@@ -295,6 +313,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "پرهیز، خودداری",
       "en": "avoidance, abstinence"
     },
     "status": "sourced",
@@ -311,6 +330,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "ترک کردن، رها کردن، گذاشتن، دست کشیدن؛ گذاشتن که بگذرد، آزاد کردن؛ اجازه دادن",
       "en": "to leave, abandon, desert, give up; to let pass, let go, release; to allow, permit"
     },
     "status": "sourced",
@@ -327,6 +347,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "تصمیم",
       "en": "decision"
     },
     "status": "sourced",
@@ -343,6 +364,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "پسته",
       "en": "pistachio"
     },
     "status": "sourced",
@@ -359,6 +381,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "بهار",
       "en": "spring"
     },
     "status": "sourced",
@@ -375,6 +398,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "قوچ، گوسفند",
       "en": "ram, sheep"
     },
     "status": "sourced",
@@ -391,6 +415,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "گوسفند",
       "en": "sheep"
     },
     "status": "sourced",

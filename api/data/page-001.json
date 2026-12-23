@@ -7,6 +7,7 @@
     "posFa": "حرف",
     "gender": "",
     "meaning": {
+      "fa": "الف با مد، شکلی از ا، حرف اول الفبای پشتو",
       "en": "alif with madda, a form of ا, the first letter of the Pashto alphabet"
     },
     "status": "sourced",
@@ -23,6 +24,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "آب‌پاشی، آبیاری",
       "en": "watering, irrigation"
     },
     "status": "sourced",
@@ -39,6 +41,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "نفوس؛ آبادانی، رفاه؛ ساختمان‌سازی",
       "en": "population; prosperity, wellbeing; construction"
     },
     "status": "sourced",
@@ -55,6 +58,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "ذخیرهٔ آب، آب‌انبار",
       "en": "reservoir"
     },
     "status": "sourced",
@@ -71,6 +75,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "کاریز، مجرای آب",
       "en": "aqueduct"
     },
     "status": "sourced",
@@ -87,6 +92,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "دره، آب‌کند",
       "en": "ravine"
     },
     "status": "sourced",
@@ -103,6 +109,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "خشت پخته",
       "en": "brick (baked in a kiln)"
     },
     "status": "sourced",
@@ -119,6 +126,7 @@
     "posFa": "صفت",
     "gender": "masculine",
     "meaning": {
+      "fa": "اصلی؛ واقعی",
       "en": "original; real"
     },
     "status": "sourced",
@@ -135,6 +143,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "اصلی؛ واقعی",
       "en": "original; real"
     },
     "status": "sourced",
@@ -151,6 +160,7 @@
     "posFa": "اسم خاص",
     "gender": "",
     "meaning": {
+      "fa": "اَسو (ماه هفتم تقویم بکرمی)",
       "en": "Aswayuja (seventh month of the Vikrami calendar)"
     },
     "status": "sourced",
@@ -167,6 +177,7 @@
     "posFa": "اسم خاص",
     "gender": "masculine",
     "meaning": {
+      "fa": "آلمان (کشوری در اروپای مرکزی)",
       "en": "Germany (a country in Central Europe)"
     },
     "status": "sourced",
@@ -183,6 +194,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "انبه",
       "en": "mango"
     },
     "status": "sourced",
@@ -199,6 +211,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "آمیزش، مخلوط",
       "en": "blending, mixture"
     },
     "status": "sourced",
@@ -215,6 +228,7 @@
     "posFa": "صوت",
     "gender": "",
     "meaning": {
+      "fa": "آه",
       "en": "ah"
     },
     "status": "sourced",
@@ -231,6 +245,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "آه، دم سرد",
       "en": "sigh"
     },
     "status": "sourced",
@@ -247,6 +262,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "آهن (فلز)",
       "en": "iron (metal)"
     },
     "status": "sourced",
@@ -263,6 +279,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "آهنگ، نوا، لحن؛ صدا؛ لحن، آهنگ کلام",
       "en": "melody, musical theme, tune; sounding, sound; tone, intonation"
     },
     "status": "sourced",
@@ -279,6 +296,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "آهو؛ بز کوهی؛ غزال",
       "en": "antelope; wild goat; gazelle"
     },
     "status": "sourced",
@@ -295,6 +313,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "اوری، شرشم؛ کلزا",
       "en": "mustard; colza, coleseed"
     },
     "status": "sourced",
@@ -311,6 +330,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "آواز، صدا؛ شایعه، گپ، گفتگو",
       "en": "voice, sound; rumor, talk, talking"
     },
     "status": "sourced",
@@ -327,6 +347,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "آیت (قرآن)",
       "en": "verse (of the Qur'an)"
     },
     "status": "sourced",
@@ -343,6 +364,7 @@
     "posFa": "اسم خاص",
     "gender": "masculine",
     "meaning": {
+      "fa": "آیرلند",
       "en": "Ireland"
     },
     "status": "sourced",
@@ -359,6 +381,7 @@
     "posFa": "حرف",
     "gender": "",
     "meaning": {
+      "fa": "حرف چهل‌وپنجم و آخر الفبای پشتو",
       "en": "The forty-fifth and last letter of the Pashto alphabet, written in the Arabic script; preceded by ۍ."
     },
     "status": "sourced",
@@ -375,6 +398,7 @@
     "posFa": "پسوند",
     "gender": "",
     "meaning": {
+      "fa": "پسوند سازندهٔ فعل دوم‌شخص جمع",
       "en": "forms the second-person plural verb ending"
     },
     "status": "sourced",
@@ -391,6 +415,7 @@
     "posFa": "حرف",
     "gender": "",
     "meaning": {
+      "fa": "حرف اول الفبای پشتو",
       "en": "The first letter of the Pashto alphabet, written in the Arabic script; followed by ب."
     },
     "status": "sourced",

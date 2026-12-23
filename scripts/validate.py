@@ -58,8 +58,9 @@ def main():
             err(f"{eid}: unknown gender {e.get('gender')}")
         if e.get("status") not in STATUSES:
             err(f"{eid}: unknown status {e.get('status')}")
-        if not (e.get("meaning") or {}).get("en"):
-            err(f"{eid}: empty meaning.en")
+        for lang in ("fa", "en"):
+            if not (e.get("meaning") or {}).get(lang):
+                err(f"{eid}: empty meaning.{lang}")
         srcs = e.get("sources") or []
         if not srcs:
             err(f"{eid}: no sources")

@@ -7,6 +7,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "گوساله",
       "en": "calf"
     },
     "status": "sourced",
@@ -23,6 +24,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "دلاور، بی‌باک؛ وطن‌دوست؛ سرباز",
       "en": "a bold spirit, a daredevil; a patriot; a soldier"
     },
     "status": "sourced",
@@ -39,6 +41,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "رهبر، سر، رئیس، فرمانده نظامی؛ سردار، شهزاده",
       "en": "leader, head, chief, military commander; Sardar, prince"
     },
     "status": "sourced",
@@ -55,6 +58,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "خرچنگ؛ سرطان (بیماری)؛ برج سرطان، سرطان (ماه چهارم تقویم شمسی)",
       "en": "crawfish, crayfish, crab; cancer, carcinoma; Cancer (the constellation), saratan (fourth month of the solar calendar)"
     },
     "status": "sourced",
@@ -71,6 +75,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "زین",
       "en": "saddle"
     },
     "status": "sourced",
@@ -87,6 +92,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "شورشی، یاغی، متمرد، آشوبگر",
       "en": "rebel, insurgent, mutineer, rioter"
     },
     "status": "sourced",
@@ -103,6 +109,7 @@
     "posFa": "حرف اضافهٔ پسین",
     "gender": "",
     "meaning": {
+      "fa": "با",
       "en": "with"
     },
     "status": "sourced",
@@ -119,6 +126,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "سرود، آهنگ",
       "en": "song, melody"
     },
     "status": "sourced",
@@ -135,6 +143,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "سرو",
       "en": "cypress"
     },
     "status": "sourced",
@@ -151,6 +160,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "سارنده، سازی از خانوادهٔ ویول، ویولن، کمانچه؛ چنگ",
       "en": "a musical instrument of the viol family, violin, fiddle; lyre"
     },
     "status": "sourced",
@@ -167,6 +177,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "سرک، راه؛ جاده",
       "en": "road; street"
     },
     "status": "sourced",
@@ -183,6 +194,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "حکومت، دولت؛ املاک، دارایی؛ ناحیه‌ای متشکل از چند قبیله؛ سرکرده، رهبر",
       "en": "government; estate, holdings; a district made up of several tribes; chief, leader"
     },
     "status": "sourced",
@@ -199,6 +211,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "هم‌مرز، همسایه؛ دارای مرز مشترک؛ هم‌جوار",
       "en": "conterminal, neighbouring; having the same boundaries; bordering on"
     },
     "status": "sourced",
@@ -215,6 +228,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "سریش، چسپ",
       "en": "glue"
     },
     "status": "sourced",
@@ -231,6 +245,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "تیغهٔ قلبه، سپار",
       "en": "plowshare"
     },
     "status": "sourced",
@@ -247,6 +262,7 @@
     "posFa": "عدد",
     "gender": "",
     "meaning": {
+      "fa": "صد",
       "en": "hundred"
     },
     "status": "sourced",
@@ -263,6 +279,7 @@
     "posFa": "اسم خاص",
     "gender": "",
     "meaning": {
+      "fa": "سیلت (شهری و مرکز ایالت سیلت در بنگله‌دیش)؛ ولسوالی سیلت (ناحیه‌ای در بنگله‌دیش)؛ ایالت سیلت (بخشی از بنگله‌دیش)",
       "en": "Sylhet (a city, a divisional capital in Sylhet Division, Bangladesh); Sylhet District (a district of Bangladesh); Sylhet Division (a division of Bangladesh)"
     },
     "status": "sourced",
@@ -279,6 +296,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "سطل، دلو؛ ماه یازدهم تقویم هجری شمسی پشتو، برابر با دلو در افغانستان (بهمن در ایران)",
       "en": "bucket; pail; The 11th month of the Pashto Solar Hijri calendar, equivalent to بهمن: Bahman in Iran, and دلو in Afghanistan"
     },
     "status": "sourced",
@@ -295,6 +313,7 @@
     "posFa": "صفت",
     "gender": "masculine",
     "meaning": {
+      "fa": "درست، مناسب، صحیح",
       "en": "right, proper, correct"
     },
     "status": "sourced",
@@ -311,6 +330,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "بحر، اقیانوس",
       "en": "ocean"
     },
     "status": "sourced",
@@ -327,6 +347,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "گاومیش",
       "en": "buffalo"
     },
     "status": "sourced",
@@ -343,6 +364,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "سهم",
       "en": "share"
     },
     "status": "sourced",
@@ -359,6 +381,7 @@
     "posFa": "صفت",
     "gender": "masculine",
     "meaning": {
+      "fa": "سرخ",
       "en": "red"
     },
     "status": "sourced",
@@ -375,6 +398,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "شغال",
       "en": "jackal"
     },
     "status": "sourced",
@@ -391,6 +415,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "سرنا، سازی بادی همانند کلارینت یا شهنای",
       "en": "musical instrument in the woodwind family, similar to a clarinet, shawm or oboe"
     },
     "status": "sourced",

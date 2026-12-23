@@ -7,6 +7,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "بازو؛ چوب دراز پهلوی چارپایی",
       "en": "arm; a wooden long and rigid object on each of the four sides of a simple cot bed"
     },
     "status": "sourced",
@@ -23,6 +24,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "باغ",
       "en": "garden"
     },
     "status": "sourced",
@@ -39,6 +41,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "باغبان",
       "en": "gardener"
     },
     "status": "sourced",
@@ -55,6 +58,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "بالشت",
       "en": "pillow"
     },
     "status": "sourced",
@@ -71,6 +75,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "بام؛ سقف",
       "en": "top of the house; roof"
     },
     "status": "sourced",
@@ -87,6 +92,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "بادنجان سیاه",
       "en": "eggplant"
     },
     "status": "sourced",
@@ -103,6 +109,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "بادنجان سیاه",
       "en": "eggplant"
     },
     "status": "sourced",
@@ -119,6 +126,7 @@
     "posFa": "قید",
     "gender": "",
     "meaning": {
+      "fa": "بر، روی؛ بالا",
       "en": "upon; above"
     },
     "status": "sourced",
@@ -135,6 +143,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "باختن، گم کردن",
       "en": "to lose"
     },
     "status": "sourced",
@@ -151,6 +160,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "پادشاه",
       "en": "king"
     },
     "status": "sourced",
@@ -167,6 +177,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "مژه",
       "en": "eyelash"
     },
     "status": "sourced",
@@ -183,6 +194,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "قاز",
       "en": "goose"
     },
     "status": "sourced",
@@ -199,6 +211,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "بحث کردن؛ مناظره کردن",
       "en": "to discuss; to debate"
     },
     "status": "sourced",
@@ -215,6 +228,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "بحر؛ وزن، بحر (شعر)",
       "en": "sea; meter, rhythm"
     },
     "status": "sourced",
@@ -231,6 +245,7 @@
     "posFa": "اسم خاص",
     "gender": "",
     "meaning": {
+      "fa": "بخارا (شهری در ازبکستان)",
       "en": "Bukhara (a city in Uzbekistan)"
     },
     "status": "sourced",
@@ -247,6 +262,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "مخمل",
       "en": "velvet"
     },
     "status": "sourced",
@@ -263,6 +279,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "بخشیدن",
       "en": "to forgive"
     },
     "status": "sourced",
@@ -279,6 +296,7 @@
     "posFa": "صوت",
     "gender": "",
     "meaning": {
+      "fa": "ببخشید",
       "en": "sorry"
     },
     "status": "sourced",
@@ -295,6 +313,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "بخشش",
       "en": "forgiveness"
     },
     "status": "sourced",
@@ -311,6 +330,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "بد",
       "en": "bad"
     },
     "status": "sourced",
@@ -327,6 +347,7 @@
     "posFa": "قید",
     "gender": "",
     "meaning": {
+      "fa": "به بدی",
       "en": "badly"
     },
     "status": "sourced",
@@ -343,6 +364,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "خواب بد، کابوس",
       "en": "nightmare, bad dream"
     },
     "status": "sourced",
@@ -359,6 +381,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "دشمن",
       "en": "enemy, foe"
     },
     "status": "sourced",
@@ -375,6 +398,7 @@
     "posFa": "اسم خاص",
     "gender": "",
     "meaning": {
+      "fa": "بدرو (ماه ششم تقویم بکرمی)",
       "en": "Bhadrapada (sixth month of the Vikrami calendar)"
     },
     "status": "sourced",
@@ -391,6 +415,7 @@
     "posFa": "صفت",
     "gender": "masculine",
     "meaning": {
+      "fa": "بی‌حیا",
       "en": "shameless"
     },
     "status": "sourced",

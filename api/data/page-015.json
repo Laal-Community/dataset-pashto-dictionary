@@ -7,6 +7,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "طوطی",
       "en": "parrot"
     },
     "status": "sourced",
@@ -23,6 +24,7 @@
     "posFa": "صفت",
     "gender": "masculine",
     "meaning": {
+      "fa": "گرم؛ داغ",
       "en": "hot, warm"
     },
     "status": "sourced",
@@ -39,6 +41,7 @@
     "posFa": "صفت",
     "gender": "feminine",
     "meaning": {
+      "fa": "گرم؛ داغ",
       "en": "hot, warm"
     },
     "status": "sourced",
@@ -55,6 +58,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "گرمی؛ درجهٔ حرارت",
       "en": "heat; temperature"
     },
     "status": "sourced",
@@ -71,6 +75,7 @@
     "posFa": "صفت",
     "gender": "masculine",
     "meaning": {
+      "fa": "سیاه",
       "en": "black"
     },
     "status": "sourced",
@@ -87,6 +92,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "تولد؛ زایش",
       "en": "birth"
     },
     "status": "sourced",
@@ -103,6 +109,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "نی؛ شپیلک",
       "en": "flute"
     },
     "status": "sourced",
@@ -119,6 +126,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "ریختن",
       "en": "to pour"
     },
     "status": "sourced",
@@ -135,6 +143,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "طوفان",
       "en": "a storm"
     },
     "status": "sourced",
@@ -151,6 +160,7 @@
     "posFa": "اسم خاص",
     "gender": "feminine",
     "meaning": {
+      "fa": "تیرانا (پایتخت و بزرگ‌ترین شهر البانیا)",
       "en": "Tirana (the capital and largest city of Albania)"
     },
     "status": "sourced",
@@ -167,6 +177,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "تیپی، خیمهٔ مخروطی‌شکل",
       "en": "teepee, a cone-shaped tent"
     },
     "status": "sourced",
@@ -183,6 +194,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "سوال؛ پرسش",
       "en": "question"
     },
     "status": "sourced",
@@ -199,6 +211,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "بستن",
       "en": "to tie"
     },
     "status": "sourced",
@@ -215,6 +228,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "دکمه؛ کلید",
       "en": "button, key"
     },
     "status": "sourced",
@@ -231,6 +245,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "تاریکی؛ شب؛ نادانی",
       "en": "darkness; night; ignorance"
     },
     "status": "sourced",
@@ -247,6 +262,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "اشتباه کردن؛ خطا کردن؛ نادیده گرفتن",
       "en": "to be mistaken; to err, to error; to overlook"
     },
     "status": "sourced",
@@ -263,6 +279,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "اشتباه؛ غلطی",
       "en": "mistake"
     },
     "status": "sourced",
@@ -279,6 +296,7 @@
     "posFa": "صفت",
     "gender": "masculine",
     "meaning": {
+      "fa": "تیز",
       "en": "sharp"
     },
     "status": "sourced",
@@ -295,6 +313,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "تیلفون",
       "en": "telephone"
     },
     "status": "sourced",
@@ -311,6 +330,7 @@
     "posFa": "حرف",
     "gender": "",
     "meaning": {
+      "fa": "حرف ششم الفبای پشتو",
       "en": "The sixth letter of the Pashto alphabet, written in the Arabic script; preceded by ټ and followed by ج."
     },
     "status": "sourced",
@@ -327,6 +347,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "ثانیه",
       "en": "second (unit of time)"
     },
     "status": "sourced",
@@ -343,6 +364,7 @@
     "posFa": "حرف",
     "gender": "",
     "meaning": {
+      "fa": "حرف هفتم الفبای پشتو",
       "en": "The seventh letter of the Pashto alphabet, written in the Arabic script; preceded by ث and followed by ځ."
     },
     "status": "sourced",
@@ -359,6 +381,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "جادوگر",
       "en": "magician"
     },
     "status": "sourced",
@@ -375,6 +398,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "جاروکش",
       "en": "sweeper"
     },
     "status": "sourced",
@@ -391,6 +415,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "جام؛ پیاله",
       "en": "cup, goblet"
     },
     "status": "sourced",

@@ -7,6 +7,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "پشتون (قوم)",
       "en": "Pashtun (ethnic group)"
     },
     "status": "sourced",
@@ -23,6 +24,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "لنگ؛ پای",
       "en": "leg; foot"
     },
     "status": "sourced",
@@ -39,6 +41,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "پِکان؛ مغز پکان",
       "en": "pecan; pecannuts"
     },
     "status": "sourced",
@@ -55,6 +58,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "لنگی، دستار",
       "en": "turban"
     },
     "status": "sourced",
@@ -71,6 +75,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "پیرو؛ ساقه",
       "en": "follower; stem"
     },
     "status": "sourced",
@@ -87,6 +92,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "فیل",
       "en": "elephant"
     },
     "status": "sourced",
@@ -103,6 +109,7 @@
     "posFa": "اسم خاص",
     "gender": "feminine",
     "meaning": {
+      "fa": "نام حرف سوم الفبای پشتو، پ",
       "en": "Name of the third letter of Pashto alphabet پ"
     },
     "status": "sourced",
@@ -119,6 +126,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "خریدن",
       "en": "to buy"
     },
     "status": "sourced",
@@ -135,6 +143,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "لبه، قله، نوک",
       "en": "ledge, pinnacle, peak"
     },
     "status": "sourced",
@@ -151,6 +160,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "خم، پیچ، چرخش، کجی، پیچ (آهنی)؛ اسهال خونی",
       "en": "bend, twist, turn, crookedness, screw; dysentery"
     },
     "status": "sourced",
@@ -167,6 +177,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "قرن، سده",
       "en": "century"
     },
     "status": "sourced",
@@ -183,6 +194,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "دانستن؛ آگاه بودن؛ آشنا بودن؛ شناختن؛ تشخیص دادن",
       "en": "to know; to be aware; to know, to be acquainted with; to recognize; to identify"
     },
     "status": "sourced",
@@ -199,6 +211,7 @@
     "posFa": "اسم خاص",
     "gender": "masculine",
     "meaning": {
+      "fa": "پشاور (شهر و مرکز خیبر پښتونخوا، پاکستان)",
       "en": "Peshawar (a city, the capital of Khyber Pakhtunkhwa, Pakistan)"
     },
     "status": "sourced",
@@ -215,6 +228,7 @@
     "posFa": "حرف",
     "gender": "",
     "meaning": {
+      "fa": "حرف هشتم الفبای پشتو",
       "en": "The eighth letter of the Pashto alphabet, written in the Arabic script; preceded by ج and followed by چ."
     },
     "status": "sourced",
@@ -231,6 +245,7 @@
     "posFa": "صوت",
     "gender": "",
     "meaning": {
+      "fa": "قربان، عزیز",
       "en": "dear"
     },
     "status": "sourced",
@@ -247,6 +262,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "خود؛ جان",
       "en": "self; life"
     },
     "status": "sourced",
@@ -263,6 +279,7 @@
     "posFa": "ضمیر",
     "gender": "",
     "meaning": {
+      "fa": "خود، خویشتن",
       "en": "oneself"
     },
     "status": "sourced",
@@ -279,6 +296,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "جای",
       "en": "place"
     },
     "status": "sourced",
@@ -295,6 +313,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "شکلی از ځغلول",
       "en": "of ځغلول."
     },
     "status": "sourced",
@@ -311,6 +330,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "دویدن",
       "en": "to run"
     },
     "status": "sourced",
@@ -327,6 +347,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "بار، دفعه؛ درخشش، روشنی؛ برق",
       "en": "time (an instance or occurrence); refulgence (a light,ray, brightness); sparkle"
     },
     "status": "sourced",
@@ -343,6 +364,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "جوان",
       "en": "young"
     },
     "status": "sourced",
@@ -359,6 +381,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "زمین؛ خاک؛ فرش، کف؛ قلمرو",
       "en": "earth; soil; floor; territory"
     },
     "status": "sourced",
@@ -375,6 +398,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "جغرافیه",
       "en": "geography"
     },
     "status": "sourced",
@@ -391,6 +415,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "تأخیر، معطلی",
       "en": "delay"
     },
     "status": "sourced",

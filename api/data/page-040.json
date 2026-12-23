@@ -7,6 +7,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "نان",
       "en": "bread"
     },
     "status": "sourced",
@@ -23,6 +24,7 @@
     "posFa": "صوت",
     "gender": "",
     "meaning": {
+      "fa": "او دختر (خطاب به زن)",
       "en": "a (feminine) dude, dudess; A term of address for woman"
     },
     "status": "sourced",
@@ -39,6 +41,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "موش صحرایی، موش کلان کشتزار؛ ماهیچهٔ ساق پا",
       "en": "rat, large field mouse; calf (of the leg)"
     },
     "status": "sourced",
@@ -55,6 +58,7 @@
     "posFa": "حرف ربط",
     "gender": "",
     "meaning": {
+      "fa": "مگر، اما، ولی",
       "en": "but, yet, however"
     },
     "status": "sourced",
@@ -71,6 +75,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "سیب",
       "en": "apple"
     },
     "status": "sourced",
@@ -87,6 +92,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "ماه",
       "en": "month"
     },
     "status": "sourced",
@@ -103,6 +109,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "میرزا، کاتب",
       "en": "clerk"
     },
     "status": "sourced",
@@ -119,6 +126,7 @@
     "posFa": "ضمیر",
     "gender": "",
     "meaning": {
+      "fa": "ـم (ضمیر متصل ملکی اول شخص مفرد)",
       "en": "my (affixed form)"
     },
     "status": "sourced",
@@ -135,6 +143,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "مترو، قطار زیرزمینی",
       "en": "metro, subway"
     },
     "status": "sourced",
@@ -151,6 +160,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "میتود، روش",
       "en": "method"
     },
     "status": "sourced",
@@ -167,6 +177,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "میخ",
       "en": "nail"
     },
     "status": "sourced",
@@ -183,6 +194,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "میز",
       "en": "table"
     },
     "status": "sourced",
@@ -199,6 +211,7 @@
     "posFa": "صفت",
     "gender": "masculine",
     "meaning": {
+      "fa": "مقیم، مسکون",
       "en": "settled"
     },
     "status": "sourced",
@@ -215,6 +228,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "مقیم ساختن؛ جای‌بجا کردن",
       "en": "to settle; to cause to take up residence"
     },
     "status": "sourced",
@@ -231,6 +245,7 @@
     "posFa": "اسم خاص",
     "gender": "feminine",
     "meaning": {
+      "fa": "مکسیکو",
       "en": "Mexico (a country in North America)"
     },
     "status": "sourced",
@@ -247,6 +262,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "عناب کلان",
       "en": "a large jujube"
     },
     "status": "sourced",
@@ -263,6 +279,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "مهمان",
       "en": "guest"
     },
     "status": "sourced",
@@ -279,6 +296,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "میله",
       "en": "a fair"
     },
     "status": "sourced",
@@ -295,6 +313,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "تاک؛ انگور",
       "en": "vine; grape"
     },
     "status": "sourced",
@@ -311,6 +330,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "وطن، خانه، جای بود و باش",
       "en": "country, home(land), dwelling place"
     },
     "status": "sourced",
@@ -327,6 +347,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "دستاس؛ آسیاب دستی",
       "en": "handmill; quern"
     },
     "status": "sourced",
@@ -343,6 +364,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "اسپچه، یابوی کوچک",
       "en": "pony"
     },
     "status": "sourced",
@@ -359,6 +381,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "شوهر",
       "en": "husband"
     },
     "status": "sourced",
@@ -375,6 +398,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "گاومیش",
       "en": "buffalo"
     },
     "status": "sourced",
@@ -391,6 +415,7 @@
     "posFa": "حرف",
     "gender": "",
     "meaning": {
+      "fa": "حرف سی‌وششم الفبای پشتو",
       "en": "The thirty-sixth letter of the Pashto alphabet, written in the Arabic script; preceded by م and followed by ڼ."
     },
     "status": "sourced",

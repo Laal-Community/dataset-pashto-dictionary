@@ -7,6 +7,7 @@
     "posFa": "اسم خاص",
     "gender": "",
     "meaning": {
+      "fa": "سوریه (کشوری در غرب آسیا در خاورمیانه)",
       "en": "Syria (a country in West Asia in the Middle East)"
     },
     "status": "sourced",
@@ -23,6 +24,7 @@
     "posFa": "اسم خاص",
     "gender": "",
     "meaning": {
+      "fa": "سومالیا (کشوری در شرق افریقا، در شاخ افریقا)",
       "en": "Somalia (a country in East Africa, in the Horn of Africa)"
     },
     "status": "sourced",
@@ -39,6 +41,7 @@
     "posFa": "اسم خاص",
     "gender": "masculine",
     "meaning": {
+      "fa": "سومر",
       "en": "Sumer"
     },
     "status": "sourced",
@@ -55,6 +58,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "چکش",
       "en": "hammer"
     },
     "status": "sourced",
@@ -71,6 +75,7 @@
     "posFa": "اسم خاص",
     "gender": "",
     "meaning": {
+      "fa": "سودان (کشوری در شمال و شرق افریقا)",
       "en": "Sudan (a country in North Africa and East Africa)"
     },
     "status": "sourced",
@@ -87,6 +92,7 @@
     "posFa": "صفت",
     "gender": "masculine",
     "meaning": {
+      "fa": "سرد، یخ",
       "en": "cold"
     },
     "status": "sourced",
@@ -103,6 +109,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "خرگوش",
       "en": "rabbit"
     },
     "status": "sourced",
@@ -119,6 +126,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "خرگوش",
       "en": "rabbit"
     },
     "status": "sourced",
@@ -135,6 +143,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "جنوب",
       "en": "south"
     },
     "status": "sourced",
@@ -151,6 +160,7 @@
     "posFa": "اسم خاص",
     "gender": "",
     "meaning": {
+      "fa": "کوریای جنوبی (کشوری در شرق آسیا، در بخش جنوبی شبه‌جزیرهٔ کوریا)",
       "en": "South Korea (a country in East Asia, comprising the southern part of the Korean Peninsula)"
     },
     "status": "sourced",
@@ -167,6 +177,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "سیاست",
       "en": "politics"
     },
     "status": "sourced",
@@ -183,6 +194,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "سیاسی",
       "en": "political"
     },
     "status": "sourced",
@@ -199,6 +211,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "تندباد، وزش ناگهانی باد، طوفان کوتاه",
       "en": "flurry, gust, squall"
     },
     "status": "sourced",
@@ -215,6 +228,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "منطقه، ساحه",
       "en": "region"
     },
     "status": "sourced",
@@ -231,6 +245,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "دریا؛ دریای سند",
       "en": "river; Indus"
     },
     "status": "sourced",
@@ -247,6 +262,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "زیور، آرایش؛ لوازم آرایش، سنگار",
       "en": "ornament; cosmetics, makeup"
     },
     "status": "sourced",
@@ -263,6 +279,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "پتک",
       "en": "sledgehammer"
     },
     "status": "sourced",
@@ -279,6 +296,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "اسپند؛ اسپند (Peganum harmala)",
       "en": "harmal; Peganum harmala"
     },
     "status": "sourced",
@@ -295,6 +313,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "بهار",
       "en": "spring"
     },
     "status": "sourced",
@@ -311,6 +330,7 @@
     "posFa": "اسم خاص",
     "gender": "feminine",
     "meaning": {
+      "fa": "صفر (ماه قمری)",
       "en": "Safar"
     },
     "status": "sourced",
@@ -327,6 +347,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "سپلمه؛ گیاه اُشخار (Calotropis procera)",
       "en": "Calotropis; Calotropis procera"
     },
     "status": "sourced",
@@ -343,6 +364,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "اسفنج",
       "en": "sponge"
     },
     "status": "sourced",
@@ -359,6 +381,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "ماه؛ مهتاب",
       "en": "moon; moonlight"
     },
     "status": "sourced",
@@ -375,6 +398,7 @@
     "posFa": "صفت",
     "gender": "masculine",
     "meaning": {
+      "fa": "سفید",
       "en": "white"
     },
     "status": "sourced",
@@ -391,6 +415,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "ریش‌سفید، بزرگ قوم؛ مرد سفیدریش",
       "en": "elder; white bearded man"
     },
     "status": "sourced",

@@ -7,6 +7,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "قطب",
       "en": "pole"
     },
     "status": "sourced",
@@ -23,6 +24,7 @@
     "posFa": "اسم خاص",
     "gender": "masculine",
     "meaning": {
+      "fa": "قطر",
       "en": "Qatar (a country in West Asia in the Middle East)"
     },
     "status": "sourced",
@@ -39,6 +41,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "قهوه",
       "en": "coffee"
     },
     "status": "sourced",
@@ -55,6 +58,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "قونسل",
       "en": "consul"
     },
     "status": "sourced",
@@ -71,6 +75,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "قیماق، سرشیر",
       "en": "cream"
     },
     "status": "sourced",
@@ -87,6 +92,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "قاشق",
       "en": "spoon"
     },
     "status": "sourced",
@@ -103,6 +109,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "معیاری؛ دقیق",
       "en": "standard; accurate"
     },
     "status": "sourced",
@@ -119,6 +126,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "کبوتر",
       "en": "pigeon"
     },
     "status": "sourced",
@@ -135,6 +143,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "کوکنار (غوزهٔ خشخاش)",
       "en": "opium poppy (the head)"
     },
     "status": "sourced",
@@ -151,6 +160,7 @@
     "posFa": "حرف",
     "gender": "",
     "meaning": {
+      "fa": "حرف سی‌وچهارم الفبای پشتو",
       "en": "The thirty-fourth letter of the Pashto alphabet, written in the Arabic script; preceded by ګ and followed by م."
     },
     "status": "sourced",
@@ -167,6 +177,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "لاجورد",
       "en": "lapis lazuli"
     },
     "status": "sourced",
@@ -183,6 +194,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "راه",
       "en": "way"
     },
     "status": "sourced",
@@ -199,6 +211,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "مظاهره، اعتراض",
       "en": "demonstration, protest"
     },
     "status": "sourced",
@@ -215,6 +228,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "دست",
       "en": "hand"
     },
     "status": "sourced",
@@ -231,6 +245,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "کراچی دستی",
       "en": "wheelbarrow"
     },
     "status": "sourced",
@@ -247,6 +262,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "امضا",
       "en": "signature"
     },
     "status": "sourced",
@@ -263,6 +279,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "شنا کردن؛ آب‌بازی کردن، غسل کردن",
       "en": "to swim; to bathe"
     },
     "status": "sourced",
@@ -279,6 +296,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "شنا، آب‌بازی",
       "en": "swimming"
     },
     "status": "sourced",
@@ -295,6 +313,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "چراغ",
       "en": "lamp"
     },
     "status": "sourced",
@@ -311,6 +330,7 @@
     "posFa": "اسم خاص",
     "gender": "",
     "meaning": {
+      "fa": "لبنان",
       "en": "Lebanon (a country in West Asia in the Middle East)"
     },
     "status": "sourced",
@@ -327,6 +347,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "باستان‌شناسی",
       "en": "archaeology"
     },
     "status": "sourced",
@@ -343,6 +364,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "داشتن",
       "en": "to have"
     },
     "status": "sourced",
@@ -359,6 +381,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "چوب؛ چوب تعمیراتی؛ چوبدست",
       "en": "wood; timber; stick"
     },
     "status": "sourced",
@@ -375,6 +398,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "دور",
       "en": "far"
     },
     "status": "sourced",
@@ -391,6 +415,7 @@
     "posFa": "عدد",
     "gender": "",
     "meaning": {
+      "fa": "ده",
       "en": "ten"
     },
     "status": "sourced",

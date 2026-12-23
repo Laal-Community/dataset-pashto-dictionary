@@ -7,6 +7,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "جنگل؛ جنگل انبوه؛ بیابان",
       "en": "forest; jungle; the wild"
     },
     "status": "sourced",
@@ -23,6 +24,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "جواب، پاسخ",
       "en": "answer, reply"
     },
     "status": "sourced",
@@ -39,6 +41,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "جوان",
       "en": "young"
     },
     "status": "sourced",
@@ -55,6 +58,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "جوان، شخص جوان",
       "en": "young person"
     },
     "status": "sourced",
@@ -71,6 +75,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "قدرت؛ نیرو",
       "en": "power; force"
     },
     "status": "sourced",
@@ -87,6 +92,7 @@
     "posFa": "صفت",
     "gender": "masculine",
     "meaning": {
+      "fa": "هوشیار؛ زیرک؛ چالاک",
       "en": "intelligent; smart; clever"
     },
     "status": "sourced",
@@ -103,6 +109,7 @@
     "posFa": "ضمیر",
     "gender": "",
     "meaning": {
+      "fa": "بعضی، برخی",
       "en": "some"
     },
     "status": "sourced",
@@ -119,6 +126,7 @@
     "posFa": "قید",
     "gender": "",
     "meaning": {
+      "fa": "چون؛ بنابراین",
       "en": "since; therefore"
     },
     "status": "sourced",
@@ -135,6 +143,7 @@
     "posFa": "حرف ربط",
     "gender": "",
     "meaning": {
+      "fa": "زیرا، چون که",
       "en": "because"
     },
     "status": "sourced",
@@ -151,6 +160,7 @@
     "posFa": "صفت",
     "gender": "masculine",
     "meaning": {
+      "fa": "زبر، درشت",
       "en": "rough, coarse"
     },
     "status": "sourced",
@@ -167,6 +177,7 @@
     "posFa": "اسم خاص",
     "gender": "feminine",
     "meaning": {
+      "fa": "نام حرف هشتم الفبای پشتو (ځ)",
       "en": "Name of the eighth letter of Pashto alphabet ځ"
     },
     "status": "sourced",
@@ -183,6 +194,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "ضد، لجاجت",
       "en": "stubbornness"
     },
     "status": "sourced",
@@ -199,6 +211,7 @@
     "posFa": "حرف",
     "gender": "",
     "meaning": {
+      "fa": "حرف دهم الفبای پشتو",
       "en": "The tenth letter of the Pashto alphabet, written in the Arabic script; preceded by چ and followed by ح."
     },
     "status": "sourced",
@@ -215,6 +228,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "چادر؛ دستمال سر؛ چپن؛ کفن",
       "en": "sheet; scarf; cloak; shroud"
     },
     "status": "sourced",
@@ -231,6 +245,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "نظارت کردن، دیده‌بانی کردن",
       "en": "to observe"
     },
     "status": "sourced",
@@ -247,6 +262,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "نگهبان، پهره‌دار، ناظر، گزمه",
       "en": "warden, guard, overseer, patrolman"
     },
     "status": "sourced",
@@ -263,6 +279,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "مواشی",
       "en": "cattle"
     },
     "status": "sourced",
@@ -279,6 +296,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "مواشی، حیوانات اهلی",
       "en": "cattle, livestock"
     },
     "status": "sourced",
@@ -295,6 +313,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "شاخه",
       "en": "branch"
     },
     "status": "sourced",
@@ -311,6 +330,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "کلاه‌گیس؛ موی مصنوعی",
       "en": "wig; hairpiece; false hair"
     },
     "status": "sourced",
@@ -327,6 +347,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "سیلی؛ سیلی به رخ",
       "en": "slap; slap in the face"
     },
     "status": "sourced",
@@ -343,6 +364,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "سار (پرنده)",
       "en": "starling"
     },
     "status": "sourced",
@@ -359,6 +381,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "چرخ",
       "en": "wheel"
     },
     "status": "sourced",
@@ -375,6 +398,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "چرخاندن، دور دادن",
       "en": "to revolve"
     },
     "status": "sourced",
@@ -391,6 +415,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "واضح؛ آشکار، معلوم، هویدا",
       "en": "clear; apparent, obvious, evident"
     },
     "status": "sourced",

@@ -7,6 +7,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "منت گذاشتن؛ احسان خود را به رخ کسی کشیدن",
       "en": "to remind someone of the favour you have done for them"
     },
     "status": "sourced",
@@ -23,6 +24,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "زبر، فتحه",
       "en": "fatha"
     },
     "status": "sourced",
@@ -39,6 +41,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "ابرقدرت",
       "en": "superpower"
     },
     "status": "sourced",
@@ -55,6 +58,7 @@
     "posFa": "صفت",
     "gender": "masculine",
     "meaning": {
+      "fa": "مقدس؛ پارسا، ولی‌صفت",
       "en": "holy; saintly"
     },
     "status": "sourced",
@@ -71,6 +75,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "آموخته، یادگرفته",
       "en": "taught, learned"
     },
     "status": "sourced",
@@ -87,6 +92,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "آموختن، یاد گرفتن",
       "en": "to learn"
     },
     "status": "sourced",
@@ -103,6 +109,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "فلز",
       "en": "metal"
     },
     "status": "sourced",
@@ -119,6 +126,7 @@
     "posFa": "عدد",
     "gender": "",
     "meaning": {
+      "fa": "هزار",
       "en": "thousand"
     },
     "status": "sourced",
@@ -135,6 +143,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "زردآلو",
       "en": "apricot"
     },
     "status": "sourced",
@@ -151,6 +160,7 @@
     "posFa": "صفت",
     "gender": "masculine",
     "meaning": {
+      "fa": "سبز",
       "en": "green"
     },
     "status": "sourced",
@@ -167,6 +177,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "زعفران",
       "en": "saffron"
     },
     "status": "sourced",
@@ -183,6 +194,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "زره؛ زره زنجیری",
       "en": "armour; chainmail"
     },
     "status": "sourced",
@@ -199,6 +211,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "تحمل کردن، طاقت آوردن، از سر گذراندن",
       "en": "to endure, to tolerate, to go through"
     },
     "status": "sourced",
@@ -215,6 +228,7 @@
     "posFa": "اسم خاص",
     "gender": "feminine",
     "meaning": {
+      "fa": "زلیخا؛ نام زنانه، زلیخا، از عربی",
       "en": "Zuleikha; a female given name, Zuleikha, from Arabic"
     },
     "status": "sourced",
@@ -231,6 +245,7 @@
     "posFa": "ضمیر",
     "gender": "",
     "meaning": {
+      "fa": "از من، مال من",
       "en": "my"
     },
     "status": "sourced",
@@ -247,6 +262,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "زمرد",
       "en": "emerald"
     },
     "status": "sourced",
@@ -263,6 +279,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "شیر (درنده)",
       "en": "lion"
     },
     "status": "sourced",
@@ -279,6 +296,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "شیر ماده",
       "en": "lioness"
     },
     "status": "sourced",
@@ -295,6 +313,7 @@
     "posFa": "ضمیر",
     "gender": "",
     "meaning": {
+      "fa": "از ما، مال ما (اول شخص جمع)",
       "en": "our (plural first person)"
     },
     "status": "sourced",
@@ -311,6 +330,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "زنخ، چانه",
       "en": "chin"
     },
     "status": "sourced",
@@ -327,6 +347,7 @@
     "posFa": "ضمیر",
     "gender": "",
     "meaning": {
+      "fa": "من",
       "en": "I"
     },
     "status": "sourced",
@@ -343,6 +364,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "پسر، فرزند پسر",
       "en": "son"
     },
     "status": "sourced",
@@ -359,6 +381,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "دل، قلب",
       "en": "heart"
     },
     "status": "sourced",
@@ -375,6 +398,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "دلیر، شجاع",
       "en": "brave"
     },
     "status": "sourced",
@@ -391,6 +415,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "پسر، بچه",
       "en": "boy"
     },
     "status": "sourced",

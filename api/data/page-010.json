@@ -7,6 +7,7 @@
     "posFa": "صفت",
     "gender": "masculine",
     "meaning": {
+      "fa": "بد",
       "en": "bad"
     },
     "status": "sourced",
@@ -23,6 +24,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "تبدیل کردن",
       "en": "to change"
     },
     "status": "sourced",
@@ -39,6 +41,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "تبدیل شدن",
       "en": "to change"
     },
     "status": "sourced",
@@ -55,6 +58,7 @@
     "posFa": "صفت",
     "gender": "masculine",
     "meaning": {
+      "fa": "بی‌ادب، گستاخ؛ ناصمیمی",
       "en": "impolite, rude; unfriendly"
     },
     "status": "sourced",
@@ -71,6 +75,7 @@
     "posFa": "صفت",
     "gender": "feminine",
     "meaning": {
+      "fa": "بد",
       "en": "bad"
     },
     "status": "sourced",
@@ -87,6 +92,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "پود",
       "en": "weft, woof"
     },
     "status": "sourced",
@@ -103,6 +109,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "دشمنی خونی؛ دشمنی",
       "en": "feud; enmity"
     },
     "status": "sourced",
@@ -119,6 +126,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "بدحساب، بدقرض",
       "en": "bad debtor"
     },
     "status": "sourced",
@@ -135,6 +143,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "پده، سپیدار فراتی",
       "en": "Populus euphratica, Euphrates poplar"
     },
     "status": "sourced",
@@ -151,6 +160,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "بدکار، شریر، رذل",
       "en": "villain, scoundrel, fiend"
     },
     "status": "sourced",
@@ -167,6 +177,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "هموار؛ برابر",
       "en": "even; equal"
     },
     "status": "sourced",
@@ -183,6 +194,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "پیروزی",
       "en": "victory"
     },
     "status": "sourced",
@@ -199,6 +211,7 @@
     "posFa": "قید",
     "gender": "",
     "meaning": {
+      "fa": "دیشب",
       "en": "last night"
     },
     "status": "sourced",
@@ -215,6 +228,7 @@
     "posFa": "قید",
     "gender": "",
     "meaning": {
+      "fa": "بارها، اکثراً، پی‌درپی",
       "en": "repeatedly, often, frequently"
     },
     "status": "sourced",
@@ -231,6 +245,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "لچ، برهنه",
       "en": "naked, nude"
     },
     "status": "sourced",
@@ -247,6 +262,7 @@
     "posFa": "اسم خاص",
     "gender": "feminine",
     "meaning": {
+      "fa": "بریتانیا (پادشاهی متحده)؛ بریتانیای کبیر (جزیره)",
       "en": "Britain (the United Kingdom, a kingdom and country in Northern Europe including the island of Great Britain as well as Northern Ireland on the northeastern portion of the island of Ireland); Britain (great Britain, a large island (sometimes also including some of the surrounding smaller islands) off the north-west coast of Western Europe, made up of England, Scotland, and Wales; especially (but not exclusively) during antiquity)"
     },
     "status": "sourced",
@@ -263,6 +279,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "برج",
       "en": "tower"
     },
     "status": "sourced",
@@ -279,6 +296,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "ستون",
       "en": "pillar"
     },
     "status": "sourced",
@@ -295,6 +313,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "بخش، حصه؛ قطعهٔ زمین",
       "en": "part, portion; portion of land, allotment"
     },
     "status": "sourced",
@@ -311,6 +330,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "صبر؛ استواری؛ پیش‌پرداخت (معاش)؛ مقدمه، پیش‌گفتار (کتاب)",
       "en": "patience; firmness, steadfastness; advance (in pay); introduction, forward (in a book)"
     },
     "status": "sourced",
@@ -327,6 +347,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "برده، غلام؛ اسیر",
       "en": "slave; captive"
     },
     "status": "sourced",
@@ -343,6 +364,7 @@
     "posFa": "اسم خاص",
     "gender": "feminine",
     "meaning": {
+      "fa": "بریتانیا (پادشاهی متحده)؛ بریتانیای کبیر (جزیره)",
       "en": "Britain (the United Kingdom, a kingdom and country in Northern Europe including the island of Great Britain as well as Northern Ireland on the northeastern portion of the island of Ireland); Britain (great Britain, a large island (sometimes also including some of the surrounding smaller islands) off the north-west coast of Western Europe, made up of England, Scotland, and Wales; especially (but not exclusively) during antiquity)"
     },
     "status": "sourced",
@@ -359,6 +381,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "پیشک کوهی، گربهٔ وحشی",
       "en": "manul, wild cat, mountain cat"
     },
     "status": "sourced",
@@ -375,6 +398,7 @@
     "posFa": "اسم خاص",
     "gender": "feminine",
     "meaning": {
+      "fa": "بریتانیا (پادشاهی متحده)؛ بریتانیای کبیر (جزیره)",
       "en": "Britain (the United Kingdom, a kingdom and country in Northern Europe including the island of Great Britain as well as Northern Ireland on the northeastern portion of the island of Ireland); Britain (great Britain, a large island (sometimes also including some of the surrounding smaller islands) off the north-west coast of Western Europe, made up of England, Scotland, and Wales; especially (but not exclusively) during antiquity)"
     },
     "status": "sourced",
@@ -391,6 +415,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "حمله، یورش؛ آغاز، نقطهٔ شروع، دسترسی",
       "en": "attack, assault; beginning, starting point, access"
     },
     "status": "sourced",

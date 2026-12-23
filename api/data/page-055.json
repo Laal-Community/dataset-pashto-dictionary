@@ -7,6 +7,7 @@
     "posFa": "عبارت",
     "gender": "",
     "meaning": {
+      "fa": "به خانهٔ (جای) کی می‌روی؟",
       "en": "Whose (house, place etc) are you going to"
     },
     "status": "sourced",
@@ -23,6 +24,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "چاینک",
       "en": "teapot"
     },
     "status": "sourced",
@@ -39,6 +41,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "چاکلیت",
       "en": "chocolate"
     },
     "status": "sourced",
@@ -55,6 +58,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "چای",
       "en": "tea"
     },
     "status": "sourced",
@@ -71,6 +75,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "چتری",
       "en": "umbrella"
     },
     "status": "sourced",
@@ -87,6 +92,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "شمع؛ چراغ؛ روشنی",
       "en": "candle; lamp; illumination"
     },
     "status": "sourced",
@@ -103,6 +109,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "خروس",
       "en": "rooster, cock"
     },
     "status": "sourced",
@@ -119,6 +126,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "مرغ",
       "en": "hen"
     },
     "status": "sourced",
@@ -135,6 +143,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "بچه‌باز مفعول، امرد (دشنام)",
       "en": "pretty boy faggot, catamite"
     },
     "status": "sourced",
@@ -151,6 +160,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "فریب؛ تقلب",
       "en": "deception; fraud"
     },
     "status": "sourced",
@@ -167,6 +177,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "چلو، برنج پخته ساده",
       "en": "plain cooked rice"
     },
     "status": "sourced",
@@ -183,6 +194,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "هلیکوپتر، چرخبال",
       "en": "helicopter"
     },
     "status": "sourced",
@@ -199,6 +211,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "بچه، طفل؛ خدمتگار، غلام؛ بچه‌ای که لباس زنانه پوشد، امرد؛ آدم نادان یا بی‌تجربه",
       "en": "boy, child; servant, slave; a boy dressed in female clothes, pretty boy, catamite; ignorant or inexperienced person"
     },
     "status": "sourced",
@@ -215,6 +228,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "خدمت",
       "en": "service"
     },
     "status": "sourced",
@@ -231,6 +245,7 @@
     "posFa": "صفت",
     "gender": "feminine",
     "meaning": {
+      "fa": "بنفش",
       "en": "violet"
     },
     "status": "sourced",
@@ -247,6 +262,7 @@
     "posFa": "اسم خاص",
     "gender": "",
     "meaning": {
+      "fa": "چیتر (ماه اول تقویم بکرمی)",
       "en": "Chaitra (first month of the Vikrami calendar)"
     },
     "status": "sourced",
@@ -263,6 +279,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "گزیدن، نیش زدن",
       "en": "to bite, sting"
     },
     "status": "sourced",
@@ -279,6 +296,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "سماروق، قارچ",
       "en": "fungus"
     },
     "status": "sourced",
@@ -295,6 +313,7 @@
     "posFa": "اسم خاص",
     "gender": "",
     "meaning": {
+      "fa": "چین (منطقه و تمدن فرهنگی در شرق آسیا)؛ چین (کشوری بزرگ در شرق آسیا، جمهوری مردم چین)",
       "en": "China (a cultural region and civilization in East Asia, occupying the region around the Yellow, Yangtze, and Pearl Rivers, taken as a whole under its various dynasties); China (a large country in East Asia, occupying the region around the Yellow, Yangtze, and Pearl Rivers; the People's Republic of China, since 1949)"
     },
     "status": "sourced",
@@ -311,6 +330,7 @@
     "posFa": "قید",
     "gender": "",
     "meaning": {
+      "fa": "کجا، به کجا، در کجا؛ جایی",
       "en": "where, where to, where at, whither; somewhere"
     },
     "status": "sourced",
@@ -327,6 +347,7 @@
     "posFa": "قید",
     "gender": "",
     "meaning": {
+      "fa": "کجا، به کجا، در کجا؛ جایی",
       "en": "where, where to, where at, whither; somewhere"
     },
     "status": "sourced",
@@ -343,6 +364,7 @@
     "posFa": "حرف",
     "gender": "",
     "meaning": {
+      "fa": "حرف چهاردهم الفبای پشتو",
       "en": "The fourteenth letter of the Pashto alphabet, written in the Arabic script; preceded by د and followed by ذ."
     },
     "status": "sourced",
@@ -359,6 +381,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "ساقه، تنهٔ نبات",
       "en": "stem, stalk of a plant"
     },
     "status": "sourced",
@@ -375,6 +398,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "تسلی، آرامش، دلداری؛ تأیید، اطمینان، وعده؛ یقین، اعتماد، اطمینان خاطر",
       "en": "calming, comforting, quieting, soothing, comfort, consolation; confirmation, assurance, promise; certitude, confidence, sureness"
     },
     "status": "sourced",
@@ -391,6 +415,7 @@
     "posFa": "اسم خاص",
     "gender": "",
     "meaning": {
+      "fa": "داکا (پایتخت بنگله‌دیش)",
       "en": "Dhaka (the capital city of Bangladesh)"
     },
     "status": "sourced",

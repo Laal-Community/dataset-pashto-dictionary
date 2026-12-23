@@ -7,6 +7,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "باشنده، ساکن (زن)",
       "en": "resident"
     },
     "status": "sourced",
@@ -23,6 +24,7 @@
     "posFa": "صوت",
     "gender": "",
     "meaning": {
+      "fa": "برای ایستاندن خر",
       "en": "used for a donkey to make it stop"
     },
     "status": "sourced",
@@ -39,6 +41,7 @@
     "posFa": "صوت",
     "gender": "",
     "meaning": {
+      "fa": "برای راندن خر",
       "en": "used for a donkey to make it go"
     },
     "status": "sourced",
@@ -55,6 +58,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "ملت، مردم",
       "en": "nation, people"
     },
     "status": "sourced",
@@ -71,6 +75,7 @@
     "posFa": "صفت",
     "gender": "masculine",
     "meaning": {
+      "fa": "خام (خوراک)؛ نارس (میوه)",
       "en": "raw, uncooked (of food); unripe (of fruit)"
     },
     "status": "sourced",
@@ -87,6 +92,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "اومامی؛ نوعی مزه",
       "en": "umami; a category of flavour of glutamates"
     },
     "status": "sourced",
@@ -103,6 +109,7 @@
     "posFa": "عدد",
     "gender": "",
     "meaning": {
+      "fa": "هفده",
       "en": "seventeen"
     },
     "status": "sourced",
@@ -119,6 +126,7 @@
     "posFa": "عدد",
     "gender": "",
     "meaning": {
+      "fa": "هفت",
       "en": "seven"
     },
     "status": "sourced",
@@ -135,6 +143,7 @@
     "posFa": "عدد",
     "gender": "",
     "meaning": {
+      "fa": "هفتاد",
       "en": "seventy"
     },
     "status": "sourced",
@@ -151,6 +160,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "آرد؛ پودر",
       "en": "flour; powder"
     },
     "status": "sourced",
@@ -167,6 +177,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "تابستان",
       "en": "summer"
     },
     "status": "sourced",
@@ -183,6 +194,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "صورت دیگر اړول",
       "en": "of اړول."
     },
     "status": "sourced",
@@ -199,6 +211,7 @@
     "posFa": "صفت",
     "gender": "masculine",
     "meaning": {
+      "fa": "دراز",
       "en": "long"
     },
     "status": "sourced",
@@ -215,6 +228,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "ماه",
       "en": "moon"
     },
     "status": "sourced",
@@ -231,6 +245,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "شانه",
       "en": "shoulder"
     },
     "status": "sourced",
@@ -247,6 +262,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "اشتر",
       "en": "camel"
     },
     "status": "sourced",
@@ -263,6 +279,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "کشور، محل، سرزمین",
       "en": "country, locality, territory"
     },
     "status": "sourced",
@@ -279,6 +296,7 @@
     "posFa": "اسم خاص",
     "gender": "masculine",
     "meaning": {
+      "fa": "ایران",
       "en": "Iran (a country in West Asia)"
     },
     "status": "sourced",
@@ -295,6 +313,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "کشیدن (لباس)؛ بیرون کشیدن",
       "en": "to take off; to take out"
     },
     "status": "sourced",
@@ -311,6 +330,7 @@
     "posFa": "اسم خاص",
     "gender": "masculine",
     "meaning": {
+      "fa": "آیسلند",
       "en": "Iceland (an island and country in the North Atlantic Ocean in Europe)"
     },
     "status": "sourced",
@@ -327,6 +347,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "ایگلو",
       "en": "igloo"
     },
     "status": "sourced",
@@ -343,6 +364,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "عسل‌نما (پرنده)",
       "en": "honeyguide"
     },
     "status": "sourced",
@@ -359,6 +381,7 @@
     "posFa": "اسم خاص",
     "gender": "",
     "meaning": {
+      "fa": "تخلص، اپریدی، افریدی",
       "en": "a surname, Apridai and Afridi"
     },
     "status": "sourced",
@@ -375,6 +398,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "مرد افریدی",
       "en": "an Afridi man"
     },
     "status": "sourced",
@@ -391,6 +415,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "تریاک",
       "en": "opium"
     },
     "status": "sourced",

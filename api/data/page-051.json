@@ -7,6 +7,7 @@
     "posFa": "صفت",
     "gender": "masculine",
     "meaning": {
+      "fa": "پخته؛ دایمی",
       "en": "ripe; permanent"
     },
     "status": "sourced",
@@ -23,6 +24,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "قرض، دَین، پیش‌پرداخت",
       "en": "loan, debt, advance"
     },
     "status": "sourced",
@@ -39,6 +41,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "از یک طرف به طرف دیگر گذشتن",
       "en": "to cross from one side of something to the other"
     },
     "status": "sourced",
@@ -55,6 +58,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "سرحد، مرز",
       "en": "border, boundary, frontier"
     },
     "status": "sourced",
@@ -71,6 +75,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "پولیس",
       "en": "police"
     },
     "status": "sourced",
@@ -87,6 +92,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "پاشنه",
       "en": "heel"
     },
     "status": "sourced",
@@ -103,6 +109,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "دانا، فهمیده، هوشیار",
       "en": "wise, understanding, intelligent"
     },
     "status": "sourced",
@@ -119,6 +126,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "دانشمند؛ پوهاند، استاد پوهنتون",
       "en": "scholar; professor"
     },
     "status": "sourced",
@@ -135,6 +143,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "پوهنتون",
       "en": "university"
     },
     "status": "sourced",
@@ -151,6 +160,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "علم، دانش",
       "en": "science, knowledge"
     },
     "status": "sourced",
@@ -167,6 +177,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "عقل، خرد؛ فهم؛ درک؛ دانش، آموزش",
       "en": "reason, intellect; comprehension; realisation, understanding; knowledge, learning"
     },
     "status": "sourced",
@@ -183,6 +194,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "فهمیدن",
       "en": "to understand"
     },
     "status": "sourced",
@@ -199,6 +211,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "اردو، نظامی",
       "en": "army, military"
     },
     "status": "sourced",
@@ -215,6 +228,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "پنیر؛ شیر بسته",
       "en": "cheese; coagulated milk"
     },
     "status": "sourced",
@@ -231,6 +245,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "زینه، پله، پله‌ها، بسته، طبقه‌بندی، لایه",
       "en": "step, stair, stairs, steps, packet, stratification, stratum"
     },
     "status": "sourced",
@@ -247,6 +262,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "پرسش، سوال",
       "en": "question"
     },
     "status": "sourced",
@@ -263,6 +279,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "پیاز",
       "en": "onion"
     },
     "status": "sourced",
@@ -279,6 +296,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "پول",
       "en": "money"
     },
     "status": "sourced",
@@ -295,6 +313,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "پشک",
       "en": "cat"
     },
     "status": "sourced",
@@ -311,6 +330,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "شروع؛ آغاز؛ ابتدا",
       "en": "start; commencement; beginning"
     },
     "status": "sourced",
@@ -327,6 +347,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "دستار؛ نوعی دستار؛ پټکی",
       "en": "turban; a certain style of turban; patka"
     },
     "status": "sourced",
@@ -343,6 +364,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "پلنگ",
       "en": "leopard"
     },
     "status": "sourced",
@@ -359,6 +381,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "تورم",
       "en": "inflation"
     },
     "status": "sourced",
@@ -375,6 +398,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "ریسمان، طناب، تار",
       "en": "rope, cord, string"
     },
     "status": "sourced",
@@ -391,6 +415,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "زبان پشتو",
       "en": "Pashto language"
     },
     "status": "sourced",

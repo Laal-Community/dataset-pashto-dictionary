@@ -7,6 +7,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "کمین",
       "en": "ambush"
     },
     "status": "sourced",
@@ -23,6 +24,7 @@
     "posFa": "حرف اضافهٔ پسین",
     "gender": "",
     "meaning": {
+      "fa": "پس از، پشت سرِ",
       "en": "after, behind"
     },
     "status": "sourced",
@@ -39,6 +41,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "پشک",
       "en": "cat"
     },
     "status": "sourced",
@@ -55,6 +58,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "قیماق",
       "en": "cream"
     },
     "status": "sourced",
@@ -71,6 +75,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "نقش پا؛ قدم",
       "en": "footprint; step"
     },
     "status": "sourced",
@@ -87,6 +92,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "پدر",
       "en": "father"
     },
     "status": "sourced",
@@ -103,6 +109,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "تخت",
       "en": "throne"
     },
     "status": "sourced",
@@ -119,6 +126,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "پایتخت، مرکز حکومت",
       "en": "capital city, centre of government"
     },
     "status": "sourced",
@@ -135,6 +143,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "کاه شالی",
       "en": "rice straw"
     },
     "status": "sourced",
@@ -151,6 +160,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "فلم",
       "en": "movie, motion picture"
     },
     "status": "sourced",
@@ -167,6 +177,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "فروختن",
       "en": "to sell"
     },
     "status": "sourced",
@@ -183,6 +194,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "گیاه کرالوما (پمنکی)؛ سبزی خوراکی",
       "en": "Caralluma tuberculata (syn. Apteranthes tuberculata); a vegetable used for consumption"
     },
     "status": "sourced",
@@ -199,6 +211,7 @@
     "posFa": "اسم خاص",
     "gender": "",
     "meaning": {
+      "fa": "پنجاب (منطقه‌ای در جنوب آسیا میان هند و پاکستان)؛ پنجاب (ایالتی در شمال هند)؛ پنجاب (ایالتی در پاکستان)",
       "en": "Punjab (a geographical region in South Asia, politically divided between India and Pakistan); Punjab (a state in northern India); Punjab (a province in Pakistan)"
     },
     "status": "sourced",
@@ -215,6 +228,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "پنجابی",
       "en": "Punjabi"
     },
     "status": "sourced",
@@ -231,6 +245,7 @@
     "posFa": "اسم خاص",
     "gender": "feminine",
     "meaning": {
+      "fa": "پنجابی (زبان)",
       "en": "Punjabi (language)"
     },
     "status": "sourced",
@@ -247,6 +262,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "پنجابی (شخص)",
       "en": "Punjabi (person)"
     },
     "status": "sourced",
@@ -263,6 +279,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "پنسل",
       "en": "pencil"
     },
     "status": "sourced",
@@ -279,6 +296,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "پنیر",
       "en": "cheese"
     },
     "status": "sourced",
@@ -295,6 +313,7 @@
     "posFa": "عدد",
     "gender": "",
     "meaning": {
+      "fa": "پانزده",
       "en": "fifteen"
     },
     "status": "sourced",
@@ -311,6 +330,7 @@
     "posFa": "عدد",
     "gender": "",
     "meaning": {
+      "fa": "پنج",
       "en": "five"
     },
     "status": "sourced",
@@ -327,6 +347,7 @@
     "posFa": "عدد",
     "gender": "",
     "meaning": {
+      "fa": "پنجاه",
       "en": "fifty"
     },
     "status": "sourced",
@@ -343,6 +364,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "فزیک",
       "en": "physics"
     },
     "status": "sourced",
@@ -359,6 +381,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "کُره؛ توپ",
       "en": "sphere; ball"
     },
     "status": "sourced",
@@ -375,6 +398,7 @@
     "posFa": "حرف اضافه",
     "gender": "",
     "meaning": {
+      "fa": "در؛ به",
       "en": "in; at"
     },
     "status": "sourced",
@@ -391,6 +415,7 @@
     "posFa": "حرف اضافهٔ دوسویه",
     "gender": "",
     "meaning": {
+      "fa": "در، داخلِ",
       "en": "in"
     },
     "status": "sourced",

@@ -7,6 +7,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "دره؛ تنگه، گذرگاه کوهی، کوتل",
       "en": "valley; gorge, ravine, mountain pass, canyon"
     },
     "status": "sourced",
@@ -23,6 +24,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "دروازه",
       "en": "doorway"
     },
     "status": "sourced",
@@ -39,6 +41,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "کاه‌بن؛ ته‌ساقهٔ گندم و غیره که پس از درو می‌ماند؛ ساقهٔ خشک",
       "en": "stubble, stumps of wheat, etc., left by the sickle; haulm"
     },
     "status": "sourced",
@@ -55,6 +58,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "به نزد تو آوردن (انتقال به سوی دوم شخص)",
       "en": "to bring to you (to transport toward the second person)"
     },
     "status": "sourced",
@@ -71,6 +75,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "دروغ",
       "en": "lie; falsehood"
     },
     "status": "sourced",
@@ -87,6 +92,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "ایستاد کردن؛ متوقف کردن",
       "en": "to stop"
     },
     "status": "sourced",
@@ -103,6 +109,7 @@
     "posFa": "صفت",
     "gender": "masculine",
     "meaning": {
+      "fa": "سنگین؛ محترم؛ جن‌زده",
       "en": "heavy; honorable; haunted"
     },
     "status": "sourced",
@@ -119,6 +126,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "دری",
       "en": "Dari"
     },
     "status": "sourced",
@@ -135,6 +143,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "به تو دادن (انتقال مال به سوی دوم شخص)",
       "en": "to give to you (to transfer one's possession toward the second person)"
     },
     "status": "sourced",
@@ -151,6 +160,7 @@
     "posFa": "عدد",
     "gender": "",
     "meaning": {
+      "fa": "سه",
       "en": "three"
     },
     "status": "sourced",
@@ -167,6 +177,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "ایستادن؛ توقف کردن",
       "en": "to stand, to stop"
     },
     "status": "sourced",
@@ -183,6 +194,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "ادعا؛ دعوا",
       "en": "claim"
     },
     "status": "sourced",
@@ -199,6 +211,7 @@
     "posFa": "ضمیر",
     "gender": "",
     "meaning": {
+      "fa": "این؛ این‌ها",
       "en": "this; these"
     },
     "status": "sourced",
@@ -215,6 +228,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "دفاع؛ حفاظت",
       "en": "defense, protection"
     },
     "status": "sourced",
@@ -231,6 +245,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "دقیقه",
       "en": "minute (unit of time)"
     },
     "status": "sourced",
@@ -247,6 +262,7 @@
     "posFa": "قید",
     "gender": "",
     "meaning": {
+      "fa": "این‌جا",
       "en": "here"
     },
     "status": "sourced",
@@ -263,6 +279,7 @@
     "posFa": "قید",
     "gender": "",
     "meaning": {
+      "fa": "این‌جا",
       "en": "here"
     },
     "status": "sourced",
@@ -279,6 +296,7 @@
     "posFa": "ضمیر",
     "gender": "",
     "meaning": {
+      "fa": "هر دو",
       "en": "both"
     },
     "status": "sourced",
@@ -295,6 +313,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "تابستان",
       "en": "summer"
     },
     "status": "sourced",
@@ -311,6 +330,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "رسم؛ دستور؛ عنعنه",
       "en": "tradition, custom"
     },
     "status": "sourced",
@@ -327,6 +347,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "دوست",
       "en": "friend"
     },
     "status": "sourced",
@@ -343,6 +364,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "این‌قدر؛ آن‌قدر",
       "en": "so much, this much"
     },
     "status": "sourced",
@@ -359,6 +381,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "دو",
       "en": "two"
     },
     "status": "sourced",
@@ -375,6 +398,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "دوزبانه؛ دورو",
       "en": "bilingual; insincere"
     },
     "status": "sourced",
@@ -391,6 +415,7 @@
     "posFa": "عدد",
     "gender": "",
     "meaning": {
+      "fa": "دوازده",
       "en": "twelve"
     },
     "status": "sourced",

@@ -7,6 +7,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "کوهی، مرد کوهستانی؛ جانور کوهی؛ گوزن نر",
       "en": "man of the mountains, highlander; mountain animal; stag"
     },
     "status": "sourced",
@@ -23,6 +24,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "غصب، تصرف؛ تصاحب",
       "en": "seizure; appropriation"
     },
     "status": "sourced",
@@ -39,6 +41,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "خشم؛ غضب؛ آزردگی؛ خشونت؛ ظلم",
       "en": "rage; fury; irritation; violence; oppression"
     },
     "status": "sourced",
@@ -55,6 +58,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "ظلم کردن، ستم کردن",
       "en": "to oppress"
     },
     "status": "sourced",
@@ -71,6 +75,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "دزد",
       "en": "thief"
     },
     "status": "sourced",
@@ -87,6 +92,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "دزدی",
       "en": "theft"
     },
     "status": "sourced",
@@ -103,6 +109,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "غلط، نادرست",
       "en": "wrong"
     },
     "status": "sourced",
@@ -119,6 +126,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "غم، اندوه",
       "en": "grief, sorrow"
     },
     "status": "sourced",
@@ -135,6 +143,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "غمگین، اندوهگین",
       "en": "sad, sorrowful"
     },
     "status": "sourced",
@@ -151,6 +160,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "گوهر، جواهر",
       "en": "gem"
     },
     "status": "sourced",
@@ -167,6 +177,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "سرزنش کردن، ملامت کردن",
       "en": "to blame"
     },
     "status": "sourced",
@@ -183,6 +194,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "گندم",
       "en": "wheat"
     },
     "status": "sourced",
@@ -199,6 +211,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "جماع، مقاربت جنسی، گاییدن",
       "en": "sexual intercourse, coitus, fucking"
     },
     "status": "sourced",
@@ -215,6 +228,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "گاو",
       "en": "cow"
     },
     "status": "sourced",
@@ -231,6 +245,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "گاودار، صاحب مواشی، گاوچران",
       "en": "cowboy, cattle owner, cowherd"
     },
     "status": "sourced",
@@ -247,6 +262,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "عالی، بهترین؛ اصلی، عمده",
       "en": "excellent, main"
     },
     "status": "sourced",
@@ -263,6 +279,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "جنبش، جهش، پرش، خیز، هجوم، حمله",
       "en": "movement, jump, leap, bound, rush, offense"
     },
     "status": "sourced",
@@ -279,6 +296,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "انداختن؛ پرتاب کردن",
       "en": "to drop; to throw"
     },
     "status": "sourced",
@@ -295,6 +313,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "ورم، آماس؛ سماروغ",
       "en": "swelling; mushroom"
     },
     "status": "sourced",
@@ -311,6 +330,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "رنگ",
       "en": "colour"
     },
     "status": "sourced",
@@ -327,6 +347,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "گرد، کروی؛ جمع، گردآمده، فراهم‌شده؛ همه",
       "en": "round, spherical; gathered, collected, assembled; all"
     },
     "status": "sourced",
@@ -343,6 +364,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "کره، گوی",
       "en": "sphere, globe"
     },
     "status": "sourced",
@@ -359,6 +381,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "تپه، پشته؛ تل، برآمدگی",
       "en": "hill, hillock; knoll, mound"
     },
     "status": "sourced",
@@ -375,6 +398,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "گاییدن، جماع کردن، مقاربت کردن",
       "en": "to fuck, to screw, to copulate"
     },
     "status": "sourced",
@@ -391,6 +415,7 @@
     "posFa": "اسم خاص",
     "gender": "masculine",
     "meaning": {
+      "fa": "ثور (برج)",
       "en": "Taurus"
     },
     "status": "sourced",

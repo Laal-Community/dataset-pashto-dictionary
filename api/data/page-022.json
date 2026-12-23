@@ -7,6 +7,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "به نزد من یا ما آوردن (انتقال به سوی اول شخص)",
       "en": "to bring to me or us (to transport toward the first person)"
     },
     "status": "sourced",
@@ -23,6 +24,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "آوردن",
       "en": "to bring"
     },
     "status": "sourced",
@@ -39,6 +41,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "به من یا ما دادن (انتقال دارایی به سوی اول شخص)",
       "en": "to give to me or us (to transfer one's possession toward the first person)"
     },
     "status": "sourced",
@@ -55,6 +58,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "رحم، شفقت",
       "en": "mercy"
     },
     "status": "sourced",
@@ -71,6 +75,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "ردیف",
       "en": "radif"
     },
     "status": "sourced",
@@ -87,6 +92,7 @@
     "posFa": "اسم خاص",
     "gender": "masculine",
     "meaning": {
+      "fa": "رستم، بزرگ‌ترین پهلوان اساطیر ایرانی؛ نام مردانه، رستم، از فارسی",
       "en": "Rostam, the greatest hero of Iranian mythology; a male given name, Rustam, from Persian"
     },
     "status": "sourced",
@@ -103,6 +109,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "رسانه‌ها",
       "en": "media"
     },
     "status": "sourced",
@@ -119,6 +126,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "ترس، وحشت",
       "en": "fear, fright"
     },
     "status": "sourced",
@@ -135,6 +143,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "فاحشه، روسپی، بدکاره؛ زن هرزه",
       "en": "prostitute, hooker, whore, harlot; slut"
     },
     "status": "sourced",
@@ -151,6 +160,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "رنگ",
       "en": "color"
     },
     "status": "sourced",
@@ -167,6 +177,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "رنگین، رنگارنگ",
       "en": "colorful"
     },
     "status": "sourced",
@@ -183,6 +194,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "روح، جان",
       "en": "soul, spirit"
     },
     "status": "sourced",
@@ -199,6 +211,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "روزنامه",
       "en": "newspaper"
     },
     "status": "sourced",
@@ -215,6 +228,7 @@
     "posFa": "اسم خاص",
     "gender": "feminine",
     "meaning": {
+      "fa": "روسیه (کشوری فراقاره‌ای در اروپای شرقی و آسیای شمالی)",
       "en": "Russia (a transcontinental country in Eastern Europe and North Asia)"
     },
     "status": "sourced",
@@ -231,6 +245,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "رفتار، روش؛ شیوه، راه، طریقه",
       "en": "manner, behaviour; method, way, approach"
     },
     "status": "sourced",
@@ -247,6 +262,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "شفاخانه",
       "en": "hospital"
     },
     "status": "sourced",
@@ -263,6 +279,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "صحت، سلامتی",
       "en": "health"
     },
     "status": "sourced",
@@ -279,6 +296,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "نقش",
       "en": "role"
     },
     "status": "sourced",
@@ -295,6 +313,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "پول؛ واحد پول؛ روپیه",
       "en": "money; currency; rupee"
     },
     "status": "sourced",
@@ -311,6 +330,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "روشنی، نور",
       "en": "light"
     },
     "status": "sourced",
@@ -327,6 +347,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "جارو",
       "en": "broom"
     },
     "status": "sourced",
@@ -343,6 +364,7 @@
     "posFa": "حرف",
     "gender": "",
     "meaning": {
+      "fa": "حرف هجدهم الفبای پشتو",
       "en": "The eighteenth letter of the Pashto alphabet, written in the Arabic script; preceded by ړ and followed by ژ."
     },
     "status": "sourced",
@@ -359,6 +381,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "فک، الاشه",
       "en": "jaw"
     },
     "status": "sourced",
@@ -375,6 +398,7 @@
     "posFa": "اسم خاص",
     "gender": "",
     "meaning": {
+      "fa": "زاگرب (پایتخت و بزرگ‌ترین شهر کرواسی)",
       "en": "Zagreb (the capital and largest city of Croatia)"
     },
     "status": "sourced",
@@ -391,6 +415,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "کلنگ (پرنده)، درنا",
       "en": "crane"
     },
     "status": "sourced",

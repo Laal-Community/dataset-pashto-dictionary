@@ -7,6 +7,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "نارنجی",
       "en": "orange"
     },
     "status": "sourced",
@@ -23,6 +24,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "مذکر، مردانه",
       "en": "masculine, manly"
     },
     "status": "sourced",
@@ -39,6 +41,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "نادرست، غلط",
       "en": "wrong"
     },
     "status": "sourced",
@@ -55,6 +58,7 @@
     "posFa": "پیشوند",
     "gender": "",
     "meaning": {
+      "fa": "پیشوند نفی (نا-، غیر-، بی-)",
       "en": "non-; dis-; in-; un-"
     },
     "status": "sourced",
@@ -71,6 +75,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "ناگهانی",
       "en": "sudden, abrupt"
     },
     "status": "sourced",
@@ -87,6 +92,7 @@
     "posFa": "قید",
     "gender": "",
     "meaning": {
+      "fa": "ناگهان؛ تصادفاً",
       "en": "suddenly; accidentally"
     },
     "status": "sourced",
@@ -103,6 +109,7 @@
     "posFa": "صفت",
     "gender": "masculine",
     "meaning": {
+      "fa": "سرچپه، وارونه",
       "en": "upside down"
     },
     "status": "sourced",
@@ -119,6 +126,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "نبی، پیامبر",
       "en": "prophet"
     },
     "status": "sourced",
@@ -135,6 +143,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "نتیجه",
       "en": "result"
     },
     "status": "sourced",
@@ -151,6 +160,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "نثر",
       "en": "prose"
     },
     "status": "sourced",
@@ -167,6 +177,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "دختر",
       "en": "girl"
     },
     "status": "sourced",
@@ -183,6 +194,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "آهوی امپالا",
       "en": "impala"
     },
     "status": "sourced",
@@ -199,6 +211,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "نرگس",
       "en": "the narcissus"
     },
     "status": "sourced",
@@ -215,6 +228,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "شکم",
       "en": "stomach, belly"
     },
     "status": "sourced",
@@ -231,6 +245,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "نسخه",
       "en": "copy"
     },
     "status": "sourced",
@@ -247,6 +262,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "نسل",
       "en": "generation"
     },
     "status": "sourced",
@@ -263,6 +279,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "نسواری، قهوه‌ای",
       "en": "brown"
     },
     "status": "sourced",
@@ -279,6 +296,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "هیچ؛ صفر",
       "en": "nought; naught; zero"
     },
     "status": "sourced",
@@ -295,6 +313,7 @@
     "posFa": "عدد",
     "gender": "",
     "meaning": {
+      "fa": "صفر",
       "en": "zero"
     },
     "status": "sourced",
@@ -311,6 +330,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "نطفه",
       "en": "sperm"
     },
     "status": "sourced",
@@ -327,6 +347,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "نقد، پول نقد",
       "en": "cash"
     },
     "status": "sourced",
@@ -343,6 +364,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "نقطه؛ نقطهٔ پایان جمله",
       "en": "point; full stop"
     },
     "status": "sourced",
@@ -359,6 +381,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "نماز دیگر (عصر)؛ عصر",
       "en": "asr prayer; afternoon"
     },
     "status": "sourced",
@@ -375,6 +398,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "نماز خفتن؛ شب",
       "en": "isha; evening"
     },
     "status": "sourced",
@@ -391,6 +415,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "نماز پیشین (ظهر)؛ چاشت",
       "en": "dhuhr prayer; noon"
     },
     "status": "sourced",

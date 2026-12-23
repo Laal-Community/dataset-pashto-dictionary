@@ -7,6 +7,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "نشان دادن؛ آشکار ساختن؛ افشا کردن",
       "en": "to show; to make visible; to reveal"
     },
     "status": "sourced",
@@ -23,6 +24,7 @@
     "posFa": "عدد",
     "gender": "",
     "meaning": {
+      "fa": "چهار",
       "en": "four"
     },
     "status": "sourced",
@@ -39,6 +41,7 @@
     "posFa": "عدد",
     "gender": "",
     "meaning": {
+      "fa": "چهل",
       "en": "forty"
     },
     "status": "sourced",
@@ -55,6 +58,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "کنار، پهلو",
       "en": "side"
     },
     "status": "sourced",
@@ -71,6 +75,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "پهلو، کنار",
       "en": "side"
     },
     "status": "sourced",
@@ -87,6 +92,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "آرنج",
       "en": "elbow"
     },
     "status": "sourced",
@@ -103,6 +109,7 @@
     "posFa": "قید",
     "gender": "",
     "meaning": {
+      "fa": "چطور، چنانکه؛ چطور است، چه می‌شود",
       "en": "how, as; how about, what about"
     },
     "status": "sourced",
@@ -119,6 +126,7 @@
     "posFa": "ضمیر",
     "gender": "",
     "meaning": {
+      "fa": "چه، چه قسم (پرسشی)؛ چطور؛ برای چه، چرا",
       "en": "what, what kind of (interrogative); how; what for, why"
     },
     "status": "sourced",
@@ -135,6 +143,7 @@
     "posFa": "ضمیر",
     "gender": "",
     "meaning": {
+      "fa": "چه (پرسشی)؛ چه، چطور (ضمیر پرسشی)؛ چیزی، هر چیز (نامعین)",
       "en": "what (interrogative); what, how (interrogative pronoun); something, anything (indefinite)"
     },
     "status": "sourced",
@@ -151,6 +160,7 @@
     "posFa": "عدد",
     "gender": "",
     "meaning": {
+      "fa": "چهارده",
       "en": "fourteen"
     },
     "status": "sourced",
@@ -167,6 +177,7 @@
     "posFa": "قید",
     "gender": "",
     "meaning": {
+      "fa": "چند، چقدر",
       "en": "how many, how much"
     },
     "status": "sourced",
@@ -183,6 +194,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "سنوت (چاه طبیعی آهکی)",
       "en": "cenote"
     },
     "status": "sourced",
@@ -199,6 +211,7 @@
     "posFa": "ضمیر",
     "gender": "",
     "meaning": {
+      "fa": "کی، چه کسی",
       "en": "who"
     },
     "status": "sourced",
@@ -215,6 +228,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "قله؛ نوک، سر",
       "en": "peak; top"
     },
     "status": "sourced",
@@ -231,6 +245,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "چکش؛ پتک",
       "en": "hammer; sledgehammer"
     },
     "status": "sourced",
@@ -247,6 +262,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "کپه، سایه‌بان؛ تکیه‌گاه، پایه",
       "en": "hut, shed; prop, support"
     },
     "status": "sourced",
@@ -263,6 +279,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "چپلی (پای‌افزار بافته از علف، چرم و غیره)",
       "en": "sandals woven from grasses, leather, etc."
     },
     "status": "sourced",
@@ -279,6 +296,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "سیلی؛ سیلی به رخ",
       "en": "slap; slap in the face"
     },
     "status": "sourced",
@@ -295,6 +313,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "نوشیدنی، مشروب",
       "en": "drink, beverage"
     },
     "status": "sourced",
@@ -311,6 +330,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "نوشیدن",
       "en": "to drink"
     },
     "status": "sourced",
@@ -327,6 +347,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "چشش، یک مزه",
       "en": "a taste"
     },
     "status": "sourced",
@@ -343,6 +364,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "چهره، رخ؛ تصویر",
       "en": "face; picture"
     },
     "status": "sourced",
@@ -359,6 +381,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "مطالعه کردن، تحقیق کردن",
       "en": "to study, to research"
     },
     "status": "sourced",
@@ -375,6 +398,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "تحقیق، پژوهش",
       "en": "research"
     },
     "status": "sourced",
@@ -391,6 +415,7 @@
     "posFa": "حرف",
     "gender": "",
     "meaning": {
+      "fa": "حرف نهم الفبای پشتو",
       "en": "The ninth letter of the Pashto alphabet, written in the Arabic script; preceded by ځ and followed by څ."
     },
     "status": "sourced",

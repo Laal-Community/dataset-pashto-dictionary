@@ -7,6 +7,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "میزبان",
       "en": "host"
     },
     "status": "sourced",
@@ -23,6 +24,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "خانواده؛ اهل خانه",
       "en": "family; household"
     },
     "status": "sourced",
@@ -39,6 +41,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "فرج زن؛ فرج",
       "en": "vagina; vulva"
     },
     "status": "sourced",
@@ -55,6 +58,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "کردن، ساختن",
       "en": "to do, make"
     },
     "status": "sourced",
@@ -71,6 +75,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "حلق",
       "en": "pharynx"
     },
     "status": "sourced",
@@ -87,6 +92,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "کون، باسن، کفل",
       "en": "ass, butt, backside"
     },
     "status": "sourced",
@@ -103,6 +109,7 @@
     "posFa": "اسم خاص",
     "gender": "",
     "meaning": {
+      "fa": "کنر (ولایتی در افغانستان)",
       "en": "Kunar (a province of Afghanistan)"
     },
     "status": "sourced",
@@ -119,6 +126,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "توله‌سگ، بچهٔ حیوان",
       "en": "puppy, pup, whelp, cub"
     },
     "status": "sourced",
@@ -135,6 +143,7 @@
     "posFa": "اسم خاص",
     "gender": "",
     "meaning": {
+      "fa": "کوهات (شهری در ولسوالی کوهات، خیبرپښتونخوا، پاکستان)",
       "en": "Kohat (a city in Kohat district, Khyber Pakhtunkhwa, Pakistan)"
     },
     "status": "sourced",
@@ -151,6 +160,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "قلعه؛ سنگر؛ دژ، قلعهٔ مستحکم؛ خانه، اتاق",
       "en": "fort; stronghold; citadel, fortress; house, room"
     },
     "status": "sourced",
@@ -167,6 +177,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "اتاق، حجره",
       "en": "room, cell"
     },
     "status": "sourced",
@@ -183,6 +194,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "کوچه",
       "en": "alley"
     },
     "status": "sourced",
@@ -199,6 +211,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "خورد، کوچک",
       "en": "small"
     },
     "status": "sourced",
@@ -215,6 +228,7 @@
     "posFa": "صفت",
     "gender": "masculine",
     "meaning": {
+      "fa": "شیرین، نازدانه، دوست‌داشتنی",
       "en": "sweet, cute, adorable"
     },
     "status": "sourced",
@@ -231,6 +245,7 @@
     "posFa": "صفت",
     "gender": "masculine",
     "meaning": {
+      "fa": "کر، ناشنوا",
       "en": "deaf"
     },
     "status": "sourced",
@@ -247,6 +262,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "گوساله (گاو یا گاومیش)، بچهٔ گاومیش",
       "en": "calf (of a cow or buffalo), young buffalo"
     },
     "status": "sourced",
@@ -263,6 +279,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "کوچی",
       "en": "nomad"
     },
     "status": "sourced",
@@ -279,6 +296,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "کپه، کلبه (از نی یا علف)؛ مرغانچه (از نی یا علف)",
       "en": "cabin, hut, shack (made of cane or grass); henhouse (made of cane or grass)"
     },
     "status": "sourced",
@@ -295,6 +313,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "خانواده (نزد کوچی‌ها)؛ زن کوچی؛ اردوگاه کوچی؛ اثاثیه، سامان و ظروف خانه",
       "en": "family (among nomads); a nomad's wife; a nomad's camp; furniture, household goods and utensils"
     },
     "status": "sourced",
@@ -311,6 +330,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "کدو",
       "en": "pumpkin"
     },
     "status": "sourced",
@@ -327,6 +347,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "عیالمند، صاحب خانواده؛ کوچی، مرد عیالمند",
       "en": "family, having a family; nomad, man who has a family"
     },
     "status": "sourced",
@@ -343,6 +364,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "یک فعل",
       "en": "a verb"
     },
     "status": "sourced",
@@ -359,6 +381,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "خصلت، رفتار، اطوار",
       "en": "character, behaviour, mannerisms"
     },
     "status": "sourced",
@@ -375,6 +398,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "کاشت، کشت، تخم‌پاشی",
       "en": "seeding, planting, sowing"
     },
     "status": "sourced",
@@ -391,6 +415,7 @@
     "posFa": "حرف اضافهٔ پسین",
     "gender": "",
     "meaning": {
+      "fa": "در، داخل",
       "en": "in"
     },
     "status": "sourced",

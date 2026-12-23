@@ -7,6 +7,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "دویدن",
       "en": "a run"
     },
     "status": "sourced",
@@ -23,6 +24,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "خزان",
       "en": "Autumn"
     },
     "status": "sourced",
@@ -39,6 +41,7 @@
     "posFa": "ضمیر",
     "gender": "",
     "meaning": {
+      "fa": "ـمان (ضمیر متصل ملکی اول شخص جمع)؛ ـتان (ضمیر متصل ملکی دوم شخص جمع)",
       "en": "our (affixed form); your (affixed form, possessive of تاسو)"
     },
     "status": "sourced",
@@ -55,6 +58,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "موج",
       "en": "wave"
     },
     "status": "sourced",
@@ -71,6 +75,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "مادر",
       "en": "mother"
     },
     "status": "sourced",
@@ -87,6 +92,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "موسیقی",
       "en": "music"
     },
     "status": "sourced",
@@ -103,6 +109,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "موقف، جایگاه، دیدگاه",
       "en": "position, status, point of view"
     },
     "status": "sourced",
@@ -119,6 +126,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "یافتن، پیدا کردن",
       "en": "to find"
     },
     "status": "sourced",
@@ -135,6 +143,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "استمنا",
       "en": "masturbation"
     },
     "status": "sourced",
@@ -151,6 +160,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "استمنا کردن",
       "en": "to masturbate"
     },
     "status": "sourced",
@@ -167,6 +177,7 @@
     "posFa": "ضمیر",
     "gender": "",
     "meaning": {
+      "fa": "ما",
       "en": "we (plural first person)"
     },
     "status": "sourced",
@@ -183,6 +194,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "موش",
       "en": "mouse"
     },
     "status": "sourced",
@@ -199,6 +211,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "ماه",
       "en": "month"
     },
     "status": "sourced",
@@ -215,6 +228,7 @@
     "posFa": "عدد",
     "gender": "",
     "meaning": {
+      "fa": "میلیون",
       "en": "million"
     },
     "status": "sourced",
@@ -231,6 +245,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "محبت، عشق",
       "en": "love"
     },
     "status": "sourced",
@@ -247,6 +262,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "دوست داشتن، عشق ورزیدن",
       "en": "to love"
     },
     "status": "sourced",
@@ -263,6 +279,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "آفتاب",
       "en": "sun"
     },
     "status": "sourced",
@@ -279,6 +296,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "بازو",
       "en": "arm"
     },
     "status": "sourced",
@@ -295,6 +313,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "خاک، گل؛ ستون",
       "en": "dust, clay; pillar, column"
     },
     "status": "sourced",
@@ -311,6 +330,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "حرامزاده، فرزند نامشروع",
       "en": "bastard, illegitimate child"
     },
     "status": "sourced",
@@ -327,6 +347,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "زمین؛ خاک؛ فرش زمین؛ قلمرو",
       "en": "earth; soil; floor; territory"
     },
     "status": "sourced",
@@ -343,6 +364,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "زنبور عسل",
       "en": "bee"
     },
     "status": "sourced",
@@ -359,6 +381,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "شجاعت، دلیری، مردانگی، قهرمانی؛ بلوغ، مردانگی؛ سخاوت، جوانمردی",
       "en": "courage, valor, bravery, heroism; maturity, virility; generosity, magnanimity"
     },
     "status": "sourced",
@@ -375,6 +398,7 @@
     "posFa": "صوت",
     "gender": "",
     "meaning": {
+      "fa": "او بچیم، رفیق (خطاب به مرد)",
       "en": "dude; A term of address for man"
     },
     "status": "sourced",
@@ -391,6 +415,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "قتل، ترور",
       "en": "murder, assassination"
     },
     "status": "sourced",

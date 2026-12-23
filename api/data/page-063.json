@@ -7,6 +7,7 @@
     "posFa": "اسم خاص",
     "gender": "",
     "meaning": {
+      "fa": "یونان (کشوری در جنوب‌شرق اروپا)",
       "en": "Greece (a country in Southeastern Europe)"
     },
     "status": "sourced",
@@ -23,6 +24,7 @@
     "posFa": "حرف",
     "gender": "",
     "meaning": {
+      "fa": "حرف چهل‌وچهارم الفبای پشتو (ښځینه یې) که در آخر اسم‌ها و صفت‌های مؤنث با تکیه بر هجای آخر می‌آید",
       "en": "The forty-fourth letter of the Pashto alphabet, called ښځينه يې (ẍëźina ye) and written in the Arabic script; preceded by ی and followed by ئ; used at the end of feminine nouns and adjectives that have stress on the last syllable."
     },
     "status": "sourced",
@@ -39,6 +41,7 @@
     "posFa": "حرف",
     "gender": "",
     "meaning": {
+      "fa": "حرف چهل‌ودوم الفبای پشتو",
       "en": "The forty-second letter of the Pashto alphabet, written in the Arabic script; preceded by ي and followed by ی."
     },
     "status": "sourced",
@@ -55,6 +58,7 @@
     "posFa": "پسوند",
     "gender": "",
     "meaning": {
+      "fa": "پسوند سازندهٔ مؤنث اسم و صفت؛ نشانهٔ دوم‌شخص مفرد یا سوم‌شخص جمع مؤنث گذشتهٔ برخی فعل‌ها؛ سازندهٔ وجه وصفی مؤنث برخی فعل‌ها؛ پایان برخی پیش‌واژه‌های دوگانه",
       "en": "forms the feminine of nouns and adjectives; indicates the second person singular or past feminine third person plural of certain verbs; forms the feminine verbal participle of certain verbs; ends certain circumpositions"
     },
     "status": "sourced",
@@ -71,6 +75,7 @@
     "posFa": "عدد",
     "gender": "",
     "meaning": {
+      "fa": "۶ (شش)",
       "en": "6 (six)"
     },
     "status": "sourced",

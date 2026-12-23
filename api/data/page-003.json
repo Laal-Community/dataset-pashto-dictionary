@@ -7,6 +7,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "ارزان، کم‌قیمت",
       "en": "cheap, inexpensive"
     },
     "status": "sourced",
@@ -23,6 +24,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "اهمیت؛ ارزش",
       "en": "importance; value"
     },
     "status": "sourced",
@@ -39,6 +41,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "آرزو، خواهش؛ غم، اندوه؛ حسرت",
       "en": "wish, desire; sorrow; yearning"
     },
     "status": "sourced",
@@ -55,6 +58,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "اشتر دوکوهانه",
       "en": "Bactrian camel (a two humped camel)"
     },
     "status": "sourced",
@@ -71,6 +75,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "خار",
       "en": "thorn"
     },
     "status": "sourced",
@@ -87,6 +92,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "اسپ",
       "en": "horse"
     },
     "status": "sourced",
@@ -103,6 +109,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "استخدام",
       "en": "employment"
     },
     "status": "sourced",
@@ -119,6 +126,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "استقلال",
       "en": "independence"
     },
     "status": "sourced",
@@ -135,6 +143,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "فرستادن",
       "en": "to send"
     },
     "status": "sourced",
@@ -151,6 +160,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "مسکن، اقامتگاه",
       "en": "dwelling, residence"
     },
     "status": "sourced",
@@ -167,6 +177,7 @@
     "posFa": "اسم خاص",
     "gender": "masculine",
     "meaning": {
+      "fa": "اسد (برج)",
       "en": "Leo"
     },
     "status": "sourced",
@@ -183,6 +194,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "شیر",
       "en": "lion"
     },
     "status": "sourced",
@@ -199,6 +211,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "اسلام",
       "en": "Islam"
     },
     "status": "sourced",
@@ -215,6 +228,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "اسلامی",
       "en": "Islamic"
     },
     "status": "sourced",
@@ -231,6 +245,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "آسمان؛ بهشت",
       "en": "sky; heaven"
     },
     "status": "sourced",
@@ -247,6 +262,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "آسمانی (رنگ)",
       "en": "sky blue"
     },
     "status": "sourced",
@@ -263,6 +279,7 @@
     "posFa": "اسم خاص",
     "gender": "feminine",
     "meaning": {
+      "fa": "آسترالیا (کشور)؛ آسترالیا (قاره)",
       "en": "Australia (a country consisting of a main island, the island of Tasmania and other smaller islands, located in Oceania; historically, a collection of former colonies of the British Empire); Australia (a continent consisting of the land on the Australian tectonic plate, i.e. Australia, New Guinea and intervening islands)"
     },
     "status": "sourced",
@@ -279,6 +296,7 @@
     "posFa": "اسم خاص",
     "gender": "feminine",
     "meaning": {
+      "fa": "اسپانیا (کشوری در جنوب اروپا)",
       "en": "Spain (a country in Southern Europe, including most of the Iberian peninsula)"
     },
     "status": "sourced",
@@ -295,6 +313,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "مادیان",
       "en": "mare"
     },
     "status": "sourced",
@@ -311,6 +330,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "اسکیمو",
       "en": "Eskimo"
     },
     "status": "sourced",
@@ -327,6 +347,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "اعلان، اطلاعیه؛ اعلان تجارتی",
       "en": "announcement; advertisement"
     },
     "status": "sourced",
@@ -343,6 +364,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "خار",
       "en": "thorn"
     },
     "status": "sourced",
@@ -359,6 +381,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "پوشیدن",
       "en": "to wear, dress, put on"
     },
     "status": "sourced",
@@ -375,6 +398,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "خمیر کردن",
       "en": "to knead"
     },
     "status": "sourced",
@@ -391,6 +415,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "افغان",
       "en": "Afghan"
     },
     "status": "sourced",

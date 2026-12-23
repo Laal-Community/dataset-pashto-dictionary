@@ -6,7 +6,7 @@
 window.DATASET_CONFIG = {
   id: "pashto-dictionary",
   title: "قاموس پښتو",
-  description: "یک API عمومی و رایگان از واژه‌های پشتو با نویسه‌گردانی لاتین، نوع دستوری، جنس و معنی انگلیسی، همراه با منبع هر مدخل",
+  description: "یک API عمومی و رایگان از واژه‌های پشتو با نویسه‌گردانی لاتین، نوع دستوری، جنس و معنی دری و انگلیسی، همراه با منبع هر مدخل",
   repository: "https://github.com/Laal-Community/dataset-pashto-dictionary",
   publicBaseUrl: "https://laal-community.github.io",
   manifestUrl: "./api/manifest.json",

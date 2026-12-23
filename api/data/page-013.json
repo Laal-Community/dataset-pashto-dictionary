@@ -7,6 +7,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "جوان، پسر، بچه",
       "en": "lad, fellow, boy"
     },
     "status": "sourced",
@@ -23,6 +24,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "شراب",
       "en": "wine"
     },
     "status": "sourced",
@@ -39,6 +41,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "آدم پولدار؛ ثروتمند",
       "en": "affluent (person)"
     },
     "status": "sourced",
@@ -55,6 +58,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "کمپل؛ لحاف",
       "en": "blanket"
     },
     "status": "sourced",
@@ -71,6 +75,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "درخت بکاین (Melia azedarach)",
       "en": "chinaberry (melia azedarach)"
     },
     "status": "sourced",
@@ -87,6 +92,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "لنگی؛ دستار",
       "en": "turban"
     },
     "status": "sourced",
@@ -103,6 +109,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "باغ؛ باغ میوه",
       "en": "garden; orchard"
     },
     "status": "sourced",
@@ -119,6 +126,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "وزوز",
       "en": "buzzing"
     },
     "status": "sourced",
@@ -135,6 +143,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "باغبان",
       "en": "gardener"
     },
     "status": "sourced",
@@ -151,6 +160,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "پَر",
       "en": "feather"
     },
     "status": "sourced",
@@ -167,6 +177,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "زنگ برقی؛ وزوزکن",
       "en": "buzzer"
     },
     "status": "sourced",
@@ -183,6 +194,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "بی‌جان؛ نفس‌بریده",
       "en": "inanimate; breathless"
     },
     "status": "sourced",
@@ -199,6 +211,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "بی‌شرم؛ بی‌حیا",
       "en": "shameless"
     },
     "status": "sourced",
@@ -215,6 +228,7 @@
     "posFa": "حرف اضافه",
     "gender": "",
     "meaning": {
+      "fa": "بدون؛ بی",
       "en": "without"
     },
     "status": "sourced",
@@ -231,6 +245,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "ناعادل؛ بی‌انصاف",
       "en": "just, unfair"
     },
     "status": "sourced",
@@ -247,6 +262,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "بی‌جان",
       "en": "lifeless"
     },
     "status": "sourced",
@@ -263,6 +279,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "بی‌ارزش؛ بی‌فایده",
       "en": "worthless, useless"
     },
     "status": "sourced",
@@ -279,6 +296,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "کاملاً؛ بسیار",
       "en": "completely, very"
     },
     "status": "sourced",
@@ -295,6 +313,7 @@
     "posFa": "قید",
     "gender": "",
     "meaning": {
+      "fa": "بسیار؛ به حد زیاد",
       "en": "very, to a great extent"
     },
     "status": "sourced",
@@ -311,6 +330,7 @@
     "posFa": "قید",
     "gender": "",
     "meaning": {
+      "fa": "دوباره؛ پس",
       "en": "back, again"
     },
     "status": "sourced",
@@ -327,6 +347,7 @@
     "posFa": "پیشوند",
     "gender": "",
     "meaning": {
+      "fa": "پیشوند به معنای «بی»، «بدون» و «نا»",
       "en": "without; dis-, -less"
     },
     "status": "sourced",
@@ -343,6 +364,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "جدا؛ متمایز",
       "en": "separate; distinct"
     },
     "status": "sourced",
@@ -359,6 +381,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "جدا جدا؛ گوناگون؛ مختلف",
       "en": "separate, various, different"
     },
     "status": "sourced",
@@ -375,6 +398,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "جدایی؛ فراق",
       "en": "separation"
     },
     "status": "sourced",
@@ -391,6 +415,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "آبخور، ناوه؛ شاخهٔ دریا؛ جزیرهٔ کوچک، ریگزار میان دریا، کم‌عمقی",
       "en": "trough, gutter; branch (of a river); small island, sand bar, shallows"
     },
     "status": "sourced",

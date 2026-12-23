@@ -4,11 +4,11 @@
   <a href="README.md">دری</a> | <a href="README.ps.md">پښتو</a>
 </p>
 
-یو عام او وړیا API د **پښتو کلمو**، د لاتیني لیکدود، ګرامري ډول، جنس او انګلیسي مانا سره، او د هرې کلمې سرچینه.
+یو عام او وړیا API د **پښتو کلمو**، د لاتیني لیکدود، ګرامري ډول، جنس دري او انګلیسي مانا سره، او د هرې کلمې سرچینه.
 
 دا پروژه د [لعل کمیونټي (Laal Community)](https://github.com/Laal-Community) د خلاصو معلوماتو برخه ده. معلومات د ثابتو فایلونو په توګه د GitHub Pages له لارې وړاندې کېږي؛ نو د API کلیدي، نوملیکنې یا ځانګړي سرور اړتیا نشته.
 
-> **یادونه:** دا ۰٫۱ نسخه ۱۵۵۵ کلمې لري. ټولې کلمې د انګلیسي ویکي‌سیند (Wiktionary) له پښتو برخې راغلي دي او باید د پښتو ویونکو لخوا بیا وکتل شي او پراخې شي. دري مانا لا نه ده ورزیاته شوې.
+> **یادونه:** دا ۰٫۲ نسخه ۱۵۵۵ کلمې لري. کلمې، لاتیني لیکدود او انګلیسي مانا د انګلیسي ویکي‌سیند (Wiktionary) له پښتو برخې راغلي دي. دري مانا (`meaning.fa`) لعل کمیونټي له انګلیسي مانا ژباړلې ده او باید د ویونکو لخوا بیا وکتل شي.
 
 ## معلوماتو ته لاسرسی
 
@@ -21,7 +21,7 @@ curl -L "https://laal-community.github.io/dataset-pashto-dictionary/api/pashto-d
 
 ## د معلوماتو جوړښت
 
-هره کلمه په `entries` کې دا برخې لري: `id`، `word` (پښتو کلمه)، `roman` (لاتیني لیکدود)، `pos` (ګرامري ډول)، `posFa`، `gender` (`masculine` نارینه، `feminine` ښځینه)، `meaning.en` (انګلیسي مانا)، `status`، `sources` او `url`. سرچینې په `sources` کې دي.
+هره کلمه په `entries` کې دا برخې لري: `id`، `word` (پښتو کلمه)، `roman` (لاتیني لیکدود)، `pos` (ګرامري ډول)، `posFa`، `gender` (`masculine` نارینه، `feminine` ښځینه)، `meaning.fa` (دري مانا)، `meaning.en` (انګلیسي مانا)، `status`، `sources` او `url`. سرچینې په `sources` کې دي.
 
 بېلګه:
 
@@ -33,7 +33,7 @@ curl -L "https://laal-community.github.io/dataset-pashto-dictionary/api/pashto-d
   "pos": "noun",
   "posFa": "اسم",
   "gender": "masculine",
-  "meaning": { "en": "house" },
+  "meaning": { "fa": "خانه", "en": "house" },
   "status": "sourced",
   "sources": ["wiktionary"],
   "url": "https://en.wiktionary.org/wiki/%DA%A9%D9%88%D8%B1#Pashto"

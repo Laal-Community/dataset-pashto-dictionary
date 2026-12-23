@@ -7,6 +7,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "برړه، نوعی پیچک (Periploca aphylla)",
       "en": "Periploca aphylla, a silk vine"
     },
     "status": "sourced",
@@ -23,6 +24,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "پیروزی، کامیابی",
       "en": "victory, success"
     },
     "status": "sourced",
@@ -39,6 +41,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "پیروزی، کامیابی",
       "en": "victory, success"
     },
     "status": "sourced",
@@ -55,6 +58,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "بریدمل",
       "en": "lieutenant"
     },
     "status": "sourced",
@@ -71,6 +75,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "بروت",
       "en": "moustache"
     },
     "status": "sourced",
@@ -87,6 +92,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "دهقان؛ کشاورز",
       "en": "farmer; peasant"
     },
     "status": "sourced",
@@ -103,6 +109,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "سرویس، بس",
       "en": "bus"
     },
     "status": "sourced",
@@ -119,6 +126,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "موسم باران‌های موسمی",
       "en": "monsoon (tropical rainy season)"
     },
     "status": "sourced",
@@ -135,6 +143,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "انگیزه، سبب؛ رستاخیز",
       "en": "incentive, cause; resurrection"
     },
     "status": "sourced",
@@ -151,6 +160,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "بغاوت، شورش مسلحانه",
       "en": "rebellion, armed resistance"
     },
     "status": "sourced",
@@ -167,6 +177,7 @@
     "posFa": "اسم خاص",
     "gender": "",
     "meaning": {
+      "fa": "بغداد (پایتخت عراق)",
       "en": "Baghdad (the capital city of Iraq)"
     },
     "status": "sourced",
@@ -183,6 +194,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "دلال فحشا؛ قوّاد",
       "en": "pimp"
     },
     "status": "sourced",
@@ -199,6 +211,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "رخسار؛ گونه",
       "en": "cheek"
     },
     "status": "sourced",
@@ -215,6 +228,7 @@
     "posFa": "صفت",
     "gender": "masculine",
     "meaning": {
+      "fa": "دیگر؛ بعدی",
       "en": "other; next"
     },
     "status": "sourced",
@@ -231,6 +245,7 @@
     "posFa": "قید",
     "gender": "",
     "meaning": {
+      "fa": "دفعهٔ بعد",
       "en": "next time"
     },
     "status": "sourced",
@@ -247,6 +262,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "هیولا؛ بلا",
       "en": "monster"
     },
     "status": "sourced",
@@ -263,6 +279,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "بلبل",
       "en": "nightingale"
     },
     "status": "sourced",
@@ -279,6 +296,7 @@
     "posFa": "اسم خاص",
     "gender": "masculine",
     "meaning": {
+      "fa": "بلغاریا (کشوری در جنوب‌شرق اروپا)",
       "en": "Bulgaria (a country in Southeastern Europe)"
     },
     "status": "sourced",
@@ -295,6 +313,7 @@
     "posFa": "اسم خاص",
     "gender": "feminine",
     "meaning": {
+      "fa": "بلغاریا (کشوری در جنوب‌شرق اروپا)",
       "en": "Bulgaria (a country in Southeastern Europe)"
     },
     "status": "sourced",
@@ -311,6 +330,7 @@
     "posFa": "اسم خاص",
     "gender": "feminine",
     "meaning": {
+      "fa": "بلغاریا (کشوری در جنوب‌شرق اروپا)",
       "en": "Bulgaria (a country in Southeastern Europe)"
     },
     "status": "sourced",
@@ -327,6 +347,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "صدا زدن؛ دعوت کردن",
       "en": "to call; to invite"
     },
     "status": "sourced",
@@ -343,6 +364,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "قطعه (واحد نظامی)؛ گروهی از مردم",
       "en": "platoon; group of people"
     },
     "status": "sourced",
@@ -359,6 +381,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "هَوو",
       "en": "co-wife"
     },
     "status": "sourced",
@@ -375,6 +398,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "تجارت؛ سوداگری",
       "en": "trade"
     },
     "status": "sourced",
@@ -391,6 +415,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "بندر؛ لنگرگاه؛ گذرگاه سرحدی",
       "en": "port; harbour; border (crossing)"
     },
     "status": "sourced",

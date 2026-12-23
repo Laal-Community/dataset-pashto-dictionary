@@ -7,6 +7,7 @@
     "posFa": "قید",
     "gender": "",
     "meaning": {
+      "fa": "آن‌جا",
       "en": "there"
     },
     "status": "sourced",
@@ -23,6 +24,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "آهو",
       "en": "deer"
     },
     "status": "sourced",
@@ -39,6 +41,7 @@
     "posFa": "صفت",
     "gender": "masculine",
     "meaning": {
+      "fa": "هوشیار؛ عاقل",
       "en": "intelligent; rational"
     },
     "status": "sourced",
@@ -55,6 +58,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "رضایت",
       "en": "consent"
     },
     "status": "sourced",
@@ -71,6 +75,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "امید",
       "en": "hope"
     },
     "status": "sourced",
@@ -87,6 +92,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "کوشش",
       "en": "effort"
     },
     "status": "sourced",
@@ -103,6 +109,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "انگیزه؛ امید؛ کوشش",
       "en": "motivation; hope; effort"
     },
     "status": "sourced",
@@ -119,6 +126,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "تخم",
       "en": "egg"
     },
     "status": "sourced",
@@ -135,6 +143,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "فراموش‌شده",
       "en": "forgotten"
     },
     "status": "sourced",
@@ -151,6 +160,7 @@
     "posFa": "اسم خاص",
     "gender": "feminine",
     "meaning": {
+      "fa": "نام دخترانه، هېلۍ",
       "en": "a female given name, Helai"
     },
     "status": "sourced",
@@ -167,6 +177,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "مرغابی، اردک، مرغابی کوچک؛ پرندهٔ آبی",
       "en": "duck, pochard, teal; waterfowl"
     },
     "status": "sourced",
@@ -183,6 +194,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "کشور؛ وطن",
       "en": "country; homeland"
     },
     "status": "sourced",
@@ -199,6 +211,7 @@
     "posFa": "حرف",
     "gender": "",
     "meaning": {
+      "fa": "حرف سی‌وهشتم الفبای پشتو",
       "en": "The thirty-eighth letter of the Pashto alphabet, written in the Arabic script; preceded by ڼ and followed by ه."
     },
     "status": "sourced",
@@ -215,6 +228,7 @@
     "posFa": "صوت",
     "gender": "",
     "meaning": {
+      "fa": "آخ",
       "en": "ouch"
     },
     "status": "sourced",
@@ -231,6 +245,7 @@
     "posFa": "اسم خاص",
     "gender": "masculine",
     "meaning": {
+      "fa": "هیمالیا",
       "en": "Himalayas"
     },
     "status": "sourced",
@@ -247,6 +262,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "جای برف؛ خانهٔ برف",
       "en": "place/home of snow"
     },
     "status": "sourced",
@@ -263,6 +279,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "برف",
       "en": "snow"
     },
     "status": "sourced",
@@ -279,6 +296,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "سرک، جاده",
       "en": "street, avenue"
     },
     "status": "sourced",
@@ -295,6 +313,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "اختیار، صلاحیت",
       "en": "authority"
     },
     "status": "sourced",
@@ -311,6 +330,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "حاکم؛ کسی که زمام حکومت را در دست دارد",
       "en": "ruler: one who holds the reins of government."
     },
     "status": "sourced",
@@ -327,6 +347,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "بیرون شدن",
       "en": "of ; to gout."
     },
     "status": "sourced",
@@ -343,6 +364,7 @@
     "posFa": "صوت",
     "gender": "",
     "meaning": {
+      "fa": "آخ",
       "en": "ouch"
     },
     "status": "sourced",
@@ -359,6 +381,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "وقت",
       "en": "time"
     },
     "status": "sourced",
@@ -375,6 +398,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "آباد؛ فراوان",
       "en": "prosperous; abundant"
     },
     "status": "sourced",
@@ -391,6 +415,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "آباد کردن، ساختن",
       "en": "to populate, build"
     },
     "status": "sourced",

@@ -7,6 +7,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "گاو نر، نره‌گاو",
       "en": "ox, bull"
     },
     "status": "sourced",
@@ -23,6 +24,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "روغن خوراکی؛ روغن زرد، روغن حیوانی",
       "en": "cooking oil; purified fat, ghee"
     },
     "status": "sourced",
@@ -39,6 +41,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "گوش",
       "en": "ear"
     },
     "status": "sourced",
@@ -55,6 +58,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "گوش دادن",
       "en": "to listen"
     },
     "status": "sourced",
@@ -71,6 +75,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "خواستن؛ درخواست کردن",
       "en": "to want; to request"
     },
     "status": "sourced",
@@ -87,6 +92,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "گوشت",
       "en": "meat"
     },
     "status": "sourced",
@@ -103,6 +109,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "گاوهای نر، نره‌گاوها",
       "en": "oxen, bulls"
     },
     "status": "sourced",
@@ -119,6 +126,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "آلت تناسلی مرد، کیر",
       "en": "penis, dick, cock"
     },
     "status": "sourced",
@@ -135,6 +143,7 @@
     "posFa": "صفت",
     "gender": "masculine",
     "meaning": {
+      "fa": "کلان، بزرگ",
       "en": "big"
     },
     "status": "sourced",
@@ -151,6 +160,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "کلان؛ وزن",
       "en": "big; weight"
     },
     "status": "sourced",
@@ -167,6 +177,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "عف‌عف، پارس",
       "en": "barking"
     },
     "status": "sourced",
@@ -183,6 +194,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "عف‌عف کردن، پارس کردن",
       "en": "to bark"
     },
     "status": "sourced",
@@ -199,6 +211,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "به پارس واداشتن",
       "en": "to cause to bark"
     },
     "status": "sourced",
@@ -215,6 +228,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "غریدن (شیر یا ببر)",
       "en": "to roar (tiger or lion)"
     },
     "status": "sourced",
@@ -231,6 +245,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "عضو، اندام؛ عضله",
       "en": "member, organ; muscle"
     },
     "status": "sourced",
@@ -247,6 +262,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "سخن گفتن، گپ زدن",
       "en": "to speak"
     },
     "status": "sourced",
@@ -263,6 +279,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "غلتاندن",
       "en": "to roll"
     },
     "status": "sourced",
@@ -279,6 +296,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "جولا، عنکبوت",
       "en": "spider"
     },
     "status": "sourced",
@@ -295,6 +313,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "آغوش، بغل؛ یک بغل (بار)؛ کشتی‌گیری",
       "en": "embrace; armful; wrestling"
     },
     "status": "sourced",
@@ -311,6 +330,7 @@
     "posFa": "پسوند",
     "gender": "",
     "meaning": {
+      "fa": "پسوندی که به اسم و صفت افزوده می‌شود و اسم حالت می‌سازد («حالت X بودن»)؛ ـی، ـیت",
       "en": "a suffix added to nouns and adjectives to form nouns with stative meaning (\"the state of being X\"): -ness, -hood, -ship"
     },
     "status": "sourced",
@@ -327,6 +347,7 @@
     "posFa": "پسوند",
     "gender": "",
     "meaning": {
+      "fa": "پسوندی که به اسم و صفت افزوده می‌شود و اسم مکان می‌سازد («جای X»)؛ ـستان، ـگاه",
       "en": "a suffix added to nouns and adjectives to form nouns of location \"the place of X\""
     },
     "status": "sourced",
@@ -343,6 +364,7 @@
     "posFa": "پسوند",
     "gender": "",
     "meaning": {
+      "fa": "پسوندی که به صفت‌های اصیل پشتو افزوده می‌شود و اسم معنا می‌سازد؛ ـی، ـیت",
       "en": "a suffix added to native Pashto adjectives to form abstract nouns: -ment, -cy"
     },
     "status": "sourced",
@@ -359,6 +381,7 @@
     "posFa": "پسوند",
     "gender": "masculine",
     "meaning": {
+      "fa": "پسوندی که در نام چند قبیلهٔ پشتون عضویت در قبیله را نشان می‌دهد؛ ـزی",
       "en": "Suffix denoting the member of the tribe in several Pashtun tribes."
     },
     "status": "sourced",
@@ -375,6 +398,7 @@
     "posFa": "پسوند",
     "gender": "",
     "meaning": {
+      "fa": "پسوند سازندهٔ اسم فاعل برای دارندهٔ هنر یا مهارت؛ صفت‌هایی مربوط به گلو (غاړه) نیز می‌سازد",
       "en": "forms actor/agent nouns possessing an art or skill; creates adjectives related to the throat غاړه"
     },
     "status": "sourced",
@@ -391,6 +415,7 @@
     "posFa": "پسوند",
     "gender": "",
     "meaning": {
+      "fa": "پسوندی که به فعل افزوده می‌شود و اسم حالت می‌سازد؛ ـش، ـی",
       "en": "a suffix added to verbs to form stative nouns (the state of being X): -ship, -ity, -tion"
     },
     "status": "sourced",

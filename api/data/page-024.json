@@ -7,6 +7,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "زاده شدن، تولد شدن",
       "en": "to be born"
     },
     "status": "sourced",
@@ -23,6 +24,7 @@
     "posFa": "حرف",
     "gender": "",
     "meaning": {
+      "fa": "حرف بیست‌ویکم الفبای پشتو",
       "en": "The twenty-first letter of the Pashto alphabet, written in the Arabic script; preceded by ږ and followed by ش."
     },
     "status": "sourced",
@@ -39,6 +41,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "نفس؛ جان؛ گلو؛ بوی بد، گند",
       "en": "breath; soul; throat; stink, reek"
     },
     "status": "sourced",
@@ -55,6 +58,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "سبزی، سبزیجات",
       "en": "vegetables, greens"
     },
     "status": "sourced",
@@ -71,6 +75,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "صابون",
       "en": "soap"
     },
     "status": "sourced",
@@ -87,6 +92,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "پس‌انداز کردن، نگه داشتن (برای آینده)؛ استخدام کردن (خدمتکار و غیره)، نگهداری کردن (مواشی)؛ حفظ کردن (روابط نیک)؛ مراقبت کردن، سرپرستی کردن",
       "en": "to save up, to spare (for future use); to hire (a servant, etc), to keep (livestock); to maintain (good connections); to care, to look after"
     },
     "status": "sourced",
@@ -103,6 +109,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "ساحل",
       "en": "coast"
     },
     "status": "sourced",
@@ -119,6 +126,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "ساحلی",
       "en": "coastal"
     },
     "status": "sourced",
@@ -135,6 +143,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "ساده، بی‌تکلف، بی‌ریا، بی‌پیرایه، ابتدایی؛ ساده‌لوح، زودباور؛ کم‌فهم، کندذهن؛ خالص، بی‌آلایش",
       "en": "simple, uncomplicated, unpretentious, artless, primitive; simple-minded, credulous, naïve; short-witted, mentally limited; pure, without contaminants"
     },
     "status": "sourced",
@@ -151,6 +160,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "فریبکار، شیاد، دغل‌باز",
       "en": "swindler, imposter, cheat"
     },
     "status": "sourced",
@@ -167,6 +177,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "نجیب، اصیل‌زاده، اشراف‌زاده",
       "en": "noble, of noble birth, aristocrat"
     },
     "status": "sourced",
@@ -183,6 +194,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "ساون (ماه شراونه در تقویم هندی)",
       "en": "Shraavana"
     },
     "status": "sourced",
@@ -199,6 +211,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "کاملاً؛ سراسر؛ به‌طور کامل",
       "en": "wholly; entirely; completely"
     },
     "status": "sourced",
@@ -215,6 +228,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "ساچمه",
       "en": "buckshot"
     },
     "status": "sourced",
@@ -231,6 +245,7 @@
     "posFa": "اسم خاص",
     "gender": "",
     "meaning": {
+      "fa": "بیساک (ماه دوم تقویم بکرمی)",
       "en": "Vaisakha (second month of the Vikrami calendar)"
     },
     "status": "sourced",
@@ -247,6 +262,7 @@
     "posFa": "ضمیر",
     "gender": "",
     "meaning": {
+      "fa": "از تو، مال تو (ملکی «ته»)",
       "en": "your (possessive of ته)"
     },
     "status": "sourced",
@@ -263,6 +279,7 @@
     "posFa": "ضمیر",
     "gender": "",
     "meaning": {
+      "fa": "از شما، مال شما (جمع)؛ از شما (مفرد، احترامی)",
       "en": "your (plural); your (singular, formal)"
     },
     "status": "sourced",
@@ -279,6 +296,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "ستودن، تعریف کردن",
       "en": "to praise"
     },
     "status": "sourced",
@@ -295,6 +313,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "بزرگ، کلان، عظیم",
       "en": "large, great, big"
     },
     "status": "sourced",
@@ -311,6 +330,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "چشم",
       "en": "eye"
     },
     "status": "sourced",
@@ -327,6 +347,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "انتظار کشیدن، چشم به راه بودن",
       "en": "to wait"
     },
     "status": "sourced",
@@ -343,6 +364,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "سوزن؛ درفش؛ سنجاق؛ پیچکاری",
       "en": "needle; awl; pin; syringe"
     },
     "status": "sourced",
@@ -359,6 +381,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "آسمان‌خراش",
       "en": "skyscraper"
     },
     "status": "sourced",
@@ -375,6 +398,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "ستاره",
       "en": "star"
     },
     "status": "sourced",
@@ -391,6 +415,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "خسته کردن؛ از پا انداختن",
       "en": "to tire; to exhaust"
     },
     "status": "sourced",

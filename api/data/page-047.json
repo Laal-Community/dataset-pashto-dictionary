@@ -7,6 +7,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "انسان‌شناسی",
       "en": "anthropology"
     },
     "status": "sourced",
@@ -23,6 +24,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "انسان؛ آدم؛ شخص",
       "en": "human; man; person"
     },
     "status": "sourced",
@@ -39,6 +41,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "شکاری",
       "en": "hunter"
     },
     "status": "sourced",
@@ -55,6 +58,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "سخنگو",
       "en": "spokesman"
     },
     "status": "sourced",
@@ -71,6 +75,7 @@
     "posFa": "اسم خاص",
     "gender": "",
     "meaning": {
+      "fa": "ویتنام (کشوری در جنوب‌شرق آسیا)",
       "en": "Vietnam (a country in Southeast Asia)"
     },
     "status": "sourced",
@@ -87,6 +92,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "خون",
       "en": "blood"
     },
     "status": "sourced",
@@ -103,6 +109,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "ترس",
       "en": "fear"
     },
     "status": "sourced",
@@ -119,6 +126,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "ترساندن",
       "en": "to frighten, to scare, to terrify"
     },
     "status": "sourced",
@@ -135,6 +143,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "ترسیدن",
       "en": "to be afraid, to be scared"
     },
     "status": "sourced",
@@ -151,6 +160,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "موی‌ها",
       "en": "hair"
     },
     "status": "sourced",
@@ -167,6 +177,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "موی",
       "en": "hair"
     },
     "status": "sourced",
@@ -183,6 +194,7 @@
     "posFa": "حرف",
     "gender": "",
     "meaning": {
+      "fa": "حرف چهل‌ویکم الفبای پشتو",
       "en": "The forty-first letter of the Pashto alphabet, written in the Arabic script; preceded by ۀ and followed by ې."
     },
     "status": "sourced",
@@ -199,6 +211,7 @@
     "posFa": "پسوند",
     "gender": "",
     "meaning": {
+      "fa": "پسوند سوم‌شخص جمع فعل مضارع؛ در آخر اسم و صفت نشانهٔ مذکر مفرد حالت غیرمستقیم یا جمع حالت مستقیم؛ در صفت‌های صرف‌ناپذیر",
       "en": "indicates the third person plural present form of verbs; at the end of nouns and adjectives, indicates that the word is masculine in the singular oblique case or plural direct case; used in the non-declining adjective class"
     },
     "status": "sourced",
@@ -215,6 +228,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "یاد، خاطره",
       "en": "memory"
     },
     "status": "sourced",
@@ -231,6 +245,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "هستم",
       "en": "am."
     },
     "status": "sourced",
@@ -247,6 +262,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "پادشاهی پشتون، احتمالاً جمشید (که یِما نامیده می‌شد)",
       "en": "A Pashtun king, perhaps Jamshid (who was called Yima)."
     },
     "status": "sourced",
@@ -263,6 +279,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "قُطاس، یاک",
       "en": "yak"
     },
     "status": "sourced",
@@ -279,6 +296,7 @@
     "posFa": "عدد",
     "gender": "",
     "meaning": {
+      "fa": "یک",
       "en": "one"
     },
     "status": "sourced",
@@ -295,6 +313,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "بیل",
       "en": "spade"
     },
     "status": "sourced",
@@ -311,6 +330,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "مسافر",
       "en": "traveller"
     },
     "status": "sourced",
@@ -327,6 +347,7 @@
     "posFa": "عدد",
     "gender": "",
     "meaning": {
+      "fa": "یازده",
       "en": "eleven"
     },
     "status": "sourced",
@@ -343,6 +364,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "خرس",
       "en": "bear"
     },
     "status": "sourced",
@@ -359,6 +381,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "یگانه، تنها؛ هم‌نظر، متفق",
       "en": "single, sole; unanimous, agreed"
     },
     "status": "sourced",
@@ -375,6 +398,7 @@
     "posFa": "ضمیر",
     "gender": "",
     "meaning": {
+      "fa": "ـش (ضمیر متصل سوم‌شخص مفرد)؛ ـشان (ضمیر متصل سوم‌شخص جمع)",
       "en": "his (affixed form); her (affixed form); its (affixed form); their (affixed form)"
     },
     "status": "sourced",
@@ -391,6 +415,7 @@
     "posFa": "حرف",
     "gender": "",
     "meaning": {
+      "fa": "حرکهٔ مصوت در پشتو برای نشان دادن یک آوا",
       "en": "A vowel diacritic used in Pashto to represent the sound"
     },
     "status": "sourced",

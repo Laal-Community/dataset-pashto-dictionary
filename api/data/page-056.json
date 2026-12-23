@@ -7,6 +7,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "داکو، راهزن",
       "en": "bandit"
     },
     "status": "sourced",
@@ -23,6 +24,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "سنگ، تخته‌سنگ",
       "en": "rock, stone"
     },
     "status": "sourced",
@@ -39,6 +41,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "چاق، تنومند",
       "en": "thick, heavy in build"
     },
     "status": "sourced",
@@ -55,6 +58,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "فیر، صدای تفنگ",
       "en": "gunshot"
     },
     "status": "sourced",
@@ -71,6 +75,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "گروه؛ ازدحام مردم",
       "en": "group; mob"
     },
     "status": "sourced",
@@ -87,6 +92,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "سماق",
       "en": "sumac"
     },
     "status": "sourced",
@@ -103,6 +109,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "حوض؛ برکه، تالاب",
       "en": "pool; pond"
     },
     "status": "sourced",
@@ -119,6 +126,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "لاغر",
       "en": "thin"
     },
     "status": "sourced",
@@ -135,6 +143,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "نوع، قسم؛ مدل، مارک؛ طرز، شیوه، خصلت؛ فیشن، لباس",
       "en": "sort, variety; model, brand; manner, way, character; fashion, attire"
     },
     "status": "sourced",
@@ -151,6 +160,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "فیشنی، مُد روز",
       "en": "fashionable"
     },
     "status": "sourced",
@@ -167,6 +177,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "غذا، نان؛ نان",
       "en": "food, meal; bread"
     },
     "status": "sourced",
@@ -183,6 +194,7 @@
     "posFa": "قید",
     "gender": "",
     "meaning": {
+      "fa": "بسیار، زیاد",
       "en": "very, much, many"
     },
     "status": "sourced",
@@ -199,6 +211,7 @@
     "posFa": "صفت",
     "gender": "masculine",
     "meaning": {
+      "fa": "پُر",
       "en": "full"
     },
     "status": "sourced",
@@ -215,6 +228,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "دشت، میدان؛ ساحه، چوک؛ زمین، محل؛ میدان، عرصه",
       "en": "steppe, field; area, square; ground, area, site; arena, field"
     },
     "status": "sourced",
@@ -231,6 +245,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "آلت تناسلی مرد",
       "en": "penis"
     },
     "status": "sourced",
@@ -247,6 +262,7 @@
     "posFa": "حرف",
     "gender": "",
     "meaning": {
+      "fa": "حرف هفدهم الفبای پشتو",
       "en": "The seventeenth letter of the Pashto alphabet, written in the Arabic script; preceded by ر and followed by ز."
     },
     "status": "sourced",
@@ -263,6 +279,7 @@
     "posFa": "صفت",
     "gender": "masculine",
     "meaning": {
+      "fa": "کور، نابینا",
       "en": "blind"
     },
     "status": "sourced",
@@ -279,6 +296,7 @@
     "posFa": "حرف",
     "gender": "",
     "meaning": {
+      "fa": "حرف بیستم الفبای پشتو",
       "en": "The twentieth letter of the Pashto alphabet, written in the Arabic script; preceded by ژ and followed by س."
     },
     "status": "sourced",
@@ -295,6 +313,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "شانه، شانهٔ مو",
       "en": "comb"
     },
     "status": "sourced",
@@ -311,6 +330,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "ریش",
       "en": "beard"
     },
     "status": "sourced",
@@ -327,6 +347,7 @@
     "posFa": "حرف",
     "gender": "",
     "meaning": {
+      "fa": "حرف نزدهم الفبای پشتو",
       "en": "The nineteenth letter of the Pashto alphabet, written in the Arabic script; preceded by ز and followed by ږ."
     },
     "status": "sourced",
@@ -343,6 +364,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "الاشه، فک",
       "en": "jaw"
     },
     "status": "sourced",
@@ -359,6 +381,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "ترجمه کردن",
       "en": "to translate"
     },
     "status": "sourced",
@@ -375,6 +398,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "ترجمه",
       "en": "translation"
     },
     "status": "sourced",
@@ -391,6 +415,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "زبان؛ زبان (عضو بدن)؛ کلمه",
       "en": "language; tongue; word"
     },
     "status": "sourced",

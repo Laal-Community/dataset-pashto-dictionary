@@ -7,6 +7,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "دوختن",
       "en": "to sew"
     },
     "status": "sourced",
@@ -23,6 +24,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "صبح",
       "en": "morning"
     },
     "status": "sourced",
@@ -39,6 +41,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "گذرگاه آب؛ کنار دریا که از آن آب برمی‌دارند",
       "en": "ford; bank of the river where water is collected from"
     },
     "status": "sourced",
@@ -55,6 +58,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "قبر؛ مقبره",
       "en": "grave; tomb"
     },
     "status": "sourced",
@@ -71,6 +75,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "بالا نگاه کردن",
       "en": "to look up"
     },
     "status": "sourced",
@@ -87,6 +92,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "نگاه می‌کنم",
       "en": "I look."
     },
     "status": "sourced",
@@ -103,6 +109,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "گُره؛ شکر سرخ",
       "en": "jaggery; brown sugar"
     },
     "status": "sourced",
@@ -119,6 +126,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "گیتار",
       "en": "guitar"
     },
     "status": "sourced",
@@ -135,6 +143,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "سنگ‌ریزهٔ هموار؛ تکهٔ سفال؛ سنگ گرد و هموار",
       "en": "small piece of broken flat stone; potsherd; round flat stone"
     },
     "status": "sourced",
@@ -151,6 +160,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "بُردن؛ به دست آوردن؛ کمائی کردن",
       "en": "to win; to gain; to earn"
     },
     "status": "sourced",
@@ -167,6 +177,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "فایده، منفعت؛ سنگ، تخته‌سنگ",
       "en": "profit, benefit; rock, stone"
     },
     "status": "sourced",
@@ -183,6 +194,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "اشتراک؛ آمیزش، مخلوط",
       "en": "participation; mixture"
     },
     "status": "sourced",
@@ -199,6 +211,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "قوچ",
       "en": "ram"
     },
     "status": "sourced",
@@ -215,6 +228,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "رقصیدن",
       "en": "to dance"
     },
     "status": "sourced",
@@ -231,6 +245,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "لهجه",
       "en": "dialect"
     },
     "status": "sourced",
@@ -247,6 +262,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "تیز؛ سریع؛ قوی",
       "en": "fast; quick; strong"
     },
     "status": "sourced",
@@ -263,6 +279,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "پرازدحام، انبوه، غلو",
       "en": "crowded, dense, thick"
     },
     "status": "sourced",
@@ -279,6 +296,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "شمردن، پنداشتن",
       "en": "to consider"
     },
     "status": "sourced",
@@ -295,6 +313,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "کرگدن",
       "en": "rhinoceros, rhino"
     },
     "status": "sourced",
@@ -311,6 +330,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "معده، شکم",
       "en": "stomach"
     },
     "status": "sourced",
@@ -327,6 +347,7 @@
     "posFa": "حرف",
     "gender": "",
     "meaning": {
+      "fa": "یکی از حروف الفبای پشتو که نشانهٔ غنه‌شدن واکهٔ پیشین است و تنها در برخی لهجه‌ها به کار می‌رود",
       "en": "A letter of the Pashto alphabet, written in the Arabic script; preceded by ڼ and followed by و, representing nasalization of the previous vowel; limited to certain dialects."
     },
     "status": "sourced",
@@ -343,6 +364,7 @@
     "posFa": "حرف",
     "gender": "",
     "meaning": {
+      "fa": "حرف سی‌وهفتم الفبای پشتو",
       "en": "The thirty-seventh letter of the Pashto alphabet, written in the Arabic script; preceded by ن and followed by ں."
     },
     "status": "sourced",
@@ -359,6 +381,7 @@
     "posFa": "حرف",
     "gender": "",
     "meaning": {
+      "fa": "حرف چهلم الفبای پشتو",
       "en": "The fortieth letter of the Pashto alphabet, written in the Arabic script; preceded by ه and followed by ي."
     },
     "status": "sourced",
@@ -375,6 +398,7 @@
     "posFa": "حرف",
     "gender": "",
     "meaning": {
+      "fa": "حرف چهل‌وسوم الفبای پشتو",
       "en": "The forty-third letter of the Pashto alphabet, written in the Arabic script; preceded by ې and followed by ۍ."
     },
     "status": "sourced",
@@ -391,6 +415,7 @@
     "posFa": "اسم خاص",
     "gender": "",
     "meaning": {
+      "fa": "یوسفزی (تخلص)",
       "en": "a surname, Yusufzai and Yousafzai"
     },
     "status": "sourced",

@@ -1,9 +1,9 @@
 {
   "id": "pashto-dictionary",
   "title": "قاموس پښتو",
-  "description": "یک API عمومی و رایگان از واژه‌های پشتو با نویسه‌گردانی لاتین، نوع دستوری، جنس و معنی انگلیسی، همراه با منبع هر مدخل",
+  "description": "یک API عمومی و رایگان از واژه‌های پشتو با نویسه‌گردانی لاتین، نوع دستوری، جنس و معنی دری و انگلیسی، همراه با منبع هر مدخل",
   "updatedAt": "2026-12-23",
-  "sourceNote": "Pashto dictionary dataset (v0.1) built from the Pashto entries of English Wiktionary, via the kaikki.org machine-readable extract. Inflected forms and alternative spellings were left out; only headwords with their romanization, part of speech, gender and English meanings were kept. Wiktionary text is licensed CC BY-SA 4.0. Dari meanings are not added yet. Needs native-speaker review.",
+  "sourceNote": "Pashto dictionary dataset (v0.2) built from the Pashto entries of English Wiktionary, via the kaikki.org machine-readable extract. Inflected forms and alternative spellings were left out; headwords keep their romanization, part of speech, gender and English meanings from the source. v0.2 adds Dari meanings (meaning.fa), translated by Laal Community from the English meanings; they are not from the source and need native-speaker review. Wiktionary text is licensed CC BY-SA 4.0.",
   "count": 1555,
   "recordsKey": "entries",
   "pageSize": 25,

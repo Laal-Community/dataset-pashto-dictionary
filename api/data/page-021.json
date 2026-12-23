@@ -7,6 +7,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "دوم",
       "en": "second"
     },
     "status": "sourced",
@@ -23,6 +24,7 @@
     "posFa": "قید",
     "gender": "",
     "meaning": {
+      "fa": "بار دوم",
       "en": "second time"
     },
     "status": "sourced",
@@ -39,6 +41,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "دوپته؛ شال (که مردان می‌پوشند)",
       "en": "a shawl (worn by men)"
     },
     "status": "sourced",
@@ -55,6 +58,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "قانون",
       "en": "law"
     },
     "status": "sourced",
@@ -71,6 +75,7 @@
     "posFa": "ضمیر",
     "gender": "",
     "meaning": {
+      "fa": "آن‌ها (سوم شخص جمع حاضر)",
       "en": "they (visible plural third person)"
     },
     "status": "sourced",
@@ -87,6 +92,7 @@
     "posFa": "عدد",
     "gender": "",
     "meaning": {
+      "fa": "سیزده",
       "en": "thirteen"
     },
     "status": "sourced",
@@ -103,6 +109,7 @@
     "posFa": "حرف اضافهٔ پسین",
     "gender": "",
     "meaning": {
+      "fa": "برای",
       "en": "for"
     },
     "status": "sourced",
@@ -119,6 +126,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "درد",
       "en": "pain; ache"
     },
     "status": "sourced",
@@ -135,6 +143,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "درد",
       "en": "pain; ache"
     },
     "status": "sourced",
@@ -151,6 +160,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "دشت؛ بیابان",
       "en": "desert"
     },
     "status": "sourced",
@@ -167,6 +177,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "دشمن",
       "en": "enemy"
     },
     "status": "sourced",
@@ -183,6 +194,7 @@
     "posFa": "ضمیر",
     "gender": "",
     "meaning": {
+      "fa": "او (سوم شخص مفرد مذکر حاضر)",
       "en": "he (visible masculine singular third person)"
     },
     "status": "sourced",
@@ -199,6 +211,7 @@
     "posFa": "ضمیر",
     "gender": "",
     "meaning": {
+      "fa": "تو؛ ـت (ضمیر ملکی پیوستهٔ ته)",
       "en": "your (affixed form, possessive of ته)"
     },
     "status": "sourced",
@@ -215,6 +228,7 @@
     "posFa": "عدد",
     "gender": "",
     "meaning": {
+      "fa": "سی",
       "en": "thirty"
     },
     "status": "sourced",
@@ -231,6 +245,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "دیو؛ غول",
       "en": "giant"
     },
     "status": "sourced",
@@ -247,6 +262,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "دیگ",
       "en": "pot; cauldron"
     },
     "status": "sourced",
@@ -263,6 +279,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "دیگچه",
       "en": "small pot"
     },
     "status": "sourced",
@@ -279,6 +296,7 @@
     "posFa": "حرف",
     "gender": "",
     "meaning": {
+      "fa": "حرف پانزدهم الفبای پشتو",
       "en": "The fifteenth letter of the Pashto alphabet, written in the Arabic script; preceded by ډ and followed by ر."
     },
     "status": "sourced",
@@ -295,6 +313,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "یاد؛ ستایش؛ بزرگداشت",
       "en": "remembrance; praise; commemoration"
     },
     "status": "sourced",
@@ -311,6 +330,7 @@
     "posFa": "حرف",
     "gender": "",
     "meaning": {
+      "fa": "حرف شانزدهم الفبای پشتو",
       "en": "The sixteenth letter of the Pashto alphabet, written in the Arabic script; preceded by ذ and followed by ړ."
     },
     "status": "sourced",
@@ -327,6 +347,7 @@
     "posFa": "ضمیر",
     "gender": "",
     "meaning": {
+      "fa": "به سوی من یا ما (پیشوند ضمیری اول شخص)",
       "en": "toward me or us (pronominal prefix of the first person)"
     },
     "status": "sourced",
@@ -343,6 +364,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "آمدن",
       "en": "to come"
     },
     "status": "sourced",
@@ -359,6 +381,7 @@
     "posFa": "ادات",
     "gender": "",
     "meaning": {
+      "fa": "از (زمانی که)؛ از وقتی که",
       "en": "since"
     },
     "status": "sourced",
@@ -375,6 +398,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "دره، چمن، دشت؛ وادی، دامنهٔ کوه",
       "en": "dale, meadow, plane; valley, hillside"
     },
     "status": "sourced",
@@ -391,6 +415,7 @@
     "posFa": "ادات",
     "gender": "",
     "meaning": {
+      "fa": "از (زمانی که)؛ از وقتی که",
       "en": "since"
     },
     "status": "sourced",

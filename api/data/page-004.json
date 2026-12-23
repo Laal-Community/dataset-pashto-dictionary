@@ -7,6 +7,7 @@
     "posFa": "اسم خاص",
     "gender": "masculine",
     "meaning": {
+      "fa": "افغانستان",
       "en": "Afghanistan (a landlocked country between Central Asia and South Asia)"
     },
     "status": "sourced",
@@ -23,6 +24,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "افق",
       "en": "horizon"
     },
     "status": "sourced",
@@ -39,6 +41,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "اقتصادی",
       "en": "economic"
     },
     "status": "sourced",
@@ -55,6 +58,7 @@
     "posFa": "اسم خاص",
     "gender": "feminine",
     "meaning": {
+      "fa": "البانیا (کشوری در جنوب شرق اروپا)",
       "en": "Albania (a country in Southeastern Europe)"
     },
     "status": "sourced",
@@ -71,6 +75,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "ییلاق، چراگاه کوهی",
       "en": "summer pasture, mountain pasture"
     },
     "status": "sourced",
@@ -87,6 +92,7 @@
     "posFa": "اسم خاص",
     "gender": "",
     "meaning": {
+      "fa": "الجزایر (کشوری در شمال افریقا)",
       "en": "Algeria (a country in North Africa)"
     },
     "status": "sourced",
@@ -103,6 +109,7 @@
     "posFa": "اسم خاص",
     "gender": "",
     "meaning": {
+      "fa": "الله",
       "en": "Allah"
     },
     "status": "sourced",
@@ -119,6 +126,7 @@
     "posFa": "اسم خاص",
     "gender": "masculine",
     "meaning": {
+      "fa": "آلمان (کشوری در اروپای مرکزی)",
       "en": "Germany (a country in Central Europe)"
     },
     "status": "sourced",
@@ -135,6 +143,7 @@
     "posFa": "اسم خاص",
     "gender": "feminine",
     "meaning": {
+      "fa": "آلمان (کشوری در اروپای مرکزی)",
       "en": "Germany (a country in Central Europe)"
     },
     "status": "sourced",
@@ -151,6 +160,7 @@
     "posFa": "صفت",
     "gender": "masculine",
     "meaning": {
+      "fa": "آلمانی؛ ژرمنی",
       "en": "German (relating to the country of Germany, the German culture, or the German language); Germanic"
     },
     "status": "sourced",
@@ -167,6 +177,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "آلو",
       "en": "plum"
     },
     "status": "sourced",
@@ -183,6 +194,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "آلوبالو، گیلاس",
       "en": "cherry"
     },
     "status": "sourced",
@@ -199,6 +211,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "پریدن، پرواز کردن",
       "en": "to fly"
     },
     "status": "sourced",
@@ -215,6 +228,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "طیاره",
       "en": "airplane"
     },
     "status": "sourced",
@@ -231,6 +245,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "آلوچه",
       "en": "plum, sloe"
     },
     "status": "sourced",
@@ -247,6 +262,7 @@
     "posFa": "اسم خاص",
     "gender": "masculine",
     "meaning": {
+      "fa": "نام مردانه، الیاس",
       "en": "a male given name, Ilyas, from Arabic إِلْيَاس (ʔilyās)"
     },
     "status": "sourced",
@@ -263,6 +279,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "امارت",
       "en": "emirate, principality"
     },
     "status": "sourced",
@@ -279,6 +296,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "امام",
       "en": "imam"
     },
     "status": "sourced",
@@ -295,6 +313,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "امنیت، آرامش؛ رحم، عفو، امان",
       "en": "security, calm; mercy, pardon, amnesty"
     },
     "status": "sourced",
@@ -311,6 +330,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "امانت",
       "en": "deposit"
     },
     "status": "sourced",
@@ -327,6 +347,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "انبار، گدام",
       "en": "warehouse"
     },
     "status": "sourced",
@@ -343,6 +364,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "امبولانس",
       "en": "ambulance"
     },
     "status": "sourced",
@@ -359,6 +381,7 @@
     "posFa": "اسم خاص",
     "gender": "feminine",
     "meaning": {
+      "fa": "امریکا، ایالات متحدهٔ امریکا؛ قارهٔ امریکا",
       "en": "America, United States of America (a country in North America; in full, United States of America); America, the Americas (a supercontinent consisting of North America, Central America and South America regarded as a whole; in full, the Americas)"
     },
     "status": "sourced",
@@ -375,6 +398,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "امریکایی",
       "en": "American (of or pertaining to the United States or its culture)"
     },
     "status": "sourced",
@@ -391,6 +415,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "امریکایی (شهروند، باشنده)",
       "en": "American (citizen, resident)"
     },
     "status": "sourced",

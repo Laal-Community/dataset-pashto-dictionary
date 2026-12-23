@@ -7,6 +7,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "خدمتگار؛ غلام",
       "en": "servant; slave"
     },
     "status": "sourced",
@@ -23,6 +24,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "بستن",
       "en": "close"
     },
     "status": "sourced",
@@ -39,6 +41,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "زندانی؛ بندی",
       "en": "prisoner"
     },
     "status": "sourced",
@@ -55,6 +58,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "بنگ؛ چرس",
       "en": "cannabis"
     },
     "status": "sourced",
@@ -71,6 +75,7 @@
     "posFa": "اسم خاص",
     "gender": "",
     "meaning": {
+      "fa": "بنگله‌دیش (کشوری در جنوب آسیا)",
       "en": "Bangladesh (a country in South Asia)"
     },
     "status": "sourced",
@@ -87,6 +92,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "وزوز کردن",
       "en": "to buzz"
     },
     "status": "sourced",
@@ -103,6 +109,7 @@
     "posFa": "ادات",
     "gender": "",
     "meaning": {
+      "fa": "خواهد (نشانهٔ زمان آینده)",
       "en": "will (indicating future action)"
     },
     "status": "sourced",
@@ -119,6 +126,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "جاری شدن؛ روان شدن",
       "en": "to flow"
     },
     "status": "sourced",
@@ -135,6 +143,7 @@
     "posFa": "صفت",
     "gender": "masculine",
     "meaning": {
+      "fa": "مصروف",
       "en": "busy"
     },
     "status": "sourced",
@@ -151,6 +160,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "بودا",
       "en": "Buddha"
     },
     "status": "sourced",
@@ -167,6 +177,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "خاک‌اره؛ اره‌ریزه",
       "en": "sawdust"
     },
     "status": "sourced",
@@ -183,6 +194,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "وزوز کردن",
       "en": "to buzz"
     },
     "status": "sourced",
@@ -199,6 +211,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "کوتوله؛ پاکوتاه",
       "en": "dwarf, midget"
     },
     "status": "sourced",
@@ -215,6 +228,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "بوی",
       "en": "smell"
     },
     "status": "sourced",
@@ -231,6 +245,7 @@
     "posFa": "اسم خاص",
     "gender": "masculine",
     "meaning": {
+      "fa": "بوتان (کشوری در جنوب آسیا، در هیمالیا)",
       "en": "Bhutan (a country in South Asia, in the Himalayas)"
     },
     "status": "sourced",
@@ -247,6 +262,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "گیاه‌شناسی؛ نبات‌شناسی",
       "en": "botany"
     },
     "status": "sourced",
@@ -263,6 +279,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "وزوز کردن",
       "en": "to buzz"
     },
     "status": "sourced",
@@ -279,6 +296,7 @@
     "posFa": "قید",
     "gender": "",
     "meaning": {
+      "fa": "دوباره؛ باز",
       "en": "again"
     },
     "status": "sourced",
@@ -295,6 +313,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "بیابان؛ دشت بایر",
       "en": "desert, wasteland"
     },
     "status": "sourced",
@@ -311,6 +330,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "شادی؛ بوزینه",
       "en": "monkey"
     },
     "status": "sourced",
@@ -327,6 +347,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "بردن",
       "en": "to take"
     },
     "status": "sourced",
@@ -343,6 +364,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "گورخر",
       "en": "zebra"
     },
     "status": "sourced",
@@ -359,6 +381,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "گاومیش کوهان‌دار؛ بایسون",
       "en": "bison"
     },
     "status": "sourced",
@@ -375,6 +398,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "جرقهٔ آتش؛ شراره",
       "en": "spark of fire"
     },
     "status": "sourced",
@@ -391,6 +415,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "حاشیه، لبه، کنار؛ نجات، دفاع، حفاظت",
       "en": "border, edging, edge, rim; rescue, defense, protection"
     },
     "status": "sourced",

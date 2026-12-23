@@ -7,6 +7,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "زبان‌شناسی",
       "en": "linguistics"
     },
     "status": "sourced",
@@ -23,6 +24,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "زبان کوچک",
       "en": "uvula"
     },
     "status": "sourced",
@@ -39,6 +41,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "آسیاب؛ آسیاب آبی؛ آسیاب بادی",
       "en": "mill; water mill; wind mill"
     },
     "status": "sourced",
@@ -55,6 +58,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "زمستان",
       "en": "winter"
     },
     "status": "sourced",
@@ -71,6 +75,7 @@
     "posFa": "صفت",
     "gender": "masculine",
     "meaning": {
+      "fa": "عمیق، ژرف",
       "en": "deep"
     },
     "status": "sourced",
@@ -87,6 +92,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "زندگی",
       "en": "life"
     },
     "status": "sourced",
@@ -103,6 +109,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "زندگی کردن",
       "en": "to live"
     },
     "status": "sourced",
@@ -119,6 +126,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "زندگی",
       "en": "life"
     },
     "status": "sourced",
@@ -135,6 +143,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "حجره: واحد اساسی موجود زنده، متشکل از پروتوپلازم در میان غشای حجره، که پروتین می‌سازد و خود را تکثیر می‌کند",
       "en": "cell: the basic unit of a living organism, consisting of a quantity of protoplasm surrounded by a cell membrane, which is able to synthesize proteins and replicate itself."
     },
     "status": "sourced",
@@ -151,6 +160,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "بیولوژی، زیست‌شناسی",
       "en": "biology"
     },
     "status": "sourced",
@@ -167,6 +177,7 @@
     "posFa": "صفت",
     "gender": "masculine",
     "meaning": {
+      "fa": "زنده",
       "en": "alive"
     },
     "status": "sourced",
@@ -183,6 +194,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "حجره: واحد اساسی موجود زنده، متشکل از پروتوپلازم در میان غشای حجره، که پروتین می‌سازد و خود را تکثیر می‌کند",
       "en": "cell: the basic unit of a living organism, consisting of a quantity of protoplasm surrounded by a cell membrane, which is able to synthesize proteins and replicate itself."
     },
     "status": "sourced",
@@ -199,6 +211,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "جانورشناسی",
       "en": "zoology"
     },
     "status": "sourced",
@@ -215,6 +228,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "راسوی بدبو",
       "en": "skunk"
     },
     "status": "sourced",
@@ -231,6 +245,7 @@
     "posFa": "صفت",
     "gender": "masculine",
     "meaning": {
+      "fa": "زرد",
       "en": "yellow"
     },
     "status": "sourced",
@@ -247,6 +262,7 @@
     "posFa": "حرف",
     "gender": "",
     "meaning": {
+      "fa": "حرف بیست‌وسوم الفبای پشتو",
       "en": "The twenty-third letter of the Pashto alphabet, written in the Arabic script; preceded by ش and followed by ص."
     },
     "status": "sourced",
@@ -263,6 +279,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "شهر",
       "en": "city"
     },
     "status": "sourced",
@@ -279,6 +296,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "مینا (پرنده)",
       "en": "myna, mynah"
     },
     "status": "sourced",
@@ -295,6 +313,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "آقا، محترم",
       "en": "mister, gentleman"
     },
     "status": "sourced",
@@ -311,6 +330,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "مار بزرگ؛ اژدها",
       "en": "large serpent; dragon"
     },
     "status": "sourced",
@@ -327,6 +347,7 @@
     "posFa": "قید",
     "gender": "",
     "meaning": {
+      "fa": "شاید؛ احتمالاً",
       "en": "perhaps; possibly"
     },
     "status": "sourced",
@@ -343,6 +364,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "زیبا؛ قشنگ؛ مقبول",
       "en": "lovely; beautiful; pretty"
     },
     "status": "sourced",
@@ -359,6 +381,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "خوب؛ خوب، به خوبی",
       "en": "good; well"
     },
     "status": "sourced",
@@ -375,6 +398,7 @@
     "posFa": "قید",
     "gender": "feminine",
     "meaning": {
+      "fa": "خوب، درست است",
       "en": "OK, alright"
     },
     "status": "sourced",
@@ -391,6 +415,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "زیتون",
       "en": "olive"
     },
     "status": "sourced",

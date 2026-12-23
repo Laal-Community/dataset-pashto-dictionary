@@ -7,6 +7,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "آباد کردن؛ ساختن",
       "en": "to populate; to build"
     },
     "status": "sourced",
@@ -23,6 +24,7 @@
     "posFa": "اسم خاص",
     "gender": "masculine",
     "meaning": {
+      "fa": "اباسین (دریای سند)؛ نام مردانه، اباسین",
       "en": "Indus; a male given name, Abasin"
     },
     "status": "sourced",
@@ -39,6 +41,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "ابدی، بی‌پایان",
       "en": "eternal, endless"
     },
     "status": "sourced",
@@ -55,6 +58,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "یک‌شنبه",
       "en": "Sunday"
     },
     "status": "sourced",
@@ -71,6 +75,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "دلیر، شجاع، قهرمان",
       "en": "brave, bold, heroic"
     },
     "status": "sourced",
@@ -87,6 +92,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "قهرمان، پهلوان، فاتح",
       "en": "hero, champion, victor"
     },
     "status": "sourced",
@@ -103,6 +109,7 @@
     "posFa": "عدد",
     "gender": "",
     "meaning": {
+      "fa": "هژده",
       "en": "eighteen"
     },
     "status": "sourced",
@@ -119,6 +126,7 @@
     "posFa": "صفت",
     "gender": "feminine",
     "meaning": {
+      "fa": "دلیر، شجاع، قهرمان",
       "en": "brave, bold, heroic"
     },
     "status": "sourced",
@@ -135,6 +143,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "زن قهرمان، قهرمان، پهلوان، فاتح",
       "en": "female hero, heroine, champion, victor"
     },
     "status": "sourced",
@@ -151,6 +160,7 @@
     "posFa": "عدد",
     "gender": "",
     "meaning": {
+      "fa": "هشت",
       "en": "eight"
     },
     "status": "sourced",
@@ -167,6 +177,7 @@
     "posFa": "عدد",
     "gender": "",
     "meaning": {
+      "fa": "هشتاد",
       "en": "eighty"
     },
     "status": "sourced",
@@ -183,6 +194,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "اتن (رقص اتن)",
       "en": "attan dance"
     },
     "status": "sourced",
@@ -199,6 +211,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "اجازه",
       "en": "permission"
     },
     "status": "sourced",
@@ -215,6 +228,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "احتلام",
       "en": "nocturnal emission"
     },
     "status": "sourced",
@@ -231,6 +245,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "احساس؛ عاطفه",
       "en": "feeling; emotion"
     },
     "status": "sourced",
@@ -247,6 +262,7 @@
     "posFa": "صوت",
     "gender": "",
     "meaning": {
+      "fa": "آخ",
       "en": "ouch"
     },
     "status": "sourced",
@@ -263,6 +279,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "مصروف، مشغول؛ گرفتار",
       "en": "busy, occupied; entangled"
     },
     "status": "sourced",
@@ -279,6 +296,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "دیگ پخت‌وپز",
       "en": "cooking pot"
     },
     "status": "sourced",
@@ -295,6 +313,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "گرفتن؛ خریدن",
       "en": "to take; to buy, purchase"
     },
     "status": "sourced",
@@ -311,6 +330,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "خمیر کردن",
       "en": "to knead"
     },
     "status": "sourced",
@@ -327,6 +347,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "خسربره (برادر خانم)",
       "en": "brother-in-law (wife's brother)"
     },
     "status": "sourced",
@@ -343,6 +364,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "ادعا، دعوا، اظهار",
       "en": "claim, pretension, assertion"
     },
     "status": "sourced",
@@ -359,6 +381,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "اذان",
       "en": "adhan, call to prayer"
     },
     "status": "sourced",
@@ -375,6 +398,7 @@
     "posFa": "اسم خاص",
     "gender": "",
     "meaning": {
+      "fa": "اردن (کشوری در غرب آسیا)؛ دریای اردن",
       "en": "Jordan (a country in West Asia in the Middle East); Jordan (a river in West Asia in the Middle East, that empties into the Dead Sea, flowing through Israel, the Golan Heights, the West Bank and Jordan)"
     },
     "status": "sourced",
@@ -391,6 +415,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "ارزان",
       "en": "cheap"
     },
     "status": "sourced",

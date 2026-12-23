@@ -7,6 +7,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "نماز شام؛ شام",
       "en": "maghrib; dusk, evening"
     },
     "status": "sourced",
@@ -23,6 +24,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "نماز",
       "en": "prayer, salat"
     },
     "status": "sourced",
@@ -39,6 +41,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "داخل شدن",
       "en": "to enter"
     },
     "status": "sourced",
@@ -55,6 +58,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "ننگ، عزت، ناموس",
       "en": "honour, honor"
     },
     "status": "sourced",
@@ -71,6 +75,7 @@
     "posFa": "عدد",
     "gender": "",
     "meaning": {
+      "fa": "نه",
       "en": "nine"
     },
     "status": "sourced",
@@ -87,6 +92,7 @@
     "posFa": "قید",
     "gender": "",
     "meaning": {
+      "fa": "پس",
       "en": "then"
     },
     "status": "sourced",
@@ -103,6 +109,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "ناف",
       "en": "navel"
     },
     "status": "sourced",
@@ -119,6 +126,7 @@
     "posFa": "عدد",
     "gender": "",
     "meaning": {
+      "fa": "نزده",
       "en": "nineteen"
     },
     "status": "sourced",
@@ -135,6 +143,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "نام",
       "en": "name"
     },
     "status": "sourced",
@@ -151,6 +160,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "فهرست",
       "en": "list"
     },
     "status": "sourced",
@@ -167,6 +177,7 @@
     "posFa": "عدد",
     "gender": "",
     "meaning": {
+      "fa": "نود",
       "en": "ninety"
     },
     "status": "sourced",
@@ -183,6 +194,7 @@
     "posFa": "اسم خاص",
     "gender": "",
     "meaning": {
+      "fa": "نوشهره (شهری در ولسوالی نوشهره، خیبر پښتونخوا، پاکستان)",
       "en": "Nowshera (a city in Nowshera district, Khyber Pakhtunkhwa, Pakistan)"
     },
     "status": "sourced",
@@ -199,6 +211,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "ناخن‌گیر",
       "en": "nail cutter"
     },
     "status": "sourced",
@@ -215,6 +228,7 @@
     "posFa": "صفت",
     "gender": "masculine",
     "meaning": {
+      "fa": "نو، تازه",
       "en": "new"
     },
     "status": "sourced",
@@ -231,6 +245,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "سال نو",
       "en": "New Year"
     },
     "status": "sourced",
@@ -247,6 +262,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "مادرکلان؛ بی‌بی",
       "en": "grandmother"
     },
     "status": "sourced",
@@ -263,6 +279,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "عدالت",
       "en": "justice"
     },
     "status": "sourced",
@@ -279,6 +296,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "نیلی",
       "en": "indigo"
     },
     "status": "sourced",
@@ -295,6 +313,7 @@
     "posFa": "اسم خاص",
     "gender": "",
     "meaning": {
+      "fa": "نیلی (شهری در افغانستان)",
       "en": "Nili (a city in Afghanistan)"
     },
     "status": "sourced",
@@ -311,6 +330,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "لیمو",
       "en": "lemon, lime"
     },
     "status": "sourced",
@@ -327,6 +347,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "نقد، اعتراض",
       "en": "critique, objection"
     },
     "status": "sourced",
@@ -343,6 +364,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "الفبای آوانگاری بین‌المللی",
       "en": "International Phonetic Alphabet"
     },
     "status": "sourced",
@@ -359,6 +381,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "جهان؛ جهان‌ها",
       "en": "world; worlds"
     },
     "status": "sourced",
@@ -375,6 +398,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "نزدیک",
       "en": "near"
     },
     "status": "sourced",
@@ -391,6 +415,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "درخت ناجو (به‌ویژه نوع والیچیانا)",
       "en": "pine tree (specifically, Pinus wallichiana)"
     },
     "status": "sourced",

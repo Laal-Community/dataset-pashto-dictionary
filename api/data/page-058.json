@@ -7,6 +7,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "مکتب",
       "en": "school"
     },
     "status": "sourced",
@@ -23,6 +24,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "معلم",
       "en": "teacher"
     },
     "status": "sourced",
@@ -39,6 +41,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "زن‌صفت، زنانه",
       "en": "effeminate, feminine, womanly"
     },
     "status": "sourced",
@@ -55,6 +58,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "زن",
       "en": "woman"
     },
     "status": "sourced",
@@ -71,6 +75,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "زنانه، مؤنث، مربوط به زنان",
       "en": "feminine, womanly, woman's, women's"
     },
     "status": "sourced",
@@ -87,6 +92,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "نام حرف «ۍ»",
       "en": "The name of the letter ۍ."
     },
     "status": "sourced",
@@ -103,6 +109,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "شکار؛ صید",
       "en": "hunt, hunting; prey"
     },
     "status": "sourced",
@@ -119,6 +126,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "آشکار، واضح، علنی",
       "en": "evident, clear, public"
     },
     "status": "sourced",
@@ -135,6 +143,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "شاخ",
       "en": "horn"
     },
     "status": "sourced",
@@ -151,6 +160,7 @@
     "posFa": "صفت",
     "gender": "masculine",
     "meaning": {
+      "fa": "زیبا؛ مقبول",
       "en": "beautiful; pretty"
     },
     "status": "sourced",
@@ -167,6 +177,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "دشنام دادن",
       "en": "to abuse"
     },
     "status": "sourced",
@@ -183,6 +194,7 @@
     "posFa": "حرف",
     "gender": "",
     "meaning": {
+      "fa": "حرف سی‌ودوم الفبای پشتو",
       "en": "The thirty-second letter of the Pashto alphabet, written in the Arabic script; preceded by ق and followed by ګ."
     },
     "status": "sourced",
@@ -199,6 +211,7 @@
     "posFa": "اسم خاص",
     "gender": "",
     "meaning": {
+      "fa": "کابل (پایتخت افغانستان)",
       "en": "Kabul (the capital city of Afghanistan)"
     },
     "status": "sourced",
@@ -215,6 +228,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "زاغ، کلاغ",
       "en": "crow, raven"
     },
     "status": "sourced",
@@ -231,6 +245,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "سال",
       "en": "year"
     },
     "status": "sourced",
@@ -247,6 +262,7 @@
     "posFa": "صفت",
     "gender": "masculine",
     "meaning": {
+      "fa": "سالانه",
       "en": "annual"
     },
     "status": "sourced",
@@ -263,6 +279,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "لباس، کالا؛ زیورات",
       "en": "attire, cloth; jewellery"
     },
     "status": "sourced",
@@ -279,6 +296,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "کاپیبارا",
       "en": "capybara"
     },
     "status": "sourced",
@@ -295,6 +313,7 @@
     "posFa": "اسم خاص",
     "gender": "",
     "meaning": {
+      "fa": "کاپیسا (ولایتی در افغانستان)",
       "en": "Kapisa (a province of Afghanistan)"
     },
     "status": "sourced",
@@ -311,6 +330,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "کاکا، عمو",
       "en": "paternal uncle"
     },
     "status": "sourced",
@@ -327,6 +347,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "کاهگل",
       "en": "a mixture of mud/clay and straw applied to walls"
     },
     "status": "sourced",
@@ -343,6 +364,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "سخت",
       "en": "hard"
     },
     "status": "sourced",
@@ -359,6 +381,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "سنگ",
       "en": "stone"
     },
     "status": "sourced",
@@ -375,6 +398,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "ماهی",
       "en": "fish"
     },
     "status": "sourced",
@@ -391,6 +415,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "کتاب",
       "en": "book"
     },
     "status": "sourced",

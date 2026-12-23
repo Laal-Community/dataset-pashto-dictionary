@@ -7,6 +7,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "سبک، کم‌وزن",
       "en": "light, not heavy"
     },
     "status": "sourced",
@@ -23,6 +24,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "سگ",
       "en": "dog"
     },
     "status": "sourced",
@@ -39,6 +41,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "اسپند (Peganum harmala)",
       "en": "harmal (Peganum harmala)"
     },
     "status": "sourced",
@@ -55,6 +58,7 @@
     "posFa": "صفت",
     "gender": "feminine",
     "meaning": {
+      "fa": "سرد، یخ",
       "en": "cold"
     },
     "status": "sourced",
@@ -71,6 +75,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "کوزهٔ گلی",
       "en": "earthenware pitcher"
     },
     "status": "sourced",
@@ -87,6 +92,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "سرک، راه",
       "en": "road."
     },
     "status": "sourced",
@@ -103,6 +109,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "مرد؛ شوهر",
       "en": "man; husband"
     },
     "status": "sourced",
@@ -119,6 +126,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "سوراخ بینی",
       "en": "nostril"
     },
     "status": "sourced",
@@ -135,6 +143,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "شش، ریه",
       "en": "lung"
     },
     "status": "sourced",
@@ -151,6 +160,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "زغال",
       "en": "coal"
     },
     "status": "sourced",
@@ -167,6 +177,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "گفت‌وگو، صحبت، مکالمه، بحث",
       "en": "dialog, talk, conversation, discussion"
     },
     "status": "sourced",
@@ -183,6 +194,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "اخگر، زغال افروخته",
       "en": "ember, , coal, gleed"
     },
     "status": "sourced",
@@ -199,6 +211,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "جوال، خریطه",
       "en": "sack, bag"
     },
     "status": "sourced",
@@ -215,6 +228,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "تنی، هم‌خون (خویشاوند کامل)",
       "en": "of full blood relation; fully related"
     },
     "status": "sourced",
@@ -231,6 +245,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "سگرت",
       "en": "cigarette"
     },
     "status": "sourced",
@@ -247,6 +262,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "باد؛ بادها؛ باد تند",
       "en": "wind; winds; strong wind(s)"
     },
     "status": "sourced",
@@ -263,6 +279,7 @@
     "posFa": "حرف",
     "gender": "",
     "meaning": {
+      "fa": "حرف بیست‌ودوم الفبای پشتو",
       "en": "The twenty-second letter of the Pashto alphabet, written in the Arabic script; preceded by س and followed by ښ."
     },
     "status": "sourced",
@@ -279,6 +296,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "شاعر",
       "en": "poet"
     },
     "status": "sourced",
@@ -295,6 +313,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "شالی، برنج پیش از خرمن‌کوبی",
       "en": "rice before it is threshed"
     },
     "status": "sourced",
@@ -311,6 +330,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "شاهد",
       "en": "witness"
     },
     "status": "sourced",
@@ -327,6 +347,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "شبنم",
       "en": "dew"
     },
     "status": "sourced",
@@ -343,6 +364,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "شرم، حیا",
       "en": "shame"
     },
     "status": "sourced",
@@ -359,6 +381,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "گرگ",
       "en": "wolf"
     },
     "status": "sourced",
@@ -375,6 +398,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "آغاز؛ شروع؛ ابتدا؛ چهارشنبه",
       "en": "beginning; commencement; onset; Wednesday"
     },
     "status": "sourced",
@@ -391,6 +415,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "شریعت",
       "en": "shari'a"
     },
     "status": "sourced",

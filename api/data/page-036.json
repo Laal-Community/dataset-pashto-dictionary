@@ -7,6 +7,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "آدم دیوانه، لیوه",
       "en": "crazy person, nutter, nutjob, basketcase"
     },
     "status": "sourced",
@@ -23,6 +24,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "گرگ",
       "en": "wolf"
     },
     "status": "sourced",
@@ -39,6 +41,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "فرستادن",
       "en": "to send"
     },
     "status": "sourced",
@@ -55,6 +58,7 @@
     "posFa": "حرف",
     "gender": "",
     "meaning": {
+      "fa": "حرف سی‌وپنجم الفبای پشتو",
       "en": "The thirty-fifth letter of the Pashto alphabet, written in the Arabic script; preceded by ل and followed by ن."
     },
     "status": "sourced",
@@ -71,6 +75,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "مالک، صاحب",
       "en": "proprietor, owner"
     },
     "status": "sourced",
@@ -87,6 +92,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "نمک",
       "en": "salt"
     },
     "status": "sourced",
@@ -103,6 +109,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "ماما (برادر مادر)",
       "en": "maternal uncle"
     },
     "status": "sourced",
@@ -119,6 +126,7 @@
     "posFa": "اسم خاص",
     "gender": "masculine",
     "meaning": {
+      "fa": "مانګر (ماه نهم تقویم بکرمی)",
       "en": "Margashirsha (ninth month of the Vikrami calendar)"
     },
     "status": "sourced",
@@ -135,6 +143,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "ماهی",
       "en": "fish"
     },
     "status": "sourced",
@@ -151,6 +160,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "ملاح؛ سکان‌دار؛ ناخدا؛ مورد (گیاه)",
       "en": "sailor; coxswain; skipper; myrtle"
     },
     "status": "sourced",
@@ -167,6 +177,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "تعمیر، ساختمان؛ قصر",
       "en": "building; palace"
     },
     "status": "sourced",
@@ -183,6 +194,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "همانندی، شباهت؛ نسخه، کاپی",
       "en": "similarity, likeness; copy"
     },
     "status": "sourced",
@@ -199,6 +211,7 @@
     "posFa": "قید",
     "gender": "",
     "meaning": {
+      "fa": "مثلاً",
       "en": "for example"
     },
     "status": "sourced",
@@ -215,6 +228,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "بحث، جنجال، اختلاف، کشمکش؛ دعوا، مشاجره، مبارزه؛ درگیری",
       "en": "argument, quarrel, discord, strife; fight, altercation, contention, struggle; conflict"
     },
     "status": "sourced",
@@ -231,6 +245,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "جزا، مجازات",
       "en": "punishment"
     },
     "status": "sourced",
@@ -247,6 +262,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "کوشنده، تلاشگر؛ هوادار پرشور، طرفدار، مدافع؛ مجاهد، جنگجوی راه دین؛ مبارز، فعال",
       "en": "exerting effort, endeavoring; zealot, adherent, advocate, champion; fighter for the faith, mujahid, soldier in the holy war, jihadist; fighter, activist"
     },
     "status": "sourced",
@@ -263,6 +279,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "پرتلاش، پرشور",
       "en": "zealous, fervent"
     },
     "status": "sourced",
@@ -279,6 +296,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "مجتهد (عالم فقه اسلامی)",
       "en": "mujtahid, (legal scholar of islamic law)"
     },
     "status": "sourced",
@@ -295,6 +313,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "مجد، شکوه، افتخار",
       "en": "glory, pride"
     },
     "status": "sourced",
@@ -311,6 +330,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "بستر دریا، مجرا؛ معاون دریا؛ کانال، جوی؛ جریان",
       "en": "riverbed, channel; tributary; canal; current"
     },
     "status": "sourced",
@@ -327,6 +347,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "جبهه",
       "en": "front"
     },
     "status": "sourced",
@@ -343,6 +364,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "نبرد، جنگ، پیکار",
       "en": "battle, fight, action, combat"
     },
     "status": "sourced",
@@ -359,6 +381,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "محاصره",
       "en": "siege, blockade, encirclement"
     },
     "status": "sourced",
@@ -375,6 +398,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "نگهبان، محافظت‌کننده",
       "en": "guarding, protecting"
     },
     "status": "sourced",
@@ -391,6 +415,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "چوکیدار، محافظ",
       "en": "watchman, guard"
     },
     "status": "sourced",

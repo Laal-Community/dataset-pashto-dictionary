@@ -7,6 +7,7 @@
     "posFa": "اسم خاص",
     "gender": "",
     "meaning": {
+      "fa": "محمد؛ نام مردانه، از عربی",
       "en": "Muhammad; a male given name, Muhammad, Mohammed, and Mohammad, from Arabic"
     },
     "status": "sourced",
@@ -23,6 +24,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "پیشگویی",
       "en": "prediction, foretelling"
     },
     "status": "sourced",
@@ -39,6 +41,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "مدافع، وکیل",
       "en": "defender, advocate"
     },
     "status": "sourced",
@@ -55,6 +58,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "مدح، ستایش",
       "en": "praise, lauding, extolling"
     },
     "status": "sourced",
@@ -71,6 +75,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "معلم، مدرس؛ استاد",
       "en": "teacher, instructor, lecturer; professor"
     },
     "status": "sourced",
@@ -87,6 +92,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "مذهب، دین",
       "en": "religion"
     },
     "status": "sourced",
@@ -103,6 +109,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "سماروغ",
       "en": "mushroom"
     },
     "status": "sourced",
@@ -119,6 +126,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "مرد؛ مرد دلیر؛ آدم شجاع، نجیب و شریف، مرد واقعی",
       "en": "man, male, person; brave man, courageous man; brave, noble and decent person, real man"
     },
     "status": "sourced",
@@ -135,6 +143,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "مردم، جهانیان، بشریت",
       "en": "people, the world, mankind, humanity"
     },
     "status": "sourced",
@@ -151,6 +160,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "کمک، یاری، حمایت، همکاری",
       "en": "help, aid, assistance, support, cooperation"
     },
     "status": "sourced",
@@ -167,6 +177,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "کمک‌کننده؛ معاون",
       "en": "helper; aide"
     },
     "status": "sourced",
@@ -183,6 +194,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "وزنهٔ ورزش بدن‌سازی؛ سنگ کلانی به اندازه‌ای که مرد بتواند بلند کند و در بازی یا تمرین پرتاب سنگ به کار می‌رود",
       "en": "a weight used in bodybuilding; a large stone at just the weight that a man can lift, and used in the game or exercise of putting the stone"
     },
     "status": "sourced",
@@ -199,6 +211,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "پرنده، مرغ",
       "en": "bird"
     },
     "status": "sourced",
@@ -215,6 +228,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "غده؛ پندیدگی غده",
       "en": "gland; glandular swelling"
     },
     "status": "sourced",
@@ -231,6 +245,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "پرنده، مرغ",
       "en": "bird"
     },
     "status": "sourced",
@@ -247,6 +262,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "نی (نی مارگیر)",
       "en": "reed pipe (snake catcher's)"
     },
     "status": "sourced",
@@ -263,6 +279,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "غلام، برده",
       "en": "slave"
     },
     "status": "sourced",
@@ -279,6 +296,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "مرکز، وسط؛ مرکز (قدرت، فرهنگ و غیره)؛ پایتخت؛ مرکز (اداره، نهاد)",
       "en": "center, midpoint; center (of power, culture etc.); capital; center (an organization, institution)"
     },
     "status": "sourced",
@@ -295,6 +313,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "مرگ",
       "en": "death"
     },
     "status": "sourced",
@@ -311,6 +330,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "گلو؛ سیب آدم",
       "en": "throat; Adam's apple"
     },
     "status": "sourced",
@@ -327,6 +347,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "شیر (شکل دیگر زمری)",
       "en": "lion alternative form of زمری (zmaráy, “lion”)"
     },
     "status": "sourced",
@@ -343,6 +364,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "تمساح",
       "en": "crocodile"
     },
     "status": "sourced",
@@ -359,6 +381,7 @@
     "posFa": "اسم خاص",
     "gender": "masculine",
     "meaning": {
+      "fa": "مسکو (پایتخت روسیه)؛ ولایت مسکو (در روسیه)",
       "en": "Moscow (a federal city, the capital of Russia); Moscow (an oblast of Russia, surrounding the city of Moscow)"
     },
     "status": "sourced",
@@ -375,6 +398,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "مشرانو جرگه، مجلس سنا",
       "en": "Parliament; the upper house"
     },
     "status": "sourced",
@@ -391,6 +415,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "مشعل",
       "en": "torch"
     },
     "status": "sourced",

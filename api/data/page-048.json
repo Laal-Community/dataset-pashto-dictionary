@@ -7,6 +7,7 @@
     "posFa": "حرف",
     "gender": "",
     "meaning": {
+      "fa": "حرف پنجم الفبای پشتو",
       "en": "The fifth letter of the Pashto alphabet, written in the Arabic script; preceded by ت and followed by ث."
     },
     "status": "sourced",
@@ -23,6 +24,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "جزیره",
       "en": "island"
     },
     "status": "sourced",
@@ -39,6 +41,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "قبیله",
       "en": "tribe"
     },
     "status": "sourced",
@@ -55,6 +58,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "بادنجان رومی",
       "en": "tomato; tomatoes"
     },
     "status": "sourced",
@@ -71,6 +75,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "پیشانی؛ چاق، حامله، پندیده",
       "en": "forehead; fat, pregnant, swollen"
     },
     "status": "sourced",
@@ -87,6 +92,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "شیک؛ دلربا؛ قشنگ؛ خوش‌سیما",
       "en": "dashing; charming; cute; handsome"
     },
     "status": "sourced",
@@ -103,6 +109,7 @@
     "posFa": "ضمیر",
     "gender": "",
     "meaning": {
+      "fa": "همه، همگی",
       "en": "all, everyone"
     },
     "status": "sourced",
@@ -119,6 +126,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "جلسه، مجلس، کنفرانس، اجتماع، گردهمایی؛ جامعه، سازمان، انجمن",
       "en": "meeting, assembly, conference, congregation, gathering; society, organization, association"
     },
     "status": "sourced",
@@ -135,6 +143,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "توپ",
       "en": "ball"
     },
     "status": "sourced",
@@ -151,6 +160,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "پارچه، تکه؛ رخت، تکه",
       "en": "piece; cloth, fabric"
     },
     "status": "sourced",
@@ -167,6 +177,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "شوخی؛ مزاح؛ لطیفه",
       "en": "joke; jest; gag"
     },
     "status": "sourced",
@@ -183,6 +194,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "شوخ؛ مسخره؛ کمیدین",
       "en": "joker; jester; comedian"
     },
     "status": "sourced",
@@ -199,6 +211,7 @@
     "posFa": "اسم خاص",
     "gender": "",
     "meaning": {
+      "fa": "توکیو (ایالت و پایتخت جاپان)",
       "en": "Tokyo (a prefecture and capital city of Japan)"
     },
     "status": "sourced",
@@ -215,6 +228,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "غلیظ، سفت، انبوه؛ محکم",
       "en": "viscous, thick, dense; firm"
     },
     "status": "sourced",
@@ -231,6 +245,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "کلمه؛ نقطه، نقطهٔ پایان جمله؛ لکه، خال، نشان",
       "en": "word; point, dot, period; speck, spot, mark"
     },
     "status": "sourced",
@@ -247,6 +262,7 @@
     "posFa": "حرف",
     "gender": "",
     "meaning": {
+      "fa": "حرف سوم الفبای پشتو",
       "en": "The third letter of the Pashto alphabet, written in the Arabic script; preceded by ب and followed by ت."
     },
     "status": "sourced",
@@ -263,6 +279,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "فاتحه، مراسم سوگواری؛ نماز جنازه",
       "en": "funeral, requiem; funeral prayer"
     },
     "status": "sourced",
@@ -279,6 +296,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "چتر نجات، پاراشوت",
       "en": "parachute (device designed to control the fall of an object or person)"
     },
     "status": "sourced",
@@ -295,6 +313,7 @@
     "posFa": "اسم خاص",
     "gender": "feminine",
     "meaning": {
+      "fa": "پارس؛ پارس (سرزمین)",
       "en": "Persia; Persis"
     },
     "status": "sourced",
@@ -311,6 +330,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "فارسی‌زبان؛ پارسی",
       "en": "Persian speaker; a Persian person"
     },
     "status": "sourced",
@@ -327,6 +347,7 @@
     "posFa": "اسم خاص",
     "gender": "masculine",
     "meaning": {
+      "fa": "پاریس (پایتخت و بزرگ‌ترین شهر فرانسه)",
       "en": "Paris (the capital and largest city of France)"
     },
     "status": "sourced",
@@ -343,6 +364,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "بادنجان رومی",
       "en": "tomato"
     },
     "status": "sourced",
@@ -359,6 +381,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "نتیجه",
       "en": "result"
     },
     "status": "sourced",
@@ -375,6 +398,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "ادامه دادن",
       "en": "to continue"
     },
     "status": "sourced",
@@ -391,6 +415,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "مارگیر",
       "en": "snake charmer"
     },
     "status": "sourced",

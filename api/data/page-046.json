@@ -7,6 +7,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "درخت؛ درخت پسته‌کوهی (بنه)",
       "en": "tree; Turpentine tree (Pistacia atlantica or Pistacia khinjuk)"
     },
     "status": "sourced",
@@ -23,6 +24,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "باد",
       "en": "wind"
     },
     "status": "sourced",
@@ -39,6 +41,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "چای اولونگ",
       "en": "oolong tea"
     },
     "status": "sourced",
@@ -55,6 +58,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "بچه",
       "en": "boy"
     },
     "status": "sourced",
@@ -71,6 +75,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "دختر",
       "en": "girl"
     },
     "status": "sourced",
@@ -87,6 +92,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "تابستان",
       "en": "summer"
     },
     "status": "sourced",
@@ -103,6 +109,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "خواب",
       "en": "asleep"
     },
     "status": "sourced",
@@ -119,6 +126,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "فیر کردن، شلیک کردن",
       "en": "to shoot"
     },
     "status": "sourced",
@@ -135,6 +143,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "می‌بینم",
       "en": "I see."
     },
     "status": "sourced",
@@ -151,6 +160,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "موریانه",
       "en": "termite; white ant"
     },
     "status": "sourced",
@@ -167,6 +177,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "تلفظ",
       "en": "pronunciation"
     },
     "status": "sourced",
@@ -183,6 +194,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "تخم",
       "en": "egg"
     },
     "status": "sourced",
@@ -199,6 +211,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "کلمه‌ها",
       "en": "words"
     },
     "status": "sourced",
@@ -215,6 +228,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "قاموس",
       "en": "dictionary"
     },
     "status": "sourced",
@@ -231,6 +245,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "کلمه",
       "en": "a word"
     },
     "status": "sourced",
@@ -247,6 +262,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "اقتصاد؛ نظام تولید، توزیع و مصرف؛ اقتصاد ملی",
       "en": "economy; The system of production and distribution and consumption. The overall measure of a currency system; as the national economy."
     },
     "status": "sourced",
@@ -263,6 +279,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "اقتصادی",
       "en": "economic"
     },
     "status": "sourced",
@@ -279,6 +296,7 @@
     "posFa": "صفت",
     "gender": "masculine",
     "meaning": {
+      "fa": "مناسب، شایسته",
       "en": "suitable, appropriate"
     },
     "status": "sourced",
@@ -295,6 +313,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "کوچک، خُرد",
       "en": "small"
     },
     "status": "sourced",
@@ -311,6 +330,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "رایگان، مفت",
       "en": "free"
     },
     "status": "sourced",
@@ -327,6 +347,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "پشم",
       "en": "wool"
     },
     "status": "sourced",
@@ -343,6 +364,7 @@
     "posFa": "صفت",
     "gender": "masculine",
     "meaning": {
+      "fa": "گرسنه",
       "en": "hungry"
     },
     "status": "sourced",
@@ -359,6 +381,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "کشتن، قتل؛ خاموش کردن (آتش)؛ سرکوب، فرونشاندن (احساس و مانند آن)",
       "en": "killing, murder; putting out, extinguishing (of fire); (plural) suppression, stifling (of feeling etc.)"
     },
     "status": "sourced",
@@ -375,6 +398,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "کشتن؛ خاموش کردن (آتش)؛ خفه کردن",
       "en": "to kill; to put out; extinguish (fire); to kill; strangle, suffocate"
     },
     "status": "sourced",
@@ -391,6 +415,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "دموکراسی، مردم‌سالاری",
       "en": "democracy"
     },
     "status": "sourced",

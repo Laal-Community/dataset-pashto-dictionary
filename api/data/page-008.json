@@ -7,6 +7,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "تریاک",
       "en": "opium"
     },
     "status": "sourced",
@@ -23,6 +24,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "گذاشتن؛ ریختن",
       "en": "to put; to pour"
     },
     "status": "sourced",
@@ -39,6 +41,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "پهلو، طرف",
       "en": "side"
     },
     "status": "sourced",
@@ -55,6 +58,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "تغییر دادن؛ به دینی گرواندن؛ دور دادن؛ غلتاندن؛ از یک طرف به طرف دیگر عبور دادن",
       "en": "to change; to convert to a particular faith; to turn around an axis; to roll around; to cross from one side to the other"
     },
     "status": "sourced",
@@ -71,6 +75,7 @@
     "posFa": "صفت",
     "gender": "masculine",
     "meaning": {
+      "fa": "لازم؛ مهم؛ ضروری",
       "en": "necessary; important; essential"
     },
     "status": "sourced",
@@ -87,6 +92,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "چارمغز",
       "en": "walnut"
     },
     "status": "sourced",
@@ -103,6 +109,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "گل‌کان؛ جای گرفتن گل کلالی؛ معدن سنگ؛ جوی زه‌کشی",
       "en": "clay pit; place from which pottery clay is obtained; quarry; drainage ditch"
     },
     "status": "sourced",
@@ -119,6 +126,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "ولسوالی، ولایت، ایالت",
       "en": "district, province, state"
     },
     "status": "sourced",
@@ -135,6 +143,7 @@
     "posFa": "اسم خاص",
     "gender": "",
     "meaning": {
+      "fa": "ایتالیا",
       "en": "Italy (a country in Southern Europe)"
     },
     "status": "sourced",
@@ -151,6 +160,7 @@
     "posFa": "صوت",
     "gender": "",
     "meaning": {
+      "fa": "برای خواباندن اشتر",
       "en": "used for a camel to make it kneel"
     },
     "status": "sourced",
@@ -167,6 +177,7 @@
     "posFa": "اسم خاص",
     "gender": "",
     "meaning": {
+      "fa": "استونیا",
       "en": "Estonia (a country in northeastern Europe, on the southeastern coast of the Baltic Sea)"
     },
     "status": "sourced",
@@ -183,6 +194,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "ایموجی",
       "en": "emoji"
     },
     "status": "sourced",
@@ -199,6 +211,7 @@
     "posFa": "اسم خاص",
     "gender": "masculine",
     "meaning": {
+      "fa": "اکوادور",
       "en": "Ecuador (a country in South America)"
     },
     "status": "sourced",
@@ -215,6 +228,7 @@
     "posFa": "حرف",
     "gender": "",
     "meaning": {
+      "fa": "حرف دوم الفبای پشتو",
       "en": "The second letter of the Pashto alphabet, called بي and written in the Arabic script."
     },
     "status": "sourced",
@@ -231,6 +245,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "پدر، بابا؛ پدرکلان",
       "en": "dad, daddy; grandfather"
     },
     "status": "sourced",
@@ -247,6 +262,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "بادنجان سیاه",
       "en": "eggplant, aubergine."
     },
     "status": "sourced",
@@ -263,6 +279,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "باد",
       "en": "wind"
     },
     "status": "sourced",
@@ -279,6 +296,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "بادام",
       "en": "almond"
     },
     "status": "sourced",
@@ -295,6 +313,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "بادرنگ",
       "en": "cucumber"
     },
     "status": "sourced",
@@ -311,6 +330,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "وزیدن",
       "en": "to blow"
     },
     "status": "sourced",
@@ -327,6 +347,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "باران",
       "en": "rain"
     },
     "status": "sourced",
@@ -343,6 +364,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "بار کردن",
       "en": "to load"
     },
     "status": "sourced",
@@ -359,6 +381,7 @@
     "posFa": "اسم خاص",
     "gender": "",
     "meaning": {
+      "fa": "تخلص، بارکزی",
       "en": "a surname, Barakzai"
     },
     "status": "sourced",
@@ -375,6 +398,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "مرد بارکزی",
       "en": "a Barakzai man"
     },
     "status": "sourced",
@@ -391,6 +415,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "باز، شاهین",
       "en": "hawk, falcon"
     },
     "status": "sourced",

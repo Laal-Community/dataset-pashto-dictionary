@@ -7,6 +7,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "نگاه کردن، دیدن",
       "en": "to look (at), to view, to see"
     },
     "status": "sourced",
@@ -23,6 +24,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "ملک قریه، کدخدا، بزرگ خانواده",
       "en": "village elder, village headman, head of a family"
     },
     "status": "sourced",
@@ -39,6 +41,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "کشت، کاشت؛ کشتزار",
       "en": "sowing, planting; field"
     },
     "status": "sourced",
@@ -55,6 +58,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "نشانه‌گیری؛ گزمه، پهره",
       "en": "gunsight, laying, aiming; patrol, guard"
     },
     "status": "sourced",
@@ -71,6 +75,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "کرتی، کُرتی، جاکت، پیراهن بلند",
       "en": "jacket, coat, tunic, kirtle"
     },
     "status": "sourced",
@@ -87,6 +92,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "چوکی، نشستنگاه، تخت؛ آسمان، فلک",
       "en": "chair, seat, throne; firmament, heaven"
     },
     "status": "sourced",
@@ -103,6 +109,7 @@
     "posFa": "اسم خاص",
     "gender": "",
     "meaning": {
+      "fa": "کرواسی (کشوری در شبه‌جزیرهٔ بالکان در جنوب‌شرق اروپا)",
       "en": "Croatia (a country on the Balkan Peninsula in Southeastern Europe)"
     },
     "status": "sourced",
@@ -119,6 +126,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "قروت (غذای پنیری پشتونی)",
       "en": "a Pashtun cheese dish"
     },
     "status": "sourced",
@@ -135,6 +143,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "تاج مرغ؛ کلنگ (پرنده)",
       "en": "crown of a chicken; crane (bird)"
     },
     "status": "sourced",
@@ -151,6 +160,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "تماشا می‌کنم، نگاه می‌کنم",
       "en": "I watch, look."
     },
     "status": "sourced",
@@ -167,6 +177,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "سرزمین، منطقه، قلمرو، کشور",
       "en": "land, region, territory, country"
     },
     "status": "sourced",
@@ -183,6 +194,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "پهره، نگهبانی، بدرقه، حفاظت",
       "en": "guard, watch, escort, protection"
     },
     "status": "sourced",
@@ -199,6 +211,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "فرهنگ",
       "en": "culture"
     },
     "status": "sourced",
@@ -215,6 +228,7 @@
     "posFa": "قید",
     "gender": "",
     "meaning": {
+      "fa": "کی، چه وقت",
       "en": "when"
     },
     "status": "sourced",
@@ -231,6 +245,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "سخت؛ محکم؛ سفت، استوار؛ انعطاف‌ناپذیر؛ سرسخت؛ سخت‌گیر",
       "en": "hard; tough; rigid, firm, stiff; inflexible; unyielding; austere"
     },
     "status": "sourced",
@@ -247,6 +262,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "سختی؛ استواری؛ محکمی",
       "en": "hardness; firmness; toughness"
     },
     "status": "sourced",
@@ -263,6 +279,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "قریه، ده",
       "en": "village"
     },
     "status": "sourced",
@@ -279,6 +296,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "دره، تنگی؛ گودال؛ کندوی عسل",
       "en": "ravine, gorge; pit; honeycomb"
     },
     "status": "sourced",
@@ -295,6 +313,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "کندهار (ولایتی در افغانستان)؛ کندهار (مرکز ولایت کندهار، افغانستان)",
       "en": "Kandahar (a province of Afghanistan); Kandahar (the capital city of Kandahar Province, Afghanistan)"
     },
     "status": "sourced",
@@ -311,6 +330,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "کینوا",
       "en": "quinoa"
     },
     "status": "sourced",
@@ -327,6 +347,7 @@
     "posFa": "صفت",
     "gender": "masculine",
     "meaning": {
+      "fa": "شسته، آب‌کشیده",
       "en": "washed, rinsed"
     },
     "status": "sourced",
@@ -343,6 +364,7 @@
     "posFa": "حرف ربط",
     "gender": "",
     "meaning": {
+      "fa": "اگر؛ یا",
       "en": "if; or"
     },
     "status": "sourced",
@@ -359,6 +381,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "کوهان، قوز",
       "en": "hump"
     },
     "status": "sourced",
@@ -375,6 +398,7 @@
     "posFa": "اسم خاص",
     "gender": "feminine",
     "meaning": {
+      "fa": "کیوبا (کشوری، بزرگ‌ترین جزیرهٔ کارائیب)",
       "en": "Cuba (a country, the largest island (based on land area) in the Caribbean)"
     },
     "status": "sourced",
@@ -391,6 +415,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "خانه",
       "en": "house"
     },
     "status": "sourced",

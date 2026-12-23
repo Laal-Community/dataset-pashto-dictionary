@@ -7,6 +7,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "دروازه",
       "en": "door"
     },
     "status": "sourced",
@@ -23,6 +24,7 @@
     "posFa": "ضمیر",
     "gender": "",
     "meaning": {
+      "fa": "به‌سوی او یا آن‌ها (پیشوند ضمیری سوم‌شخص)",
       "en": "toward them, him or her (pronominal prefix of the third person)"
     },
     "status": "sourced",
@@ -39,6 +41,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "چمن؛ چراگاه",
       "en": "meadow; a field for grazing"
     },
     "status": "sourced",
@@ -55,6 +58,7 @@
     "posFa": "قید",
     "gender": "",
     "meaning": {
+      "fa": "آهسته",
       "en": "slowly"
     },
     "status": "sourced",
@@ -71,6 +75,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "برادر",
       "en": "brother"
     },
     "status": "sourced",
@@ -87,6 +92,7 @@
     "posFa": "صفت",
     "gender": "masculine",
     "meaning": {
+      "fa": "گندیده",
       "en": "rotten"
     },
     "status": "sourced",
@@ -103,6 +109,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "برایش یا برای‌شان آوردن (بردن به‌سوی سوم‌شخص)",
       "en": "to bring to them, him or her (to transport toward the third person)"
     },
     "status": "sourced",
@@ -119,6 +126,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "زاغ، کلاغ",
       "en": "crow, raven"
     },
     "status": "sourced",
@@ -135,6 +143,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "ابرو",
       "en": "eyebrow"
     },
     "status": "sourced",
@@ -151,6 +160,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "برنج",
       "en": "rice"
     },
     "status": "sourced",
@@ -167,6 +177,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "برنج",
       "en": "rice"
     },
     "status": "sourced",
@@ -183,6 +194,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "روز",
       "en": "day"
     },
     "status": "sourced",
@@ -199,6 +211,7 @@
     "posFa": "قید",
     "gender": "",
     "meaning": {
+      "fa": "روزبه‌روز، روزانه",
       "en": "day by day, daily"
     },
     "status": "sourced",
@@ -215,6 +228,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "به او یا آن‌ها دادن (انتقال دارایی به سوم‌شخص)",
       "en": "to give to them, him or her (to transfer one's possession toward the third person)"
     },
     "status": "sourced",
@@ -231,6 +245,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "رنگ، رنگ نوشتن",
       "en": "ink, dye"
     },
     "status": "sourced",
@@ -247,6 +262,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "ابریشم",
       "en": "silk"
     },
     "status": "sourced",
@@ -263,6 +279,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "بال؛ باله؛ پَر؛ بازو",
       "en": "wing; fin, flipper; feather; arm"
     },
     "status": "sourced",
@@ -279,6 +296,7 @@
     "posFa": "اسم خاص",
     "gender": "masculine",
     "meaning": {
+      "fa": "وزیر، یکی از قبایل پشتون؛ نام مردانه، وزیر، از عربی",
       "en": "Wazir, a Pashtun tribe; a male given name, Wazir, from Arabic"
     },
     "status": "sourced",
@@ -295,6 +313,7 @@
     "posFa": "اسم خاص",
     "gender": "",
     "meaning": {
+      "fa": "وزیرستان (منطقه‌ای کوهستانی در شمال‌غرب پاکستان)",
       "en": "Waziristan (a mountainous region in northwestern Pakistan)"
     },
     "status": "sourced",
@@ -311,6 +330,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "آهن",
       "en": "iron"
     },
     "status": "sourced",
@@ -327,6 +347,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "ولسوالی",
       "en": "district"
     },
     "status": "sourced",
@@ -343,6 +364,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "ولسوالی‌ها؛ جمع ولسوالي",
       "en": "districts; plural of ولسوالي"
     },
     "status": "sourced",
@@ -359,6 +381,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "پارلمان؛ ولسی جرگه (مجلس نمایندگان)",
       "en": "Parliament; the lower house"
     },
     "status": "sourced",
@@ -375,6 +398,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "بید",
       "en": "willow"
     },
     "status": "sourced",
@@ -391,6 +415,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "طویانه، شیربها",
       "en": "bride price"
     },
     "status": "sourced",

@@ -7,6 +7,7 @@
     "posFa": "پسوند",
     "gender": "",
     "meaning": {
+      "fa": "پسوندی که به اسم افزوده می‌شود و اسم ساکن یا مالک می‌سازد («کسی که X دارد یا در X ساکن است»)؛ ـوال، ـدار",
       "en": "A suffix added to nouns to form nouns denoting an occupant or an owner (\"one who owns or inhabits X\"): -man, -person"
     },
     "status": "sourced",
@@ -23,6 +24,7 @@
     "posFa": "پسوند",
     "gender": "",
     "meaning": {
+      "fa": "پسوندی که به اسم و صفت افزوده می‌شود و اسم معنای کلی‌کننده (گستره یا اندازهٔ چیزی) می‌سازد",
       "en": "a suffix added to nouns and adjectives to form abstract nouns which generalise the scope or volume of an object"
     },
     "status": "sourced",
@@ -39,6 +41,7 @@
     "posFa": "پسوند",
     "gender": "",
     "meaning": {
+      "fa": "پسوندی که به فعل افزوده می‌شود و اسم فاعل می‌سازد (کسی که X می‌کند)؛ ـنده، ـگر",
       "en": "a suffix added to verbs to form agent nouns (one who does X): -er"
     },
     "status": "sourced",
@@ -55,6 +58,7 @@
     "posFa": "پسوند",
     "gender": "",
     "meaning": {
+      "fa": "پسوند به معنای قابل، توانا، سزاوار، شایستهٔ؛ ـپذیر",
       "en": "-able, capable of, worthy of, fit for"
     },
     "status": "sourced",
@@ -71,6 +75,7 @@
     "posFa": "پسوند",
     "gender": "",
     "meaning": {
+      "fa": "پسوندی که به اسم افزوده می‌شود و اسم معنا می‌سازد؛ ـی، ـیت",
       "en": "a suffix added to nouns to form abstract nouns: -ship, -ity, -tion"
     },
     "status": "sourced",
@@ -87,6 +92,7 @@
     "posFa": "پسوند",
     "gender": "",
     "meaning": {
+      "fa": "پسوند اسم‌ساز که جای انجام کار را نشان می‌دهد",
       "en": "suffix to make nouns, indicating place of action"
     },
     "status": "sourced",
@@ -103,6 +109,7 @@
     "posFa": "پسوند",
     "gender": "",
     "meaning": {
+      "fa": "پسوندی که به صفت (از جمله صفت فعلی) افزوده می‌شود و اسم حالت می‌سازد («حالتِ ... بودن»)؛ ـی، ـیت",
       "en": "a suffix added to adjectives (including verbal adjectives) to form nouns with stative meaning (\"the state of being X\"): -ness, -hood, -ship"
     },
     "status": "sourced",
@@ -119,6 +126,7 @@
     "posFa": "حرف",
     "gender": "",
     "meaning": {
+      "fa": "حرف سی‌ام الفبای پشتو",
       "en": "The thirtieth letter of the Pashto alphabet, written in the Arabic script; preceded by غ and followed by ق."
     },
     "status": "sourced",
@@ -135,6 +143,7 @@
     "posFa": "اسم خاص",
     "gender": "feminine",
     "meaning": {
+      "fa": "فرانسه",
       "en": "France (a country located primarily in Western Europe)"
     },
     "status": "sourced",
@@ -151,6 +160,7 @@
     "posFa": "اسم خاص",
     "gender": "feminine",
     "meaning": {
+      "fa": "فرانسه",
       "en": "France (a country located primarily in Western Europe)"
     },
     "status": "sourced",
@@ -167,6 +177,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "فردوس، بالاترین درجهٔ بهشت",
       "en": "the highest level of paradise"
     },
     "status": "sourced",
@@ -183,6 +194,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "قالین؛ فرش",
       "en": "carpet"
     },
     "status": "sourced",
@@ -199,6 +211,7 @@
     "posFa": "قید",
     "gender": "",
     "meaning": {
+      "fa": "فعلاً، حالا، در حال حاضر",
       "en": "now, at present, currently"
     },
     "status": "sourced",
@@ -215,6 +228,7 @@
     "posFa": "قید",
     "gender": "",
     "meaning": {
+      "fa": "فقط",
       "en": "only"
     },
     "status": "sourced",
@@ -231,6 +245,7 @@
     "posFa": "اسم خاص",
     "gender": "",
     "meaning": {
+      "fa": "فلسطین (سرزمین میان بحیرهٔ مدیترانه و دریای اردن)؛ فلسطین (کشوری در غرب آسیا، دولت فلسطین)",
       "en": "Palestine (the region in Western Asia in the Middle East between the Mediterranean Sea and the Jordan River); Palestine (a country in Western Asia, in the Middle East; the State of Palestine; the homeland of the Palestinian people)"
     },
     "status": "sourced",
@@ -247,6 +262,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "فهرست",
       "en": "list"
     },
     "status": "sourced",
@@ -263,6 +279,7 @@
     "posFa": "حرف",
     "gender": "",
     "meaning": {
+      "fa": "حرف سی‌ویکم الفبای پشتو",
       "en": "The thirty-first letter of the Pashto alphabet, written in the Arabic script; preceded by ف and followed by ک."
     },
     "status": "sourced",
@@ -279,6 +296,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "قاری",
       "en": "qari"
     },
     "status": "sourced",
@@ -295,6 +313,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "قاشق، کفگیر",
       "en": "spoon, ladle"
     },
     "status": "sourced",
@@ -311,6 +330,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "قاموس",
       "en": "dictionary"
     },
     "status": "sourced",
@@ -327,6 +347,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "قاچاق، کالای قاچاق",
       "en": "contraband, smuggling"
     },
     "status": "sourced",
@@ -343,6 +364,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "قبیله",
       "en": "tribe"
     },
     "status": "sourced",
@@ -359,6 +381,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "قد",
       "en": "height"
     },
     "status": "sourced",
@@ -375,6 +398,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "قدرت، زور، توان",
       "en": "power, force, might"
     },
     "status": "sourced",
@@ -391,6 +415,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "قصه، حکایت، داستان؛ رویداد، تاریخچه؛ موضوع، کار، مسئله؛ مطلب، موضوع",
       "en": "tale, anecdote, story; event, history; matter, affair, business; subject, topic"
     },
     "status": "sourced",

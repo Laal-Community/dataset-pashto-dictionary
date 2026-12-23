@@ -7,6 +7,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "نشانه، علامت، اشاره؛ اثر، بقایا؛ عارضه؛ نشان، نقش",
       "en": "sign, mark, indication, signal; trace, remnant; symptom; emblem, pattern"
     },
     "status": "sourced",
@@ -23,6 +24,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "نگاه، نظر؛ تماشا، دیدن؛ نگهداری، مراقبت",
       "en": "a look, glance, sight; observing, watching; custody, care"
     },
     "status": "sourced",
@@ -39,6 +41,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "راست، مستقیم",
       "en": "straight, right"
     },
     "status": "sourced",
@@ -55,6 +58,7 @@
     "posFa": "حرف",
     "gender": "",
     "meaning": {
+      "fa": "حرف سی‌ونهم الفبای پشتو",
       "en": "The thirty-ninth letter of the Pashto alphabet, written in the Arabic script; preceded by و and followed by ۀ."
     },
     "status": "sourced",
@@ -71,6 +75,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "هدف",
       "en": "goal"
     },
     "status": "sourced",
@@ -87,6 +92,7 @@
     "posFa": "اسم",
     "gender": "",
     "meaning": {
+      "fa": "تحفه",
       "en": "gift"
     },
     "status": "sourced",
@@ -103,6 +109,7 @@
     "posFa": "معرف",
     "gender": "",
     "meaning": {
+      "fa": "هر",
       "en": "every, each"
     },
     "status": "sourced",
@@ -119,6 +126,7 @@
     "posFa": "اسم خاص",
     "gender": "",
     "meaning": {
+      "fa": "هرات (شهری در افغانستان)",
       "en": "Herat (a city in Afghanistan)"
     },
     "status": "sourced",
@@ -135,6 +143,7 @@
     "posFa": "صفت",
     "gender": "masculine",
     "meaning": {
+      "fa": "بلند",
       "en": "high"
     },
     "status": "sourced",
@@ -151,6 +160,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "آسمان",
       "en": "sky"
     },
     "status": "sourced",
@@ -167,6 +177,7 @@
     "posFa": "ضمیر",
     "gender": "",
     "meaning": {
+      "fa": "او (ضمیر سوم‌شخص مفرد غایب)",
       "en": "he, she (invisible singular third person)"
     },
     "status": "sourced",
@@ -183,6 +194,7 @@
     "posFa": "ضمیر",
     "gender": "",
     "meaning": {
+      "fa": "آن‌ها (ضمیر سوم‌شخص جمع غایب)",
       "en": "they (invisible plural third person)"
     },
     "status": "sourced",
@@ -199,6 +211,7 @@
     "posFa": "ضمیر",
     "gender": "",
     "meaning": {
+      "fa": "او (ضمیر سوم‌شخص مفرد مؤنث غایب، حالت غیرمستقیم)",
       "en": "she (invisible feminine singular third person indirect form)"
     },
     "status": "sourced",
@@ -215,6 +228,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "هفته",
       "en": "week"
     },
     "status": "sourced",
@@ -231,6 +245,7 @@
     "posFa": "قید",
     "gender": "",
     "meaning": {
+      "fa": "آن‌جا",
       "en": "there"
     },
     "status": "sourced",
@@ -247,6 +262,7 @@
     "posFa": "اسم خاص",
     "gender": "",
     "meaning": {
+      "fa": "هلمند (ولایتی در افغانستان)؛ هلمند (دریایی در افغانستان)",
       "en": "Helmand (a province of Afghanistan); Helmand (a river in Afghanistan)"
     },
     "status": "sourced",
@@ -263,6 +279,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "بچه",
       "en": "boy"
     },
     "status": "sourced",
@@ -279,6 +296,7 @@
     "posFa": "اسم خاص",
     "gender": "masculine",
     "meaning": {
+      "fa": "هیمالیا",
       "en": "Himalayas"
     },
     "status": "sourced",
@@ -295,6 +313,7 @@
     "posFa": "قید",
     "gender": "",
     "meaning": {
+      "fa": "همیشه",
       "en": "always"
     },
     "status": "sourced",
@@ -311,6 +330,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "گردن‌بند؛ گل‌اندام",
       "en": "necklace; garland"
     },
     "status": "sourced",
@@ -327,6 +347,7 @@
     "posFa": "اسم خاص",
     "gender": "",
     "meaning": {
+      "fa": "هند (کشوری در جنوب آسیا)",
       "en": "India (a country in South Asia)"
     },
     "status": "sourced",
@@ -343,6 +364,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "آینه",
       "en": "mirror"
     },
     "status": "sourced",
@@ -359,6 +381,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "تربوز",
       "en": "watermelon"
     },
     "status": "sourced",
@@ -375,6 +398,7 @@
     "posFa": "قید",
     "gender": "",
     "meaning": {
+      "fa": "بلی",
       "en": "yes"
     },
     "status": "sourced",
@@ -391,6 +415,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "میدان هوایی",
       "en": "airport"
     },
     "status": "sourced",

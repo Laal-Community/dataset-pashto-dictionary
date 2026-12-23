@@ -7,6 +7,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "بیلچه؛ بیل",
       "en": "shovel"
     },
     "status": "sourced",
@@ -23,6 +24,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "کشتی؛ قایق",
       "en": "ship, boat"
     },
     "status": "sourced",
@@ -39,6 +41,7 @@
     "posFa": "حرف",
     "gender": "",
     "meaning": {
+      "fa": "حرف چهارم الفبای پشتو",
       "en": "The fourth letter of the Pashto alphabet, written in the Arabic script; preceded by پ and followed by ټ."
     },
     "status": "sourced",
@@ -55,6 +58,7 @@
     "posFa": "اسم خاص",
     "gender": "",
     "meaning": {
+      "fa": "تاجیکستان (کشوری در آسیای میانه؛ پایتخت: دوشنبه)",
       "en": "Tajikistan (a country in Central Asia; capital: Dushanbe)"
     },
     "status": "sourced",
@@ -71,6 +75,7 @@
     "posFa": "ضمیر",
     "gender": "",
     "meaning": {
+      "fa": "شما (جمع)؛ شما (مفرد، رسمی)",
       "en": "you (plural); you (singular, formal)"
     },
     "status": "sourced",
@@ -87,6 +92,7 @@
     "posFa": "اسم خاص",
     "gender": "",
     "meaning": {
+      "fa": "تاشکند (پایتخت ازبکستان)",
       "en": "Tashkent (the capital city of Uzbekistan)"
     },
     "status": "sourced",
@@ -103,6 +109,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "سگ‌راکون",
       "en": "raccoon dog"
     },
     "status": "sourced",
@@ -119,6 +126,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "گرمی؛ حرارت",
       "en": "heat"
     },
     "status": "sourced",
@@ -135,6 +143,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "ضرر، آسیب؛ زیان؛ جبران خساره، تاوان، غرامت",
       "en": "harm, injury; loss; compensation, indemnity, reparations"
     },
     "status": "sourced",
@@ -151,6 +160,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "چرخاندن به دور یک نقطه یا محور؛ گرداندن به سمت دیگر؛ دور زدن به دور یک مرکز",
       "en": "to rotate around a point or axis; to turn to a different direction; to revolve, orbit a central point"
     },
     "status": "sourced",
@@ -167,6 +177,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "تخت",
       "en": "throne"
     },
     "status": "sourced",
@@ -183,6 +194,7 @@
     "posFa": "صفت",
     "gender": "",
     "meaning": {
+      "fa": "ترش؛ ناراضی؛ زودرنج؛ گرفته؛ عبوس",
       "en": "sour; unsatisfied; irritable; gloomy; morose"
     },
     "status": "sourced",
@@ -199,6 +211,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "نجار",
       "en": "carpenter"
     },
     "status": "sourced",
@@ -215,6 +228,7 @@
     "posFa": "اسم خاص",
     "gender": "",
     "meaning": {
+      "fa": "ترکیه (کشوری در تراکیه شرقی در جنوب‌شرق اروپا و اناتولی در غرب آسیا)",
       "en": "Turkey (a country located in Eastern Thrace in Southeastern Europe and Anatolia in West Asia)"
     },
     "status": "sourced",
@@ -231,6 +245,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "غفلت؛ بی‌پروایی",
       "en": "negligence"
     },
     "status": "sourced",
@@ -247,6 +262,7 @@
     "posFa": "قید",
     "gender": "",
     "meaning": {
+      "fa": "همیشه؛ هر بار؛ هرگز",
       "en": "always; every time; ever"
     },
     "status": "sourced",
@@ -263,6 +279,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "تلفظ",
       "en": "pronunciation"
     },
     "status": "sourced",
@@ -279,6 +296,7 @@
     "posFa": "فعل",
     "gender": "",
     "meaning": {
+      "fa": "رفتن",
       "en": "to go"
     },
     "status": "sourced",
@@ -295,6 +313,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "اشتیاق، آرزومندی، هوس، میل شدید، بی‌قراری، اضطراب عمیق",
       "en": "longing, yearning, craving, strong desire, uneasiness, deep agitation"
     },
     "status": "sourced",
@@ -311,6 +330,7 @@
     "posFa": "اسم",
     "gender": "feminine",
     "meaning": {
+      "fa": "برگ بو هندی؛ دارچین تامالا",
       "en": "Indian bay leaf; cinnamomum tamala"
     },
     "status": "sourced",
@@ -327,6 +347,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "خرفه",
       "en": "purslane"
     },
     "status": "sourced",
@@ -343,6 +364,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "تنور",
       "en": "oven"
     },
     "status": "sourced",
@@ -359,6 +381,7 @@
     "posFa": "حرف اضافهٔ پسین",
     "gender": "",
     "meaning": {
+      "fa": "به",
       "en": "to"
     },
     "status": "sourced",
@@ -375,6 +398,7 @@
     "posFa": "ضمیر",
     "gender": "",
     "meaning": {
+      "fa": "تو",
       "en": "you (singular)"
     },
     "status": "sourced",
@@ -391,6 +415,7 @@
     "posFa": "اسم",
     "gender": "masculine",
     "meaning": {
+      "fa": "توت",
       "en": "mulberry"
     },
     "status": "sourced",

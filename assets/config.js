@@ -38,3 +38,39 @@ window.DATASET_CONFIG = {
     url: { label: "نشانی منبع", visible: false }
   }
 };
+
+/* Page text in Pashto and English; Dari is the text above. Used by the language switch. */
+window.DATASET_CONFIG.i18n = {
+  "ps": {
+    "title": "پښتو قاموس",
+    "description": "د پښتو کلمو عام او وړیا API، د لاتیني لیکدود، ګرامري ډول، جنس، دري او انګلیسي مانا او د هرې کلمې د سرچینې سره.",
+    "fields": {
+      "id": "پېژند",
+      "word": "پښتو کلمه",
+      "roman": "لاتیني لیکدود",
+      "pos": "ډول (کوډ)",
+      "posFa": "ګرامري ډول",
+      "gender": "جنس",
+      "meaning": "مانا",
+      "status": "حالت",
+      "sources": "سرچینې",
+      "url": "د سرچینې پته"
+    }
+  },
+  "en": {
+    "title": "Pashto Dictionary",
+    "description": "A free public API of Pashto words with Latin transliteration, part of speech, gender, and Dari and English meanings, with a source for every entry.",
+    "fields": {
+      "id": "ID",
+      "word": "Pashto word",
+      "roman": "Transliteration",
+      "pos": "Part of speech (code)",
+      "posFa": "Part of speech",
+      "gender": "Gender",
+      "meaning": "Meaning",
+      "status": "Status",
+      "sources": "Sources",
+      "url": "Source URL"
+    }
+  }
+};
